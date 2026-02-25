@@ -1,0 +1,19 @@
+{
+  "PERSON": {"description": "Person name in any format"},
+  "CITY": {"description": "City or town name"},
+  "LOCATION": {"description": "Named place, building, floor, room, region, coordinate"},
+  "COUNTRY": {"description": "Country name or code"},
+  "DATE_TIME": {"description": "Date, time, datetime, timestamp, period"},
+  "AGE": {"description": "Age value with or without unit"},
+  "CRIME": {"description": "Crime or offense name"},
+  "NATIONALITY": {"description": "Nationality adjective or demonym"},
+  "RELIGION": {"description": "Religion name, denomination, or adherent form"},
+  "POLITICAL_PARTY": {"description": "Political party name, abbreviation, or affiliation"},
+  "DOB": {"description": "Date of birth in any date format"},
+  "JOB_POSITION": {"description": "Job title, role, or designation"},
+  "ORGANIZATION": {"description": "Company, agency, institution, NGO name"},
+  "SALARY": {"description": "Salary, wage, compensation amount"},
+  "SEX_ORIENTATION": {"description": "Sexual orientation term"},
+  "STATE": {"description": "State, province, or administrative region"},
+  "ADDRESS": {"description": "Street address, partial or full"}
+}

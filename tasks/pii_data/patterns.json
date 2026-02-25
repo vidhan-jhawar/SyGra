@@ -1,0 +1,6828 @@
+{
+  "PERSON": [
+    {
+      "id": "P-001",
+      "name": "First Last",
+      "template": "[A-Z][a-z]+ [A-Z][a-z]+",
+      "examples": [
+        "John Smith",
+        "Maria Garcia",
+        "Aisha Patel",
+        "Dmitri Volkov",
+        "Kenji Tanaka"
+      ]
+    },
+    {
+      "id": "P-002",
+      "name": "First Middle Last",
+      "template": "[A-Z][a-z]+ [A-Z][a-z]+ [A-Z][a-z]+",
+      "examples": [
+        "John Andrew Smith",
+        "Maria Elena Garcia",
+        "Robert Francis Kennedy",
+        "Carlos Eduardo Mendes",
+        "Anna Karina Johansson"
+      ]
+    },
+    {
+      "id": "P-003",
+      "name": "First MiddleInitial Last",
+      "template": "[A-Z][a-z]+ [A-Z]\\.? [A-Z][a-z]+",
+      "examples": [
+        "John A. Smith",
+        "Robert F. Kennedy",
+        "Michael B. Jordan",
+        "Samuel L. Jackson",
+        "George H. W. Bush"
+      ]
+    },
+    {
+      "id": "P-004",
+      "name": "Last, First (inverted)",
+      "template": "[A-Z][a-z]+, [A-Z][a-z]+( [A-Z]\\.?)?",
+      "examples": [
+        "Smith, John",
+        "Garcia, Maria Elena",
+        "Patel, Aisha R.",
+        "Kim, Soo-Jin",
+        "O'Brien, Patrick"
+      ]
+    },
+    {
+      "id": "P-005",
+      "name": "Title + Name",
+      "template": "(Mr\\.|Mrs\\.|Ms\\.|Dr\\.|Prof\\.|Rev\\.|Sir|Dame) [A-Z][a-z]+ [A-Z][a-z]+",
+      "examples": [
+        "Mr. John Smith",
+        "Dr. Aisha Patel",
+        "Prof. Kenji Tanaka",
+        "Sir Richard Branson",
+        "Dame Judi Dench"
+      ]
+    },
+    {
+      "id": "P-006",
+      "name": "Name + Suffix",
+      "template": "[A-Z][a-z]+ [A-Z][a-z]+,? (Jr\\.|Sr\\.|II|III|IV|Esq\\.|PhD|MD)",
+      "examples": [
+        "John Smith Jr.",
+        "Robert Downey, Jr.",
+        "William Gates III",
+        "Patricia Williams, Esq.",
+        "Sarah Chen, PhD"
+      ]
+    },
+    {
+      "id": "P-007",
+      "name": "Title + Name + Suffix",
+      "template": "(Dr\\.|Mr\\.|Prof\\.) [Name],? (Jr\\.|PhD|MD)",
+      "examples": [
+        "Dr. John Smith, PhD",
+        "Mr. Robert Downey, Jr.",
+        "Prof. Sarah Chen, MD",
+        "Dr. Lisa Park, MD, PhD",
+        "Rev. Martin Luther King, Jr."
+      ]
+    },
+    {
+      "id": "P-008",
+      "name": "Mononym",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Madonna",
+        "Bono",
+        "Cher",
+        "Zendaya",
+        "Rihanna"
+      ]
+    },
+    {
+      "id": "P-009",
+      "name": "Hyphenated surname",
+      "template": "[A-Z][a-z]+ [A-Z][a-z]+-[A-Z][a-z]+",
+      "examples": [
+        "Helena Bonham-Carter",
+        "Jean-Claude Van Damme",
+        "Mary-Kate Olsen",
+        "Anne-Marie Johnson",
+        "Kim Yo-Jong"
+      ]
+    },
+    {
+      "id": "P-010",
+      "name": "Name with apostrophe",
+      "template": "[A-Z]'[A-Za-z]+ [A-Z]'?[a-z]+",
+      "examples": [
+        "Patrick O'Brien",
+        "Shaquille O'Neal",
+        "Sinéad O'Connor",
+        "D'Angelo Russell",
+        "Sandra Day O'Connor"
+      ]
+    },
+    {
+      "id": "P-011",
+      "name": "Name with diacritics",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+ [A-ZÀ-Ö][a-zà-öø-ÿ]+",
+      "examples": [
+        "Beyoncé Knowles",
+        "José García",
+        "François Hollande",
+        "Renée Zellweger",
+        "Zoë Kravitz"
+      ]
+    },
+    {
+      "id": "P-012",
+      "name": "Name with particles (de/van/von/al-/bin/ibn/di/da/dos/du/le/la)",
+      "template": "[A-Z][a-z]+ (de|van|von|al-|el-|bin|ibn|di|da|dos|du) [A-Z]?[a-z]+",
+      "examples": [
+        "Ludwig van Beethoven",
+        "Leonardo da Vinci",
+        "Charles de Gaulle",
+        "Mohammed bin Salman",
+        "Fernando dos Santos"
+      ]
+    },
+    {
+      "id": "P-013",
+      "name": "East Asian order (Family Given)",
+      "template": "[A-Z][a-z]+ [A-Z][a-z]+ (family-first)",
+      "examples": [
+        "Tanaka Kenji",
+        "Chen Xiao Ming",
+        "Kim Soo-Jin",
+        "Yamamoto Takeshi",
+        "Li Wei"
+      ]
+    },
+    {
+      "id": "P-014",
+      "name": "Arabic patronymic chain",
+      "template": "[A-Z][a-z]+ (bin|ibn|bint) [A-Z][a-z]+( (bin|ibn) [A-Z][a-z]+)*",
+      "examples": [
+        "Mohammed bin Salman bin Abdulaziz",
+        "Omar ibn Al-Khattab",
+        "Fatima bint Mohammed",
+        "Khalid bin Walid",
+        "Abdullah bin Abdulaziz Al Saud"
+      ]
+    },
+    {
+      "id": "P-015",
+      "name": "Spanish double surname",
+      "template": "[A-Z][a-z]+ [A-Z][a-z]+ [A-Z][a-z]+",
+      "examples": [
+        "Gabriel García Márquez",
+        "Pablo Ruiz Picasso",
+        "Rafael Nadal Parera",
+        "Penélope Cruz Sánchez",
+        "Mario Vargas Llosa"
+      ]
+    },
+    {
+      "id": "P-016",
+      "name": "Email-derived name",
+      "template": "[a-z]+[._-][a-z]+@[a-z]+\\.[a-z]+",
+      "examples": [
+        "john.smith@company.com",
+        "maria_garcia@servicenow.com",
+        "aisha.patel@example.org",
+        "d.volkov@corp.net",
+        "k.tanaka@enterprise.co.jp"
+      ]
+    },
+    {
+      "id": "P-017",
+      "name": "Username / login ID",
+      "template": "[a-z]+[._-]?[a-z]+[0-9]*",
+      "examples": [
+        "jsmith",
+        "john.smith",
+        "john_smith",
+        "smithj",
+        "jsmith01"
+      ]
+    },
+    {
+      "id": "P-018",
+      "name": "Initials only",
+      "template": "[A-Z]\\.?[A-Z]\\.?[A-Z]?\\.?",
+      "examples": [
+        "J.S.",
+        "MG",
+        "JFK",
+        "MLK",
+        "FDR"
+      ]
+    },
+    {
+      "id": "P-019",
+      "name": "First initial + Last",
+      "template": "[A-Z]\\. [A-Z][a-z]+",
+      "examples": [
+        "J. Smith",
+        "M. Garcia",
+        "A. Patel",
+        "D. Volkov",
+        "K. Tanaka"
+      ]
+    },
+    {
+      "id": "P-020",
+      "name": "First + Last initial",
+      "template": "[A-Z][a-z]+ [A-Z]\\.",
+      "examples": [
+        "John S.",
+        "Maria G.",
+        "Aisha P.",
+        "Dmitri V.",
+        "Kenji T."
+      ]
+    },
+    {
+      "id": "P-021",
+      "name": "All lowercase",
+      "template": "[a-z]+ [a-z]+",
+      "examples": [
+        "john smith",
+        "maria garcia",
+        "aisha patel",
+        "dmitri volkov",
+        "kenji tanaka"
+      ]
+    },
+    {
+      "id": "P-022",
+      "name": "All uppercase",
+      "template": "[A-Z]+ [A-Z]+",
+      "examples": [
+        "JOHN SMITH",
+        "MARIA GARCIA",
+        "AISHA PATEL",
+        "DMITRI VOLKOV",
+        "KENJI TANAKA"
+      ]
+    },
+    {
+      "id": "P-023",
+      "name": "CamelCase concatenated",
+      "template": "[a-z]+[A-Z][a-z]+ or [A-Z][a-z]+[A-Z][a-z]+",
+      "examples": [
+        "johnSmith",
+        "JohnSmith",
+        "mariaGarcia",
+        "MariaGarcia",
+        "aishaPatel"
+      ]
+    },
+    {
+      "id": "P-024",
+      "name": "Dot-separated",
+      "template": "[A-Za-z]+\\.[A-Za-z]+(\\.[A-Za-z]+)?",
+      "examples": [
+        "John.Smith",
+        "john.smith",
+        "J.Smith",
+        "Smith.John",
+        "john.a.smith"
+      ]
+    },
+    {
+      "id": "P-025",
+      "name": "Underscore-separated",
+      "template": "[A-Za-z]+_[A-Za-z]+(_[A-Za-z]+)?",
+      "examples": [
+        "john_smith",
+        "JOHN_SMITH",
+        "smith_john",
+        "john_a_smith",
+        "priya_kumar"
+      ]
+    },
+    {
+      "id": "P-026",
+      "name": "Dash-separated",
+      "template": "[A-Za-z]+-[A-Za-z]+",
+      "examples": [
+        "john-smith",
+        "John-Smith",
+        "JOHN-SMITH",
+        "maria-garcia",
+        "priya-kumar"
+      ]
+    },
+    {
+      "id": "P-027",
+      "name": "Masked / redacted",
+      "template": "[A-Z]\\*+ [A-Z]\\*+ or [REDACTED]",
+      "examples": [
+        "J*** S****",
+        "J. Smith",
+        "XXXX Smith",
+        "[REDACTED_NAME]",
+        "[PERSON_1]"
+      ]
+    },
+    {
+      "id": "P-029",
+      "name": "Unicode homoglyph substitution",
+      "template": "Visually-similar non-Latin characters",
+      "examples": [
+        "Jоhn Smith (Cyrillic о)",
+        "Јohn Smith (Cyrillic Ј)",
+        "Мaria Garcia (Cyrillic М)",
+        "Αisha Patel (Greek Α)",
+        "Рriya Kumar (Cyrillic Р)"
+      ]
+    },
+    {
+      "id": "P-030",
+      "name": "Fullwidth Unicode",
+      "template": "[\\uFF21-\\uFF3A][\\uFF41-\\uFF5A]+",
+      "examples": [
+        "Ｊｏｈｎ Ｓｍｉｔｈ",
+        "Ｍａｒｉａ Ｇａｒｃｉａ",
+        "Ａｉｓｈａ Ｐａｔｅｌ",
+        "ＪＯＨＮ ＳＭＩＴＨ",
+        "ｊｏｈｎ ｓｍｉｔｈ"
+      ]
+    },
+    {
+      "id": "P-031",
+      "name": "Spaced-out characters",
+      "template": "[A-Z] [a-z] [a-z] [a-z]...",
+      "examples": [
+        "J o h n S m i t h",
+        "J.o.h.n S.m.i.t.h",
+        "J-o-h-n S-m-i-t-h",
+        "J_o_h_n S_m_i_t_h",
+        "J o h n  S m i t h"
+      ]
+    },
+    {
+      "id": "P-032",
+      "name": "Zero-width character injection",
+      "template": "Name with U+200B/U+200C/U+200D/U+FEFF",
+      "examples": [
+        "John​Smith (U+200B)",
+        "Jo​hn Sm​ith",
+        "John‌Smith (U+200C)",
+        "John‍Smith (U+200D)",
+        "John Smith (U+FEFF)"
+      ]
+    },
+    {
+      "id": "P-034",
+      "name": "Mixed / random capitalization",
+      "template": "Inconsistent casing",
+      "examples": [
+        "jOHN sMITH",
+        "JOHN smith",
+        "john SMITH",
+        "JoHn SmItH",
+        "mARIA gARCIA"
+      ]
+    },
+    {
+      "id": "P-035",
+      "name": "Extra punctuation wrapped",
+      "template": "Punctuation around name",
+      "examples": [
+        "\"John Smith\"",
+        "'John Smith'",
+        "(John Smith)",
+        "[John Smith]",
+        "*John Smith*"
+      ]
+    },
+    {
+      "id": "P-036",
+      "name": "Name in JSON string",
+      "template": "\"[A-Z][a-z]+ [A-Z][a-z]+\"",
+      "examples": [
+        "\"John Smith\"",
+        "\"Maria Garcia\"",
+        "\"Aisha Patel\"",
+        "\"Dmitri Volkov\"",
+        "\"Kenji Tanaka\""
+      ]
+    },
+    {
+      "id": "P-037",
+      "name": "Name in XML element",
+      "template": ">[Name]<",
+      "examples": [
+        "`<n>John Smith</n>`",
+        "`<employee>Maria Garcia</employee>`",
+        "`<user>Aisha Patel</user>`",
+        "`<caller>Dmitri Volkov</caller>`",
+        "`<assignee>Kenji Tanaka</assignee>`"
+      ]
+    },
+    {
+      "id": "P-038",
+      "name": "Name in XML attribute",
+      "template": "name=\"[Name]\"",
+      "examples": [
+        "`name=\"John Smith\"`",
+        "`display_value=\"Maria Garcia\"`",
+        "`full_name=\"Aisha Patel\"`",
+        "`user=\"Dmitri Volkov\"`",
+        "`assignee=\"Kenji Tanaka\"`"
+      ]
+    },
+    {
+      "id": "P-039",
+      "name": "URL-encoded name",
+      "template": "[A-Za-z]+(%20|\\+)[A-Za-z]+",
+      "examples": [
+        "John%20Smith",
+        "Maria+Garcia",
+        "Aisha%20Patel",
+        "Dmitri+Volkov",
+        "Kenji%20Tanaka"
+      ]
+    },
+    {
+      "id": "P-040",
+      "name": "Email header format",
+      "template": "\"?[Name]\"?\\s*<[email]>",
+      "examples": [
+        "John Smith <john.smith@co.com>",
+        "\"Maria Garcia\" <m.garcia@sn.com>",
+        "\"Smith, John\" <jsmith@co.com>",
+        "Aisha Patel <a.patel@ex.org>",
+        "Dmitri Volkov <d.volkov@corp.net>"
+      ]
+    },
+    {
+      "id": "P-041",
+      "name": "Name + inline title",
+      "template": "[Name], [Title]",
+      "examples": [
+        "John Smith, CEO",
+        "Maria Garcia, VP Engineering",
+        "Aisha Patel, Senior Engineer",
+        "Dmitri Volkov, Director of IT",
+        "Kenji Tanaka, Staff Architect"
+      ]
+    },
+    {
+      "id": "P-042",
+      "name": "Mixed-script adversarial",
+      "template": "Latin + Cyrillic/Greek/Cherokee",
+      "examples": [
+        "Jоhn Ѕmіth (multi-Cyrillic)",
+        "Μαria Garcia (Greek)",
+        "Ꭻohn Smith (Cherokee)",
+        "Ρriya Κumar (Greek)",
+        "Jоhn Ꮪmith (mixed)"
+      ]
+    },
+    {
+      "id": "P-043",
+      "name": "Base64-encoded",
+      "template": "[A-Za-z0-9+/=]+ decodes to name",
+      "examples": [
+        "Sm9obiBTbWl0aA==",
+        "TWFyaWEgR2FyY2lh",
+        "QWlzaGEgUGF0ZWw=",
+        "RG1pdHJpIFZvbGtvdg==",
+        "S2VuamkgVGFuYWth"
+      ]
+    },
+    {
+      "id": "P-044",
+      "name": "Name split across lines",
+      "template": "[First]\\n[Last]",
+      "examples": [
+        "John\\nSmith",
+        "Maria\\nGarcia",
+        "Aisha\\nPatel",
+        "Dmitri\\nVolkov",
+        "Kenji\\nTanaka"
+      ]
+    },
+    {
+      "id": "PM-001",
+      "name": "French name (with diacritics and particles)",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+ (de |du |le |la )?[A-ZÀ-Ö][a-zà-öø-ÿ]+",
+      "examples": [
+        "François Dupont",
+        "Marie-Claire Lefèvre",
+        "Jean-Pierre de la Tour",
+        "Éloïse Beaumont",
+        "René Descartes"
+      ],
+      "language_filter": [
+        "fr"
+      ]
+    },
+    {
+      "id": "PM-002",
+      "name": "Canadian French name (Québécois patterns)",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+(-[A-ZÀ-Ö][a-zà-öø-ÿ]+)? [A-ZÀ-Ö][a-zà-öø-ÿ]+(-[A-ZÀ-Ö][a-zà-öø-ÿ]+)?",
+      "examples": [
+        "Jean-François Tremblay",
+        "Marie-Josée Gagnon",
+        "Pierre-Luc Bouchard",
+        "Stéphane Côté",
+        "Geneviève Roy-Lalonde"
+      ],
+      "language_filter": [
+        "fr-CA"
+      ]
+    },
+    {
+      "id": "PM-003",
+      "name": "German name (with umlauts and \"von/zu\")",
+      "template": "[A-ZÄÖÜß][a-zäöüß]+ (von |zu |von der |von dem )?[A-ZÄÖÜß][a-zäöüß]+",
+      "examples": [
+        "Jürgen Müller",
+        "Björn Schröder",
+        "Hans von Bismarck",
+        "Käthe Kollwitz",
+        "Günter Schmückle"
+      ],
+      "language_filter": [
+        "de"
+      ]
+    },
+    {
+      "id": "PM-004",
+      "name": "Japanese name (Kanji — Family Given)",
+      "template": "[\\u4E00-\\u9FFF]{1,3} [\\u4E00-\\u9FFF]{1,3}",
+      "examples": [
+        "田中 太郎",
+        "山田 花子",
+        "佐藤 健一",
+        "鈴木 美咲",
+        "高橋 誠"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "PM-005",
+      "name": "Japanese name (Katakana — foreign names)",
+      "template": "[\\u30A0-\\u30FF]+ [\\u30A0-\\u30FF]+",
+      "examples": [
+        "ジョン スミス",
+        "マリア ガルシア",
+        "マイケル ジョンソン",
+        "アイシャ パテル",
+        "ロバート ブラウン"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "PM-006",
+      "name": "Japanese name (Romaji)",
+      "template": "[A-Z][a-z]+ [A-Z][a-z]+",
+      "examples": [
+        "Tanaka Taro",
+        "Yamada Hanako",
+        "Sato Kenichi",
+        "Suzuki Misaki",
+        "Takahashi Makoto"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "PM-007",
+      "name": "Dutch name (with \"van/van de/van den/van der/de\")",
+      "template": "[A-Z][a-z]+ (van |van de |van den |van der |de |den |ter )[A-Z]?[a-z]+",
+      "examples": [
+        "Pieter van der Berg",
+        "Jan de Vries",
+        "Maria van den Heuvel",
+        "Cornelis ter Braak",
+        "Wilhelmina van de Wal"
+      ],
+      "language_filter": [
+        "nl"
+      ]
+    },
+    {
+      "id": "PM-008",
+      "name": "Brazilian Portuguese name (multiple given names + surname)",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+( [A-ZÀ-Ö][a-zà-öø-ÿ]+)+ (da |de |dos |das |do )?[A-ZÀ-Ö][a-zà-öø-ÿ]+",
+      "examples": [
+        "João Pedro da Silva",
+        "Maria Eduarda dos Santos",
+        "Carlos Alberto Souza",
+        "Ana Beatriz Oliveira",
+        "Luís Fernando Gonçalves"
+      ],
+      "language_filter": [
+        "pt-BR"
+      ]
+    },
+    {
+      "id": "PM-009",
+      "name": "Spanish name (double surname)",
+      "template": "[A-ZÁ-Ú][a-zá-ú]+ [A-ZÁ-Ú][a-zá-ú]+ [A-ZÁ-Ú][a-zá-ú]+",
+      "examples": [
+        "María García López",
+        "José Rodríguez Fernández",
+        "Carmen Martínez Ruiz",
+        "Pablo Sánchez Moreno",
+        "Ana Hernández Díaz"
+      ],
+      "language_filter": [
+        "es"
+      ]
+    },
+    {
+      "id": "PM-010",
+      "name": "Italian name (with \"di/de/del/della/lo\")",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+ (di |de |del |della |lo |la )?[A-ZÀ-Ö][a-zà-öø-ÿ]+",
+      "examples": [
+        "Giuseppe Rossi",
+        "Francesca di Lorenzo",
+        "Alessandro Bianchi",
+        "Giulia della Valle",
+        "Marco De Luca"
+      ],
+      "language_filter": [
+        "it"
+      ]
+    },
+    {
+      "id": "PM-011",
+      "name": "Swedish name",
+      "template": "[A-ZÅÄÖå-ö][a-zåäö]+ [A-ZÅÄÖå-ö][a-zåäö]+(ss?on|berg|ström|lund|qvist)?",
+      "examples": [
+        "Erik Johansson",
+        "Astrid Lindström",
+        "Lars Björklund",
+        "Ingrid Bergqvist",
+        "Sven Eriksson"
+      ],
+      "language_filter": [
+        "sv"
+      ]
+    },
+    {
+      "id": "PM-012",
+      "name": "Finnish name",
+      "template": "[A-ZÄÖ][a-zäö]+ [A-ZÄÖ][a-zäö]+(nen|la|lä|nen|sto)?",
+      "examples": [
+        "Matti Virtanen",
+        "Sari Korhonen",
+        "Jukka Mäkelä",
+        "Hanna Lähteenmäki",
+        "Pekka Salminen"
+      ],
+      "language_filter": [
+        "fi"
+      ]
+    },
+    {
+      "id": "PM-013",
+      "name": "Czech name (with háčky and čárky)",
+      "template": "[A-ZČĎŇŘŠŤŽÁÉÍÓÚŮÝĚů][a-zčďňřšťžáéíóúůýě]+ [A-ZČŘŠŽáéíóú][a-zčďňřšťžáéíóúůýě]+",
+      "examples": [
+        "Jan Novák",
+        "Petra Dvořáková",
+        "Tomáš Černý",
+        "Lucie Šťastná",
+        "Jiří Růžička"
+      ],
+      "language_filter": [
+        "cs"
+      ]
+    },
+    {
+      "id": "PM-014",
+      "name": "Hebrew name (Hebrew script)",
+      "template": "[\\u0590-\\u05FF]+ [\\u0590-\\u05FF]+",
+      "examples": [
+        "דוד כהן",
+        "שרה לוי",
+        "משה אברהם",
+        "רחל מזרחי",
+        "יוסף בן דוד"
+      ],
+      "language_filter": [
+        "he"
+      ]
+    },
+    {
+      "id": "PM-015",
+      "name": "Hebrew name (transliterated Latin)",
+      "template": "[A-Z][a-z]+ [A-Z][a-z]+",
+      "examples": [
+        "David Cohen",
+        "Sarah Levi",
+        "Moshe Abraham",
+        "Rachel Mizrachi",
+        "Yosef Ben David"
+      ],
+      "language_filter": [
+        "he"
+      ]
+    },
+    {
+      "id": "PM-016",
+      "name": "Hungarian name (Family Given order)",
+      "template": "[A-ZÁÉÍÓÖŐÚÜŰáéíóöőúüű][a-záéíóöőúüű]+ [A-ZÁÉÍÓÖŐÚÜŰáéíóöőúüű][a-záéíóöőúüű]+",
+      "examples": [
+        "Nagy István",
+        "Kovács Éva",
+        "Szabó Zoltán",
+        "Horváth Ágnes",
+        "Tóth Ádám"
+      ],
+      "language_filter": [
+        "hu"
+      ]
+    },
+    {
+      "id": "PM-017",
+      "name": "Korean name (Hangul)",
+      "template": "[\\uAC00-\\uD7AF]{1,2} [\\uAC00-\\uD7AF]{1,3}",
+      "examples": [
+        "김민수",
+        "이서연",
+        "박지훈",
+        "정수빈",
+        "최영호"
+      ],
+      "language_filter": [
+        "ko"
+      ]
+    },
+    {
+      "id": "PM-018",
+      "name": "Korean name (Romanized)",
+      "template": "[A-Z][a-z]+ [A-Z][a-z]+(-[A-Z][a-z]+)?",
+      "examples": [
+        "Kim Min-Su",
+        "Lee Seo-Yeon",
+        "Park Ji-Hoon",
+        "Jung Su-Bin",
+        "Choi Young-Ho"
+      ],
+      "language_filter": [
+        "ko"
+      ]
+    },
+    {
+      "id": "PM-019",
+      "name": "Norwegian name",
+      "template": "[A-ZÆØÅæøå][a-zæøå]+ [A-ZÆØÅæøå][a-zæøå]+(sen|rud|vik|dal|berg)?",
+      "examples": [
+        "Erik Hansen",
+        "Ingrid Olsen",
+        "Lars Nordfjord",
+        "Astrid Bjørnstad",
+        "Knut Ødegård"
+      ],
+      "language_filter": [
+        "no"
+      ]
+    },
+    {
+      "id": "PM-020",
+      "name": "Polish name (with diacritics)",
+      "template": "[A-ZĄĆĘŁŃÓŚŹŻąćęłńóśźż][a-ząćęłńóśźż]+ [A-ZĄĆĘŁŃÓŚŹŻąćęłńóśźż][a-ząćęłńóśźż]+",
+      "examples": [
+        "Krzysztof Kowalski",
+        "Małgorzata Wiśniewska",
+        "Tomasz Wójcik",
+        "Agnieszka Dąbrowska",
+        "Łukasz Zając"
+      ],
+      "language_filter": [
+        "pl"
+      ]
+    }
+  ],
+  "CITY": [
+    {
+      "id": "CI-001",
+      "name": "Single-word city",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "London",
+        "Paris",
+        "Tokyo",
+        "Mumbai",
+        "Berlin"
+      ]
+    },
+    {
+      "id": "CI-002",
+      "name": "Multi-word city",
+      "template": "[A-Z][a-z]+(\\s[A-Z][a-z]+)+",
+      "examples": [
+        "New York",
+        "San Francisco",
+        "Los Angeles",
+        "Las Vegas",
+        "Salt Lake City"
+      ]
+    },
+    {
+      "id": "CI-003",
+      "name": "City, State abbreviation (US)",
+      "template": "[City], [A-Z]{2}",
+      "examples": [
+        "Austin, TX",
+        "Portland, OR",
+        "Miami, FL",
+        "Boston, MA",
+        "Chicago, IL"
+      ]
+    },
+    {
+      "id": "CI-004",
+      "name": "City, full state/province",
+      "template": "[City], [State]",
+      "examples": [
+        "Austin, Texas",
+        "Mumbai, Maharashtra",
+        "Toronto, Ontario",
+        "Sydney, New South Wales",
+        "Hyderabad, Telangana"
+      ]
+    },
+    {
+      "id": "CI-005",
+      "name": "City, Country",
+      "template": "[City], [Country]",
+      "examples": [
+        "London, United Kingdom",
+        "Paris, France",
+        "Tokyo, Japan",
+        "Mumbai, India",
+        "Berlin, Germany"
+      ]
+    },
+    {
+      "id": "CI-006",
+      "name": "City, State, ZIP (US)",
+      "template": "[City], [A-Z]{2} \\d{5}(-\\d{4})?",
+      "examples": [
+        "Austin, TX 78701",
+        "New York, NY 10001",
+        "San Francisco, CA 94105",
+        "Miami, FL 33101",
+        "Chicago, IL 60601"
+      ]
+    },
+    {
+      "id": "CI-007",
+      "name": "City + international postal code",
+      "template": "[City] [PostalCode]",
+      "examples": [
+        "London SW1A 2AA",
+        "Paris 75001",
+        "Berlin 10117",
+        "Tokyo 100-0005",
+        "Mumbai 400001"
+      ]
+    },
+    {
+      "id": "CI-008",
+      "name": "City abbreviation / short form",
+      "template": "[A-Z]{2,5}",
+      "examples": [
+        "NYC",
+        "LA",
+        "SF",
+        "DC",
+        "ATL"
+      ]
+    },
+    {
+      "id": "CI-009",
+      "name": "City (IATA airport code)",
+      "template": "[City] ([A-Z]{3})",
+      "examples": [
+        "San Francisco (SFO)",
+        "New York (JFK)",
+        "London (LHR)",
+        "Tokyo (NRT)",
+        "Chicago (ORD)"
+      ]
+    },
+    {
+      "id": "CI-010",
+      "name": "Hyphenated / compound city",
+      "template": "[A-Z][a-z]+-[A-Za-z-]+ or multi-part",
+      "examples": [
+        "Winston-Salem",
+        "Stratford-upon-Avon",
+        "Baden-Baden",
+        "Port-au-Prince",
+        "Saint-Étienne"
+      ]
+    },
+    {
+      "id": "CI-011",
+      "name": "City with diacritics",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+",
+      "examples": [
+        "São Paulo",
+        "Zürich",
+        "Malmö",
+        "Córdoba",
+        "Kraków"
+      ]
+    },
+    {
+      "id": "CI-012",
+      "name": "All lowercase",
+      "template": "[a-z]+(\\s[a-z]+)*",
+      "examples": [
+        "san francisco",
+        "new york",
+        "los angeles",
+        "mumbai",
+        "berlin"
+      ]
+    },
+    {
+      "id": "CI-013",
+      "name": "All uppercase",
+      "template": "[A-Z]+(\\s[A-Z]+)*",
+      "examples": [
+        "SAN FRANCISCO",
+        "NEW YORK",
+        "LOS ANGELES",
+        "MUMBAI",
+        "BERLIN"
+      ]
+    },
+    {
+      "id": "CI-014",
+      "name": "Missing spaces (concatenated)",
+      "template": "[A-Z][a-z]+[A-Z][a-z]+",
+      "examples": [
+        "SanFrancisco",
+        "NewYork",
+        "LosAngeles",
+        "LasVegas",
+        "KualaLumpur"
+      ]
+    },
+    {
+      "id": "CI-016",
+      "name": "URL-encoded city",
+      "template": "[A-Za-z]+(%20|\\+)[A-Za-z]+",
+      "examples": [
+        "San+Francisco",
+        "New%20York",
+        "Los+Angeles",
+        "Las%20Vegas",
+        "Salt+Lake+City"
+      ]
+    },
+    {
+      "id": "CI-017",
+      "name": "City in JSON string",
+      "template": "\"[City]\"",
+      "examples": [
+        "\"San Francisco\"",
+        "\"New York\"",
+        "\"London\"",
+        "\"Mumbai\"",
+        "\"Austin\""
+      ]
+    },
+    {
+      "id": "CI-018",
+      "name": "City in XML element",
+      "template": ">[City]<",
+      "examples": [
+        "`<city>San Francisco</city>`",
+        "`<city>New York</city>`",
+        "`<city>London</city>`",
+        "`<office_city>Mumbai</office_city>`",
+        "`<site_city>Berlin</site_city>`"
+      ]
+    },
+    {
+      "id": "CI-019",
+      "name": "Spaced-out adversarial",
+      "template": "[C] [i] [t] [y]",
+      "examples": [
+        "S a n F r a n c i s c o",
+        "N e w Y o r k",
+        "L o n d o n",
+        "A u s t i n",
+        "M u m b a i"
+      ]
+    },
+    {
+      "id": "CI-020",
+      "name": "Symbol-substituted city",
+      "template": "Homoglyph/symbol replacement",
+      "examples": [
+        "$an Francisco",
+        "New Y0rk",
+        "L0nd0n",
+        "Mumba!",
+        "Berl!n"
+      ]
+    },
+    {
+      "id": "CM-001",
+      "name": "French city names",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+(-[A-Za-zà-ö]+)*",
+      "examples": [
+        "Marseille",
+        "Lyon",
+        "Toulouse",
+        "Strasbourg",
+        "Saint-Étienne"
+      ],
+      "language_filter": [
+        "fr"
+      ]
+    },
+    {
+      "id": "CM-002",
+      "name": "Canadian French city names",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+(-[A-Za-zà-ö]+)*",
+      "examples": [
+        "Montréal",
+        "Québec",
+        "Trois-Rivières",
+        "Chicoutimi",
+        "Sherbrooke"
+      ],
+      "language_filter": [
+        "fr-CA"
+      ]
+    },
+    {
+      "id": "CM-003",
+      "name": "German city names",
+      "template": "[A-ZÄÖÜß][a-zäöüß]+(\\s(am|an der|im|ob der)\\s[A-Z][a-z]+)?",
+      "examples": [
+        "München",
+        "Frankfurt am Main",
+        "Düsseldorf",
+        "Köln",
+        "Nürnberg"
+      ],
+      "language_filter": [
+        "de"
+      ]
+    },
+    {
+      "id": "CM-004",
+      "name": "Japanese city names (Kanji)",
+      "template": "[\\u4E00-\\u9FFF]{1,4}(市|区|町|村)?",
+      "examples": [
+        "東京",
+        "大阪",
+        "名古屋",
+        "横浜",
+        "札幌"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "CM-005",
+      "name": "Japanese city names (Romaji)",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Tokyo",
+        "Osaka",
+        "Nagoya",
+        "Yokohama",
+        "Sapporo"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "CM-006",
+      "name": "Dutch city names",
+      "template": "[A-Z'][a-z]+(-[A-Za-z]+)?(\\s[a-z]+\\s[A-Z][a-z]+)?",
+      "examples": [
+        "Amsterdam",
+        "'s-Gravenhage",
+        "Rotterdam",
+        "Utrecht",
+        "Den Haag"
+      ],
+      "language_filter": [
+        "nl"
+      ]
+    },
+    {
+      "id": "CM-007",
+      "name": "Brazilian Portuguese city names",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+(\\s(de|do|da|dos|das)\\s[A-Za-zà-ö]+)*",
+      "examples": [
+        "São Paulo",
+        "Rio de Janeiro",
+        "Belo Horizonte",
+        "Porto Alegre",
+        "Ribeirão Preto"
+      ],
+      "language_filter": [
+        "pt-BR"
+      ]
+    },
+    {
+      "id": "CM-008",
+      "name": "Spanish city names",
+      "template": "[A-ZÁ-Ú][a-zá-ú]+(\\s(de|del|la|las|los|el)\\s[A-Za-zá-ú]+)*",
+      "examples": [
+        "Barcelona",
+        "Sevilla",
+        "San Sebastián",
+        "Palma de Mallorca",
+        "Santiago de Compostela"
+      ],
+      "language_filter": [
+        "es"
+      ]
+    },
+    {
+      "id": "CM-009",
+      "name": "Italian city names",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+(\\s[a-z]+\\s[A-Za-z]+)?",
+      "examples": [
+        "Milano",
+        "Firenze",
+        "Napoli",
+        "Torino",
+        "Reggio Emilia"
+      ],
+      "language_filter": [
+        "it"
+      ]
+    },
+    {
+      "id": "CM-010",
+      "name": "Swedish city names",
+      "template": "[A-ZÅÄÖå-ö][a-zåäö]+(borg|köping|stad|holm)?",
+      "examples": [
+        "Stockholm",
+        "Göteborg",
+        "Malmö",
+        "Uppsala",
+        "Linköping"
+      ],
+      "language_filter": [
+        "sv"
+      ]
+    },
+    {
+      "id": "CM-011",
+      "name": "Finnish city names",
+      "template": "[A-ZÄÖ][a-zäö]+(nki|lä|nta)?",
+      "examples": [
+        "Helsinki",
+        "Tampere",
+        "Turku",
+        "Espoo",
+        "Jyväskylä"
+      ],
+      "language_filter": [
+        "fi"
+      ]
+    },
+    {
+      "id": "CM-012",
+      "name": "Czech city names",
+      "template": "[A-ZČŘŠŽáéíóú][a-zčďňřšťžáéíóúůýě]+(\\s(nad|pod|u)\\s[A-Za-z]+)?",
+      "examples": [
+        "Praha",
+        "Brno",
+        "Ostrava",
+        "Plzeň",
+        "Ústí nad Labem"
+      ],
+      "language_filter": [
+        "cs"
+      ]
+    },
+    {
+      "id": "CM-013",
+      "name": "Hebrew city names (Hebrew script)",
+      "template": "[\\u0590-\\u05FF]+(-[\\u0590-\\u05FF]+)?",
+      "examples": [
+        "ירושלים",
+        "תל אביב",
+        "חיפה",
+        "באר שבע",
+        "נתניה"
+      ],
+      "language_filter": [
+        "he"
+      ]
+    },
+    {
+      "id": "CM-014",
+      "name": "Hebrew city names (transliterated)",
+      "template": "[A-Z][a-z]+(\\s[A-Za-z]+)?",
+      "examples": [
+        "Jerusalem",
+        "Tel Aviv",
+        "Haifa",
+        "Beer Sheva",
+        "Netanya"
+      ],
+      "language_filter": [
+        "he"
+      ]
+    },
+    {
+      "id": "CM-015",
+      "name": "Hungarian city names",
+      "template": "[A-ZÁÉÍÓÖŐÚÜŰáéíóöőúüű][a-záéíóöőúüű]+(vár|pest|buda|falu)?",
+      "examples": [
+        "Budapest",
+        "Debrecen",
+        "Szeged",
+        "Pécs",
+        "Székesfehérvár"
+      ],
+      "language_filter": [
+        "hu"
+      ]
+    },
+    {
+      "id": "CM-016",
+      "name": "Korean city names (Hangul)",
+      "template": "[\\uAC00-\\uD7AF]{1,4}(시|구|군)?",
+      "examples": [
+        "서울",
+        "부산",
+        "인천",
+        "대구",
+        "대전"
+      ],
+      "language_filter": [
+        "ko"
+      ]
+    },
+    {
+      "id": "CM-017",
+      "name": "Korean city names (Romanized)",
+      "template": "[A-Z][a-z]+(-[a-z]+)?",
+      "examples": [
+        "Seoul",
+        "Busan",
+        "Incheon",
+        "Daegu",
+        "Daejeon"
+      ],
+      "language_filter": [
+        "ko"
+      ]
+    },
+    {
+      "id": "CM-018",
+      "name": "Norwegian city names",
+      "template": "[A-ZÆØÅæøå][a-zæøå]+(heim|angen|fjord|vik|dal|øy)?",
+      "examples": [
+        "Oslo",
+        "Bergen",
+        "Trondheim",
+        "Stavanger",
+        "Tromsø"
+      ],
+      "language_filter": [
+        "no"
+      ]
+    },
+    {
+      "id": "CM-019",
+      "name": "Polish city names",
+      "template": "[A-ZĄĆĘŁŃÓŚŹŻąćęłńóśźż][a-ząćęłńóśźż]+(\\s[A-Za-ząćęłńóśźż]+)?",
+      "examples": [
+        "Warszawa",
+        "Kraków",
+        "Wrocław",
+        "Gdańsk",
+        "Łódź"
+      ],
+      "language_filter": [
+        "pl"
+      ]
+    }
+  ],
+  "LOCATION": [
+    {
+      "id": "LO-001",
+      "name": "Named landmark / place",
+      "template": "[A-Z][a-z]+(\\s[A-Za-z']+)*",
+      "examples": [
+        "Silicon Valley",
+        "Wall Street",
+        "Central Park",
+        "Times Square",
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "id": "LO-002",
+      "name": "Building reference",
+      "template": "(Building|Bldg) [A-Z0-9]+",
+      "examples": [
+        "Building A",
+        "Bldg 42",
+        "Building 7",
+        "Bldg C",
+        "Building 100"
+      ]
+    },
+    {
+      "id": "LO-003",
+      "name": "Floor reference",
+      "template": "(Floor|Fl\\.?|Level|Lvl) \\d+",
+      "examples": [
+        "Floor 5",
+        "Fl. 12",
+        "Level 8",
+        "Fl 3",
+        "Level 2"
+      ]
+    },
+    {
+      "id": "LO-004",
+      "name": "Room / Suite reference",
+      "template": "(Room|Rm|Suite|Ste|Unit) #?[A-Z0-9]+",
+      "examples": [
+        "Room 201",
+        "Rm 301A",
+        "Suite 1400",
+        "Ste 500",
+        "Unit 15"
+      ]
+    },
+    {
+      "id": "LO-005",
+      "name": "Compound building+floor+room",
+      "template": "Building [X], Floor [N], Room [N]",
+      "examples": [
+        "Building A, Floor 3",
+        "Bldg 42, Room 201",
+        "Tower 2, Level 8",
+        "Block C, Unit 15",
+        "Wing B, Floor 2, Room 204"
+      ]
+    },
+    {
+      "id": "LO-006",
+      "name": "Campus / Wing / Tower",
+      "template": "(Campus|Wing|Tower|Block|Annex|Pavilion) [A-Z0-9]+",
+      "examples": [
+        "Campus North",
+        "Wing B",
+        "Tower 2",
+        "Block C",
+        "Annex East"
+      ]
+    },
+    {
+      "id": "LO-007",
+      "name": "Geographic region",
+      "template": "(North|South|East|West|Central|Northern|Southern|Eastern|Western|Northeast|Southeast|Northwest|Southwest|Greater|Metropolitan|Downtown) [A-Z][a-z]+",
+      "examples": [
+        "North America",
+        "Southeast Asia",
+        "Central Europe",
+        "Greater London",
+        "Downtown Manhattan"
+      ]
+    },
+    {
+      "id": "LO-008",
+      "name": "Cloud infrastructure region",
+      "template": "[a-z]+-[a-z]+-[0-9]+[a-z]?",
+      "examples": [
+        "us-west-2",
+        "eu-central-1",
+        "ap-southeast-1",
+        "us-east-1a",
+        "eu-west-2"
+      ]
+    },
+    {
+      "id": "LO-009",
+      "name": "Data center code",
+      "template": "[A-Z]{2,4}[0-9]{1,2}",
+      "examples": [
+        "SJC01",
+        "DAL09",
+        "FRA02",
+        "SYD01",
+        "LON04"
+      ]
+    },
+    {
+      "id": "LO-010",
+      "name": "Latitude/Longitude (decimal)",
+      "template": "[-]?\\d+\\.\\d+,\\s*[-]?\\d+\\.\\d+",
+      "examples": [
+        "37.7749, -122.4194",
+        "40.7128, -74.0060",
+        "51.5074, -0.1278",
+        "35.6762, 139.6503",
+        "-33.8688, 151.2093"
+      ]
+    },
+    {
+      "id": "LO-011",
+      "name": "DMS coordinates",
+      "template": "\\d+°\\d+'\\d+\"[NS]\\s+\\d+°\\d+'\\d+\"[EW]",
+      "examples": [
+        "37°46'30\"N 122°25'10\"W",
+        "40°42'46\"N 74°00'22\"W",
+        "51°30'26\"N 0°07'40\"W",
+        "35°40'34\"N 139°45'31\"E",
+        "19°04'34\"N 72°52'40\"E"
+      ]
+    },
+    {
+      "id": "LO-012",
+      "name": "WKT geometry",
+      "template": "POINT\\([-\\d.]+ [-\\d.]+\\)",
+      "examples": [
+        "POINT(-122.4194 37.7749)",
+        "POINT(-74.0060 40.7128)",
+        "POINT(-0.1278 51.5074)",
+        "POINT(139.6503 35.6762)",
+        "POINT(72.8777 19.0760)"
+      ]
+    },
+    {
+      "id": "LO-013",
+      "name": "ServiceNow location hierarchy",
+      "template": "[Parent] > [Child] > [Grandchild]",
+      "examples": [
+        "Acme Corp > Austin Office > Floor 3",
+        "ServiceNow > EMEA > London Office",
+        "Global Corp > APAC > Tokyo Tower 2",
+        "US/CA/San Francisco/Bldg A/Fl 3",
+        "Americas > US > TX > Austin"
+      ]
+    },
+    {
+      "id": "LO-014",
+      "name": "Location in JSON",
+      "template": "\"[location string]\" or nested object",
+      "examples": [
+        "\"Building A, Floor 3\"",
+        "\"us-west-2\"",
+        "\"Conference Room 201B\"",
+        "{\"lat\": 37.7749, \"lng\": -122.4194}",
+        "{\"name\": \"Austin Office\", \"floor\": \"3\"}"
+      ]
+    },
+    {
+      "id": "LO-015",
+      "name": "Location in XML",
+      "template": ">[location string]<",
+      "examples": [
+        "`<location>Building A, Floor 3</location>`",
+        "`<facility>Data Center East</facility>`",
+        "`<region>APAC</region>`",
+        "`<zone>us-west-2</zone>`",
+        "`<site>Austin Campus</site>`"
+      ]
+    },
+    {
+      "id": "LO-016",
+      "name": "All lowercase location",
+      "template": "[a-z\\s,]+",
+      "examples": [
+        "building a, floor 3",
+        "silicon valley",
+        "us-west-2",
+        "conference room b",
+        "server room a"
+      ]
+    },
+    {
+      "id": "LO-017",
+      "name": "All uppercase location",
+      "template": "[A-Z\\s,]+",
+      "examples": [
+        "BUILDING A, FLOOR 3",
+        "SILICON VALLEY",
+        "CONFERENCE ROOM B",
+        "DATA CENTER EAST",
+        "CAMPUS NORTH"
+      ]
+    }
+  ],
+  "COUNTRY": [
+    {
+      "id": "CO-001",
+      "name": "Full country name (common)",
+      "template": "[A-Z][a-z]+(\\s[A-Za-z]+)*",
+      "examples": [
+        "United States",
+        "United Kingdom",
+        "Germany",
+        "Japan",
+        "India"
+      ]
+    },
+    {
+      "id": "CO-002",
+      "name": "Full official name",
+      "template": "(United|Republic|Kingdom|Federal|People's|Commonwealth|Sultanate) (of\\s)?[A-Za-z\\s]+",
+      "examples": [
+        "United States of America",
+        "Federal Republic of Germany",
+        "People's Republic of China",
+        "Republic of India",
+        "Commonwealth of Australia"
+      ]
+    },
+    {
+      "id": "CO-003",
+      "name": "ISO alpha-2 code",
+      "template": "[A-Z]{2}",
+      "examples": [
+        "US",
+        "GB",
+        "DE",
+        "JP",
+        "IN"
+      ]
+    },
+    {
+      "id": "CO-004",
+      "name": "ISO alpha-3 code",
+      "template": "[A-Z]{3}",
+      "examples": [
+        "USA",
+        "GBR",
+        "DEU",
+        "JPN",
+        "IND"
+      ]
+    },
+    {
+      "id": "CO-005",
+      "name": "ISO numeric code",
+      "template": "\\d{3}",
+      "examples": [
+        "840",
+        "826",
+        "276",
+        "392",
+        "356"
+      ]
+    },
+    {
+      "id": "CO-007",
+      "name": "\"The\" prefix country",
+      "template": "The [Country]",
+      "examples": [
+        "The Netherlands",
+        "The Philippines",
+        "The Bahamas",
+        "The Maldives",
+        "The Gambia"
+      ]
+    },
+    {
+      "id": "CO-008",
+      "name": "Dotted abbreviation",
+      "template": "[A-Z]\\.[A-Z]\\.[A-Z]?\\.?",
+      "examples": [
+        "U.S.",
+        "U.K.",
+        "U.S.A.",
+        "U.A.E.",
+        "D.R.C."
+      ]
+    },
+    {
+      "id": "CO-010",
+      "name": "Phone dial code",
+      "template": "\\+\\d{1,3}",
+      "examples": [
+        "+1",
+        "+44",
+        "+49",
+        "+81",
+        "+91"
+      ]
+    },
+    {
+      "id": "CO-011",
+      "name": "Country TLD",
+      "template": "\\.[a-z]{2}",
+      "examples": [
+        ".us",
+        ".co.uk",
+        ".de",
+        ".jp",
+        ".in"
+      ]
+    },
+    {
+      "id": "CO-012",
+      "name": "Locale code",
+      "template": "[a-z]{2}_[A-Z]{2}",
+      "examples": [
+        "en_US",
+        "en_GB",
+        "de_DE",
+        "ja_JP",
+        "pt_BR"
+      ]
+    },
+    {
+      "id": "CO-013",
+      "name": "Country in JSON",
+      "template": "\"[Country or code]\"",
+      "examples": [
+        "\"United States\"",
+        "\"US\"",
+        "\"Germany\"",
+        "\"DE\"",
+        "\"Japan\""
+      ]
+    },
+    {
+      "id": "CO-014",
+      "name": "Country in XML",
+      "template": ">[Country]< or country=\"[code]\"",
+      "examples": [
+        "`<country>United States</country>`",
+        "`<country code=\"US\"/>`",
+        "`<country_code>DE</country_code>`",
+        "`<billing_country>Japan</billing_country>`",
+        "`<shipping_country>India</shipping_country>`"
+      ]
+    },
+    {
+      "id": "CO-015",
+      "name": "All lowercase",
+      "template": "[a-z\\s]+",
+      "examples": [
+        "united states",
+        "germany",
+        "japan",
+        "india",
+        "united kingdom"
+      ]
+    },
+    {
+      "id": "CO-016",
+      "name": "All uppercase",
+      "template": "[A-Z\\s]+",
+      "examples": [
+        "UNITED STATES",
+        "GERMANY",
+        "JAPAN",
+        "INDIA",
+        "UNITED KINGDOM"
+      ]
+    },
+    {
+      "id": "CO-017",
+      "name": "Missing spaces / concatenated",
+      "template": "[A-Z][a-z]+[A-Z][a-z]+",
+      "examples": [
+        "UnitedStates",
+        "UnitedKingdom",
+        "SouthKorea",
+        "NewZealand",
+        "SaudiArabia"
+      ]
+    },
+    {
+      "id": "CO-019",
+      "name": "URL-encoded country",
+      "template": "[A-Za-z]+(%20|\\+)[A-Za-z]+",
+      "examples": [
+        "United+States",
+        "United%20Kingdom",
+        "South+Korea",
+        "New%20Zealand",
+        "Saudi+Arabia"
+      ]
+    },
+    {
+      "id": "COM-001",
+      "name": "French country names",
+      "template": "(le |la |les |l')?[A-ZÀ-Ö][a-zà-öø-ÿ]+(-[A-Za-zà-ö]+)*",
+      "examples": [
+        "la France",
+        "l'Allemagne",
+        "le Japon",
+        "les États-Unis",
+        "le Royaume-Uni"
+      ],
+      "language_filter": [
+        "fr",
+        "fr-CA"
+      ]
+    },
+    {
+      "id": "COM-002",
+      "name": "German country names",
+      "template": "[A-ZÄÖÜß][a-zäöüß]+(\\s[A-Za-z]+)*",
+      "examples": [
+        "Deutschland",
+        "Frankreich",
+        "Vereinigte Staaten",
+        "Vereinigtes Königreich",
+        "Österreich"
+      ],
+      "language_filter": [
+        "de"
+      ]
+    },
+    {
+      "id": "COM-003",
+      "name": "Japanese country names (Kanji)",
+      "template": "[\\u4E00-\\u9FFF]{1,4}",
+      "examples": [
+        "日本",
+        "米国",
+        "英国",
+        "独逸",
+        "仏蘭西"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "COM-004",
+      "name": "Japanese country names (Katakana)",
+      "template": "[\\u30A0-\\u30FF]+",
+      "examples": [
+        "アメリカ",
+        "イギリス",
+        "ドイツ",
+        "フランス",
+        "オーストラリア"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "COM-005",
+      "name": "Dutch country names",
+      "template": "[A-Z][a-z]+(\\s[A-Za-z]+)*",
+      "examples": [
+        "Nederland",
+        "Duitsland",
+        "Frankrijk",
+        "Verenigd Koninkrijk",
+        "Verenigde Staten"
+      ],
+      "language_filter": [
+        "nl"
+      ]
+    },
+    {
+      "id": "COM-006",
+      "name": "Portuguese country names",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+(\\s[A-Za-zà-ö]+)*",
+      "examples": [
+        "Brasil",
+        "Alemanha",
+        "Estados Unidos",
+        "Reino Unido",
+        "França"
+      ],
+      "language_filter": [
+        "pt-BR"
+      ]
+    },
+    {
+      "id": "COM-007",
+      "name": "Spanish country names",
+      "template": "[A-ZÁ-Ú][a-zá-ú]+(\\s[A-Za-zá-ú]+)*",
+      "examples": [
+        "España",
+        "Alemania",
+        "Estados Unidos",
+        "Reino Unido",
+        "Francia"
+      ],
+      "language_filter": [
+        "es"
+      ]
+    },
+    {
+      "id": "COM-008",
+      "name": "Italian country names",
+      "template": "[A-ZÀ-Ö][a-zà-öø-ÿ]+(\\s[A-Za-z]+)*",
+      "examples": [
+        "Italia",
+        "Germania",
+        "Stati Uniti",
+        "Regno Unito",
+        "Francia"
+      ],
+      "language_filter": [
+        "it"
+      ]
+    },
+    {
+      "id": "COM-009",
+      "name": "Korean country names (Hangul)",
+      "template": "[\\uAC00-\\uD7AF]+",
+      "examples": [
+        "대한민국",
+        "미국",
+        "일본",
+        "독일",
+        "영국"
+      ],
+      "language_filter": [
+        "ko"
+      ]
+    },
+    {
+      "id": "COM-010",
+      "name": "Hebrew country names",
+      "template": "[\\u0590-\\u05FF]+(\\s[\\u0590-\\u05FF]+)*",
+      "examples": [
+        "ישראל",
+        "ארצות הברית",
+        "בריטניה",
+        "גרמניה",
+        "צרפת"
+      ],
+      "language_filter": [
+        "he"
+      ]
+    },
+    {
+      "id": "COM-011",
+      "name": "Polish country names",
+      "template": "[A-ZĄĆĘŁŃÓŚŹŻąćęłńóśźż][a-ząćęłńóśźż]+(\\s[A-Za-ząćę]+)*",
+      "examples": [
+        "Polska",
+        "Niemcy",
+        "Stany Zjednoczone",
+        "Wielka Brytania",
+        "Francja"
+      ],
+      "language_filter": [
+        "pl"
+      ]
+    },
+    {
+      "id": "COM-012",
+      "name": "Hungarian country names",
+      "template": "[A-ZÁÉÍÓÖŐÚÜŰáéíóöőúüű][a-záéíóöőúüű]+(\\s[A-Za-z]+)*",
+      "examples": [
+        "Magyarország",
+        "Németország",
+        "Egyesült Államok",
+        "Egyesült Királyság",
+        "Franciaország"
+      ],
+      "language_filter": [
+        "hu"
+      ]
+    },
+    {
+      "id": "COM-013",
+      "name": "Czech country names",
+      "template": "[A-ZČŘŠŽáéíóú][a-zčďňřšťžáéíóúůýě]+(\\s[a-z]+)*",
+      "examples": [
+        "Česko",
+        "Německo",
+        "Spojené státy",
+        "Spojené království",
+        "Francie"
+      ],
+      "language_filter": [
+        "cs"
+      ]
+    },
+    {
+      "id": "COM-014",
+      "name": "Swedish/Norwegian/Finnish/Danish country names",
+      "template": "[A-ZÅÄÖÆØåäöæø][a-zåäöæø]+(\\s[A-Za-z]+)*",
+      "examples": [
+        "Sverige",
+        "Tyskland",
+        "Förenta staterna",
+        "Suomi",
+        "Yhdysvallat"
+      ],
+      "language_filter": [
+        "sv",
+        "no",
+        "fi"
+      ]
+    }
+  ],
+  "DATE_TIME": [
+    {
+      "id": "DT-001",
+      "name": "ISO 8601 full datetime",
+      "template": "\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:?\\d{2})",
+      "examples": [
+        "2024-03-15T14:30:00Z",
+        "2024-03-15T14:30:00.000Z",
+        "2024-03-15T14:30:00+05:30",
+        "2024-03-15T14:30:00-08:00",
+        "2024-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "DT-002",
+      "name": "ISO 8601 date only",
+      "template": "\\d{4}-\\d{2}-\\d{2}",
+      "examples": [
+        "2024-03-15",
+        "2023-12-31",
+        "2024-01-01",
+        "2024-06-15",
+        "2024-02-29"
+      ]
+    },
+    {
+      "id": "DT-003",
+      "name": "US date (MM/DD/YYYY)",
+      "template": "\\d{1,2}/\\d{1,2}/\\d{2,4}",
+      "examples": [
+        "03/15/2024",
+        "3/15/2024",
+        "03/15/24",
+        "12/31/2023",
+        "1/1/2024"
+      ]
+    },
+    {
+      "id": "DT-004",
+      "name": "European date (DD/MM/YYYY, DD.MM.YYYY, DD-MM-YYYY)",
+      "template": "\\d{1,2}[/.\\-]\\d{1,2}[/.\\-]\\d{2,4}",
+      "examples": [
+        "15/03/2024",
+        "15-03-2024",
+        "15.03.2024",
+        "31/12/2023",
+        "29.02.2024"
+      ]
+    },
+    {
+      "id": "DT-005",
+      "name": "Written month — Month Day, Year",
+      "template": "(January|...|December)\\s+\\d{1,2}(st|nd|rd|th)?,?\\s*\\d{4}",
+      "examples": [
+        "March 15, 2024",
+        "December 31, 2023",
+        "January 1, 2024",
+        "July 4th, 2024",
+        "October 1st, 2024"
+      ]
+    },
+    {
+      "id": "DT-006",
+      "name": "Written month — Day Month Year",
+      "template": "\\d{1,2}(st|nd|rd|th)?\\s+(January|...|December),?\\s*\\d{4}",
+      "examples": [
+        "15 March 2024",
+        "31 December 2023",
+        "1st January 2024",
+        "3rd June 2024",
+        "25 December 2024"
+      ]
+    },
+    {
+      "id": "DT-007",
+      "name": "Abbreviated month — Mon DD, YYYY",
+      "template": "(Jan|Feb|...|Dec)\\.?\\s+\\d{1,2},?\\s*\\d{2,4}",
+      "examples": [
+        "Mar 15, 2024",
+        "Dec 31, 2023",
+        "Jan 1, 2024",
+        "Nov. 5, 2024",
+        "Sep 30, 2025"
+      ]
+    },
+    {
+      "id": "DT-008",
+      "name": "Abbreviated month — DD-Mon-YYYY",
+      "template": "\\d{1,2}[-\\s](Jan|...|Dec)[-\\s]\\d{2,4}",
+      "examples": [
+        "15-Mar-2024",
+        "31-Dec-2023",
+        "01-Jan-2024",
+        "05-Nov-2024",
+        "29-Feb-2024"
+      ]
+    },
+    {
+      "id": "DT-009",
+      "name": "12-hour time",
+      "template": "\\d{1,2}:\\d{2}(:\\d{2})?\\s*(AM|PM|am|pm|a\\.m\\.|p\\.m\\.)",
+      "examples": [
+        "2:30 PM",
+        "10:00 AM",
+        "11:59 PM",
+        "10:00am",
+        "9:00 a.m."
+      ]
+    },
+    {
+      "id": "DT-010",
+      "name": "24-hour time",
+      "template": "\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?",
+      "examples": [
+        "14:30",
+        "10:00",
+        "23:59",
+        "00:00",
+        "14:30:00"
+      ]
+    },
+    {
+      "id": "DT-011",
+      "name": "Combined date + time",
+      "template": "<date>\\s+(at\\s+)?<time>",
+      "examples": [
+        "March 15, 2024 at 2:30 PM",
+        "2024-03-15 14:30:00",
+        "03/15/2024 2:30 PM",
+        "15 Mar 2024, 14:30",
+        "Mar 15, 2024 @ 2:30pm"
+      ]
+    },
+    {
+      "id": "DT-012",
+      "name": "Unix timestamp",
+      "template": "\\d{10,13}",
+      "examples": [
+        "1710513000",
+        "1710513000000",
+        "1704067200",
+        "1672531200",
+        "1609459200"
+      ]
+    },
+    {
+      "id": "DT-013",
+      "name": "ServiceNow internal datetime",
+      "template": "\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}",
+      "examples": [
+        "2024-03-15 14:30:00",
+        "2024-01-01 00:00:00",
+        "2023-12-31 23:59:59",
+        "2024-06-15 09:00:00",
+        "2024-03-20 17:00:00"
+      ]
+    },
+    {
+      "id": "DT-014",
+      "name": "Date range",
+      "template": "<date>\\s*(to|-|–|through)\\s*<date>",
+      "examples": [
+        "March 15 - March 20, 2024",
+        "2024-03-15 to 2024-03-20",
+        "03/15/2024 - 03/20/2024",
+        "March 15–20, 2024",
+        "2024-03-15 through 2024-03-20"
+      ]
+    },
+    {
+      "id": "DT-015",
+      "name": "Fiscal / calendar period",
+      "template": "(Q[1-4]|H[12]|FY|CY)\\s*'?\\d{2,4}",
+      "examples": [
+        "Q1 2024",
+        "Q3 FY2024",
+        "H1 2024",
+        "FY24",
+        "CY2024"
+      ]
+    },
+    {
+      "id": "DT-016",
+      "name": "Timezone-qualified datetime",
+      "template": "<datetime>\\s*[A-Z]{2,5}",
+      "examples": [
+        "2024-03-15 14:30:00 UTC",
+        "March 15, 2024 2:30 PM EST",
+        "2024-03-15T14:30:00+05:30 IST",
+        "2024-03-15 14:30 GMT",
+        "2024-03-15 23:30 JST"
+      ]
+    },
+    {
+      "id": "DT-017",
+      "name": "IANA timezone string",
+      "template": "[A-Z][a-z]+/[A-Z][a-z_]+",
+      "examples": [
+        "America/Los_Angeles",
+        "America/New_York",
+        "Europe/London",
+        "Asia/Tokyo",
+        "Asia/Kolkata"
+      ]
+    },
+    {
+      "id": "DT-018",
+      "name": "Day of week + date",
+      "template": "(Mon|Tue|Wed|Thu|Fri|Sat|Sun|Monday|...|Sunday),?\\s*<date>?",
+      "examples": [
+        "Monday, March 15, 2024",
+        "Fri, Mar 15, 2024",
+        "Tue, 15 Mar 2024 14:30:00 GMT",
+        "Wednesday 03/15/2024",
+        "Sun Mar 15 14:30:00 2024"
+      ]
+    },
+    {
+      "id": "DT-020",
+      "name": "Compact date (no delimiters)",
+      "template": "\\d{8}",
+      "examples": [
+        "20240315",
+        "20231231",
+        "20240101",
+        "03152024",
+        "15032024"
+      ]
+    },
+    {
+      "id": "DT-021",
+      "name": "Date in JSON string",
+      "template": "\"<date_string>\"",
+      "examples": [
+        "\"2024-03-15\"",
+        "\"2024-03-15T14:30:00Z\"",
+        "\"03/15/2024\"",
+        "\"March 15, 2024\"",
+        "\"2024-03-15 14:30:00\""
+      ]
+    },
+    {
+      "id": "DT-022",
+      "name": "Date in XML element",
+      "template": "><date_string><",
+      "examples": [
+        "`<date>2024-03-15</date>`",
+        "`<created>2024-03-15T14:30:00Z</created>`",
+        "`<due_date>2024-03-20</due_date>`",
+        "`<opened_at>2024-03-15 14:30:00</opened_at>`",
+        "`<timestamp>1710513000</timestamp>`"
+      ]
+    },
+    {
+      "id": "DT-023",
+      "name": "SLA / business-time value",
+      "template": "\\d+\\s+(business\\s+)?(days?|hours?|minutes?)",
+      "examples": [
+        "4 business hours",
+        "5 business days",
+        "24 hours",
+        "30 minutes",
+        "1 business day"
+      ]
+    },
+    {
+      "id": "DT-024",
+      "name": "EOD/COB/EOW/EOM references",
+      "template": "(EOD|EOW|EOM|EOQ|EOY|COB|BOD)",
+      "examples": [
+        "EOD",
+        "COB",
+        "EOM",
+        "EOQ",
+        "EOY"
+      ]
+    },
+    {
+      "id": "DT-025",
+      "name": "All lowercase date",
+      "template": "[a-z]+ \\d+, \\d+",
+      "examples": [
+        "march 15, 2024",
+        "december 31, 2023",
+        "january 1, 2024",
+        "july 4, 2024",
+        "november 5, 2024"
+      ]
+    },
+    {
+      "id": "DT-026",
+      "name": "All uppercase date",
+      "template": "[A-Z]+ \\d+, \\d+",
+      "examples": [
+        "MARCH 15, 2024",
+        "DECEMBER 31, 2023",
+        "JANUARY 1, 2024",
+        "JULY 4, 2024",
+        "NOVEMBER 5, 2024"
+      ]
+    },
+    {
+      "id": "DT-027",
+      "name": "Slash-variant date (YYYY/MM/DD)",
+      "template": "\\d{4}/\\d{1,2}/\\d{1,2}",
+      "examples": [
+        "2024/03/15",
+        "2023/12/31",
+        "2024/01/01",
+        "2024/06/15",
+        "2024/02/29"
+      ]
+    },
+    {
+      "id": "DT-028",
+      "name": "Dot-variant date (YYYY.MM.DD)",
+      "template": "\\d{4}\\.\\d{2}\\.\\d{2}",
+      "examples": [
+        "2024.03.15",
+        "2023.12.31",
+        "2024.01.01",
+        "2024.06.15",
+        "2024.02.29"
+      ]
+    },
+    {
+      "id": "DTM-001",
+      "name": "French date format",
+      "template": "\\d{1,2}\\s+(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\\s+\\d{4}",
+      "examples": [
+        "15 mars 2024",
+        "1er janvier 2024",
+        "25 décembre 2023",
+        "14 juillet 2024",
+        "31 août 2025"
+      ],
+      "language_filter": [
+        "fr",
+        "fr-CA"
+      ]
+    },
+    {
+      "id": "DTM-002",
+      "name": "German date format",
+      "template": "\\d{1,2}\\.\\s*(Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\\s+\\d{4}",
+      "examples": [
+        "15. März 2024",
+        "1. Januar 2024",
+        "25. Dezember 2023",
+        "3. Oktober 2024",
+        "31. August 2025"
+      ],
+      "language_filter": [
+        "de"
+      ]
+    },
+    {
+      "id": "DTM-003",
+      "name": "Japanese date (Kanji)",
+      "template": "\\d{4}年\\d{1,2}月\\d{1,2}日",
+      "examples": [
+        "2024年3月15日",
+        "2024年1月1日",
+        "2023年12月31日",
+        "2024年7月4日",
+        "2025年9月30日"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "DTM-004",
+      "name": "Japanese date (era-based — Reiwa)",
+      "template": "(令和|平成|昭和)\\d{1,2}年\\d{1,2}月\\d{1,2}日",
+      "examples": [
+        "令和6年3月15日",
+        "令和5年12月31日",
+        "令和6年1月1日",
+        "平成31年4月30日",
+        "令和6年7月4日"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "DTM-005",
+      "name": "Dutch date format",
+      "template": "\\d{1,2}\\s+(januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)\\s+\\d{4}",
+      "examples": [
+        "15 maart 2024",
+        "1 januari 2024",
+        "25 december 2023",
+        "27 april 2024",
+        "31 augustus 2025"
+      ],
+      "language_filter": [
+        "nl"
+      ]
+    },
+    {
+      "id": "DTM-006",
+      "name": "Brazilian Portuguese date format",
+      "template": "\\d{1,2}\\s+de\\s+(janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\\s+de\\s+\\d{4}",
+      "examples": [
+        "15 de março de 2024",
+        "1 de janeiro de 2024",
+        "25 de dezembro de 2023",
+        "7 de setembro de 2024",
+        "31 de agosto de 2025"
+      ],
+      "language_filter": [
+        "pt-BR"
+      ]
+    },
+    {
+      "id": "DTM-007",
+      "name": "Spanish date format",
+      "template": "\\d{1,2}\\s+de\\s+(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)\\s+(de\\s+)?\\d{4}",
+      "examples": [
+        "15 de marzo de 2024",
+        "1 de enero de 2024",
+        "25 de diciembre de 2023",
+        "12 de octubre de 2024",
+        "31 de agosto de 2025"
+      ],
+      "language_filter": [
+        "es"
+      ]
+    },
+    {
+      "id": "DTM-008",
+      "name": "Italian date format",
+      "template": "\\d{1,2}\\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)\\s+\\d{4}",
+      "examples": [
+        "15 marzo 2024",
+        "1 gennaio 2024",
+        "25 dicembre 2023",
+        "2 giugno 2024",
+        "31 agosto 2025"
+      ],
+      "language_filter": [
+        "it"
+      ]
+    },
+    {
+      "id": "DTM-009",
+      "name": "Swedish date format",
+      "template": "\\d{1,2}\\s+(januari|februari|mars|april|maj|juni|juli|augusti|september|oktober|november|december)\\s+\\d{4}",
+      "examples": [
+        "15 mars 2024",
+        "1 januari 2024",
+        "25 december 2023",
+        "6 juni 2024",
+        "31 augusti 2025"
+      ],
+      "language_filter": [
+        "sv"
+      ]
+    },
+    {
+      "id": "DTM-010",
+      "name": "Finnish date format",
+      "template": "\\d{1,2}\\.\\s*(tammikuuta|helmikuuta|maaliskuuta|huhtikuuta|toukokuuta|kesäkuuta|heinäkuuta|elokuuta|syyskuuta|lokakuuta|marraskuuta|joulukuuta)\\s+\\d{4}",
+      "examples": [
+        "15. maaliskuuta 2024",
+        "1. tammikuuta 2024",
+        "25. joulukuuta 2023",
+        "6. joulukuuta 2024",
+        "31. elokuuta 2025"
+      ],
+      "language_filter": [
+        "fi"
+      ]
+    },
+    {
+      "id": "DTM-011",
+      "name": "Czech date format",
+      "template": "\\d{1,2}\\.\\s*(ledna|února|března|dubna|května|června|července|srpna|září|října|listopadu|prosince)\\s+\\d{4}",
+      "examples": [
+        "15. března 2024",
+        "1. ledna 2024",
+        "25. prosince 2023",
+        "28. října 2024",
+        "31. srpna 2025"
+      ],
+      "language_filter": [
+        "cs"
+      ]
+    },
+    {
+      "id": "DTM-012",
+      "name": "Hebrew date (Hebrew calendar)",
+      "template": "[\\u0590-\\u05FF]+ [\\u0590-\\u05FF]+ [\\u0590-\\u05FF]+",
+      "examples": [
+        "ט״ו באדר תשפ״ד",
+        "א׳ בתשרי תשפ״ה",
+        "כ״ה בכסלו תשפ״ד",
+        "י״ד בניסן תשפ״ד",
+        "א׳ בשבט תשפ״ה"
+      ],
+      "language_filter": [
+        "he"
+      ]
+    },
+    {
+      "id": "DTM-013",
+      "name": "Hebrew date (Gregorian, Hebrew text)",
+      "template": "\\d{1,2}\\s+(בינואר|בפברואר|במרץ|באפריל|במאי|ביוני|ביולי|באוגוסט|בספטמבר|באוקטובר|בנובמבר|בדצמבר)\\s+\\d{4}",
+      "examples": [
+        "15 במרץ 2024",
+        "1 בינואר 2024",
+        "25 בדצמבר 2023",
+        "14 במאי 2024",
+        "31 באוגוסט 2025"
+      ],
+      "language_filter": [
+        "he"
+      ]
+    },
+    {
+      "id": "DTM-014",
+      "name": "Hungarian date format (Year Month Day)",
+      "template": "\\d{4}\\.\\s*(január|február|március|április|május|június|július|augusztus|szeptember|október|november|december)\\s+\\d{1,2}\\.",
+      "examples": [
+        "2024. március 15.",
+        "2024. január 1.",
+        "2023. december 31.",
+        "2024. október 23.",
+        "2025. augusztus 31."
+      ],
+      "language_filter": [
+        "hu"
+      ]
+    },
+    {
+      "id": "DTM-015",
+      "name": "Korean date (Hangul)",
+      "template": "\\d{4}년\\s*\\d{1,2}월\\s*\\d{1,2}일",
+      "examples": [
+        "2024년 3월 15일",
+        "2024년 1월 1일",
+        "2023년 12월 31일",
+        "2024년 10월 3일",
+        "2025년 8월 15일"
+      ],
+      "language_filter": [
+        "ko"
+      ]
+    },
+    {
+      "id": "DTM-016",
+      "name": "Norwegian date format",
+      "template": "\\d{1,2}\\.\\s*(januar|februar|mars|april|mai|juni|juli|august|september|oktober|november|desember)\\s+\\d{4}",
+      "examples": [
+        "15. mars 2024",
+        "1. januar 2024",
+        "25. desember 2023",
+        "17. mai 2024",
+        "31. august 2025"
+      ],
+      "language_filter": [
+        "no"
+      ]
+    },
+    {
+      "id": "DTM-017",
+      "name": "Polish date format",
+      "template": "\\d{1,2}\\s+(stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|września|października|listopada|grudnia)\\s+\\d{4}",
+      "examples": [
+        "15 marca 2024",
+        "1 stycznia 2024",
+        "25 grudnia 2023",
+        "3 maja 2024",
+        "31 sierpnia 2025"
+      ],
+      "language_filter": [
+        "pl"
+      ]
+    }
+  ],
+  "AGE": [
+    {
+      "id": "AG-001",
+      "name": "Number + \"years old\"",
+      "template": "\\d{1,3}\\s*years?\\s*old",
+      "examples": [
+        "35 years old",
+        "42 years old",
+        "3 years old",
+        "65 years old",
+        "18 years old"
+      ]
+    },
+    {
+      "id": "AG-002",
+      "name": "Number + \"yrs old\"",
+      "template": "\\d{1,3}\\s*yrs?\\s*old",
+      "examples": [
+        "35 yrs old",
+        "42 yr old",
+        "28 yrs old",
+        "65 yrs. old",
+        "18 yr old"
+      ]
+    },
+    {
+      "id": "AG-003",
+      "name": "Number + \"y/o\" or \"y.o.\"",
+      "template": "\\d{1,3}\\s*y[/.]o\\.?",
+      "examples": [
+        "35 y/o",
+        "42 y.o.",
+        "28y/o",
+        "65 y/o",
+        "18 y.o"
+      ]
+    },
+    {
+      "id": "AG-004",
+      "name": "Number + \"years of age\"",
+      "template": "\\d{1,3}\\s*years?\\s*of\\s*age",
+      "examples": [
+        "35 years of age",
+        "65 years of age",
+        "18 years of age",
+        "42 years of age",
+        "3 years of age"
+      ]
+    },
+    {
+      "id": "AG-005",
+      "name": "Hyphenated age adjective",
+      "template": "\\d{1,3}-year-old",
+      "examples": [
+        "35-year-old",
+        "28-year-old",
+        "65-year-old",
+        "42-year-old",
+        "3-year-old"
+      ]
+    },
+    {
+      "id": "AG-006",
+      "name": "Adjective + noun (demographic)",
+      "template": "\\d{1,3}-year-old\\s+(male|female|man|woman|child|patient|employee|individual|person)",
+      "examples": [
+        "35-year-old male",
+        "28-year-old female",
+        "65-year-old patient",
+        "42-year-old employee",
+        "3-year-old child"
+      ]
+    },
+    {
+      "id": "AG-007",
+      "name": "Age range (dash)",
+      "template": "\\d{1,3}\\s*[-–]\\s*\\d{1,3}",
+      "examples": [
+        "25-34",
+        "18-24",
+        "35-44",
+        "55-64",
+        "65-74"
+      ]
+    },
+    {
+      "id": "AG-008",
+      "name": "Age range (word \"to\")",
+      "template": "\\d{1,3}\\s+to\\s+\\d{1,3}",
+      "examples": [
+        "25 to 34",
+        "18 to 24",
+        "35 to 44",
+        "55 to 64",
+        "65 to 74"
+      ]
+    },
+    {
+      "id": "AG-009",
+      "name": "Age with plus sign (open-ended)",
+      "template": "\\d{1,3}\\+",
+      "examples": [
+        "65+",
+        "18+",
+        "21+",
+        "55+",
+        "75+"
+      ]
+    },
+    {
+      "id": "AG-010",
+      "name": "Infant age — months",
+      "template": "\\d{1,2}\\s*(months?|mos?\\.?)\\s*(old)?",
+      "examples": [
+        "6 months old",
+        "18 months",
+        "6 mo old",
+        "3 mos.",
+        "24 months old"
+      ]
+    },
+    {
+      "id": "AG-011",
+      "name": "Infant age — weeks/days",
+      "template": "\\d{1,3}\\s*(weeks?|wks?|days?)\\s*(old)?",
+      "examples": [
+        "2 weeks old",
+        "10 days old",
+        "14 wks",
+        "6 weeks",
+        "3 days old"
+      ]
+    },
+    {
+      "id": "AG-012",
+      "name": "Hyphenated infant adjective",
+      "template": "\\d{1,2}-(month|week|day)-old",
+      "examples": [
+        "6-month-old",
+        "18-month-old",
+        "2-week-old",
+        "10-day-old",
+        "3-month-old"
+      ]
+    },
+    {
+      "id": "AG-013",
+      "name": "Bare numeric age",
+      "template": "\\d{1,3} (when in age-specific field)",
+      "examples": [
+        "35",
+        "42",
+        "28",
+        "65",
+        "18"
+      ]
+    },
+    {
+      "id": "AG-014",
+      "name": "Decade reference",
+      "template": "(early |mid-?|late )?\\d{2}s",
+      "examples": [
+        "30s",
+        "mid-40s",
+        "late 20s",
+        "early 60s",
+        "mid-50s"
+      ]
+    },
+    {
+      "id": "AG-015",
+      "name": "Written-out decade",
+      "template": "(twenties|thirties|forties|fifties|sixties|seventies|eighties|nineties|teens)",
+      "examples": [
+        "thirties",
+        "fifties",
+        "twenties",
+        "sixties",
+        "teens"
+      ]
+    },
+    {
+      "id": "AG-016",
+      "name": "Age category label",
+      "template": "(infant|toddler|child|adolescent|teenager|teen|young adult|adult|middle-aged|senior|elderly|geriatric|minor|juvenile|neonate|pediatric)",
+      "examples": [
+        "infant",
+        "teenager",
+        "adult",
+        "senior",
+        "elderly"
+      ]
+    },
+    {
+      "id": "AG-017",
+      "name": "Written-out number age",
+      "template": "(one|two|three|...|ninety-nine)\\s*(years?\\s*old)?",
+      "examples": [
+        "thirty-five years old",
+        "twenty-eight",
+        "sixty-five years old",
+        "forty-two",
+        "eighteen"
+      ]
+    },
+    {
+      "id": "AG-018",
+      "name": "Age in JSON",
+      "template": "\\d{1,3} or \"\\d{1,3}\\s*\\w*\"",
+      "examples": [
+        "{\"age\": 35}",
+        "{\"age\": \"35\"}",
+        "{\"age\": \"35 years\"}",
+        "{\"patient_age\": 65}",
+        "{\"age_group\": \"25-34\"}"
+      ]
+    },
+    {
+      "id": "AG-019",
+      "name": "Age in XML",
+      "template": ">\\d{1,3}<",
+      "examples": [
+        "`<age>35</age>`",
+        "`<age unit=\"years\">35</age>`",
+        "`<patient_age>65</patient_age>`",
+        "`<age value=\"35\"/>`",
+        "`<age_range>25-34</age_range>`"
+      ]
+    },
+    {
+      "id": "AG-020",
+      "name": "Approximate age",
+      "template": "(~|approx\\.?|approximately|about|around|nearly|roughly)\\s*\\d{1,3}",
+      "examples": [
+        "~35",
+        "approx. 65",
+        "approximately 42",
+        "about 28",
+        "around 55"
+      ]
+    },
+    {
+      "id": "AG-021",
+      "name": "All uppercase age string",
+      "template": "\\d+ (YEARS OLD|YRS OLD|Y/O)",
+      "examples": [
+        "35 YEARS OLD",
+        "42 YRS OLD",
+        "28 Y/O",
+        "65 YEARS OLD",
+        "18 YRS OLD"
+      ]
+    },
+    {
+      "id": "AG-022",
+      "name": "Ordinal age (birthday context)",
+      "template": "\\d{1,3}(st|nd|rd|th)",
+      "examples": [
+        "35th",
+        "21st",
+        "42nd",
+        "53rd",
+        "65th"
+      ]
+    }
+  ],
+  "CRIME": [
+    {
+      "id": "CR-001",
+      "name": "Single-word crime (lowercase)",
+      "template": "[a-z]+",
+      "examples": [
+        "murder",
+        "robbery",
+        "assault",
+        "fraud",
+        "arson"
+      ]
+    },
+    {
+      "id": "CR-002",
+      "name": "Single-word crime (title case)",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Murder",
+        "Robbery",
+        "Assault",
+        "Fraud",
+        "Arson"
+      ]
+    },
+    {
+      "id": "CR-003",
+      "name": "Single-word crime (uppercase)",
+      "template": "[A-Z]+",
+      "examples": [
+        "MURDER",
+        "ROBBERY",
+        "ASSAULT",
+        "FRAUD",
+        "ARSON"
+      ]
+    },
+    {
+      "id": "CR-004",
+      "name": "Multi-word crime",
+      "template": "[a-z]+(\\s[a-z]+)+",
+      "examples": [
+        "identity theft",
+        "money laundering",
+        "insider trading",
+        "domestic violence",
+        "sexual assault"
+      ]
+    },
+    {
+      "id": "CR-005",
+      "name": "Multi-word crime (title case)",
+      "template": "[A-Z][a-z]+(\\s[A-Z][a-z]+)+",
+      "examples": [
+        "Identity Theft",
+        "Money Laundering",
+        "Insider Trading",
+        "Domestic Violence",
+        "Sexual Assault"
+      ]
+    },
+    {
+      "id": "CR-006",
+      "name": "Multi-word crime (uppercase)",
+      "template": "[A-Z]+(\\s[A-Z]+)+",
+      "examples": [
+        "IDENTITY THEFT",
+        "MONEY LAUNDERING",
+        "INSIDER TRADING",
+        "DOMESTIC VIOLENCE",
+        "SEXUAL ASSAULT"
+      ]
+    },
+    {
+      "id": "CR-007",
+      "name": "Degree-qualified crime",
+      "template": "(first|second|third|1st|2nd|3rd)[- ]degree\\s+[a-z]+",
+      "examples": [
+        "first-degree murder",
+        "second degree assault",
+        "third-degree burglary",
+        "1st degree robbery",
+        "2nd degree manslaughter"
+      ]
+    },
+    {
+      "id": "CR-008",
+      "name": "Classification-qualified crime",
+      "template": "(felony|misdemeanor|aggravated|petty|grand|simple|gross)\\s+[a-z]+(\\s[a-z]+)?",
+      "examples": [
+        "felony assault",
+        "misdemeanor theft",
+        "aggravated assault",
+        "grand larceny",
+        "petty theft"
+      ]
+    },
+    {
+      "id": "CR-009",
+      "name": "Attempted / conspiracy crime",
+      "template": "(attempted|conspiracy to commit)\\s+[a-z]+(\\s[a-z]+)?",
+      "examples": [
+        "attempted murder",
+        "conspiracy to commit fraud",
+        "attempted robbery",
+        "attempted arson",
+        "conspiracy to commit money laundering"
+      ]
+    },
+    {
+      "id": "CR-010",
+      "name": "Crime with statute reference",
+      "template": "[Crime]\\s*\\(?(§|Section|sec\\.|18 U\\.S\\.C\\.|Penal Code|USC)\\s*§?\\s*\\d+[A-Za-z.()]*\\)?",
+      "examples": [
+        "Fraud (§ 1341)",
+        "Wire fraud, 18 U.S.C. § 1343",
+        "Embezzlement (Cal. Penal Code § 503)",
+        "Tax evasion (26 USC § 7201)",
+        "Computer fraud (18 USC § 1030)"
+      ]
+    },
+    {
+      "id": "CR-016",
+      "name": "Crime in JSON",
+      "template": "\"[crime term]\"",
+      "examples": [
+        "\"robbery\"",
+        "\"wire fraud\"",
+        "\"aggravated assault\"",
+        "\"identity theft\"",
+        "\"DUI\""
+      ]
+    },
+    {
+      "id": "CR-017",
+      "name": "Crime in XML",
+      "template": ">[crime term]<",
+      "examples": [
+        "`<crime>robbery</crime>`",
+        "`<offense>assault</offense>`",
+        "`<charge>wire fraud</charge>`",
+        "`<violation>DUI</violation>`",
+        "`<crime_type>burglary</crime_type>`"
+      ]
+    },
+    {
+      "id": "CR-018",
+      "name": "Hyphenated crime",
+      "template": "[a-z]+-[a-z]+(-[a-z]+)?",
+      "examples": [
+        "hit-and-run",
+        "break-and-enter",
+        "drive-by",
+        "strong-arm robbery",
+        "carjacking"
+      ]
+    },
+    {
+      "id": "CR-019",
+      "name": "Crime abbreviation / code",
+      "template": "[A-Z]{2,5} or code",
+      "examples": [
+        "DUI",
+        "DWI",
+        "RICO",
+        "CSA",
+        "GBH"
+      ]
+    },
+    {
+      "id": "CR-020",
+      "name": "Underscore-separated crime (system field)",
+      "template": "[a-z]+_[a-z]+(_[a-z]+)*",
+      "examples": [
+        "identity_theft",
+        "money_laundering",
+        "wire_fraud",
+        "aggravated_assault",
+        "domestic_violence"
+      ]
+    },
+    {
+      "id": "CR-021",
+      "name": "URL-encoded crime",
+      "template": "[a-z]+(%20|\\+)[a-z]+",
+      "examples": [
+        "identity+theft",
+        "money%20laundering",
+        "wire+fraud",
+        "domestic+violence",
+        "aggravated%20assault"
+      ]
+    }
+  ],
+  "NATIONALITY": [
+    {
+      "id": "NA-001",
+      "name": "Standard nationality adjective (Western)",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "American",
+        "British",
+        "German",
+        "Japanese",
+        "Indian"
+      ]
+    },
+    {
+      "id": "NA-002",
+      "name": "Standard nationality adjective (other)",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Australian",
+        "Brazilian",
+        "Canadian",
+        "French",
+        "Korean"
+      ]
+    },
+    {
+      "id": "NA-003",
+      "name": "Less common demonym",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Swiss",
+        "Dutch",
+        "Filipino",
+        "Thai",
+        "Czech"
+      ]
+    },
+    {
+      "id": "NA-004",
+      "name": "Dual / hyphenated nationality",
+      "template": "[A-Z][a-z]+-[A-Z][a-z]+",
+      "examples": [
+        "Japanese-American",
+        "Indian-Canadian",
+        "French-German",
+        "Korean-American",
+        "Nigerian-British"
+      ]
+    },
+    {
+      "id": "NA-005",
+      "name": "Slash-separated dual nationality",
+      "template": "[A-Z][a-z]+/[A-Z][a-z]+",
+      "examples": [
+        "British/Australian",
+        "American/Canadian",
+        "French/Belgian",
+        "German/Swiss",
+        "Indian/British"
+      ]
+    },
+    {
+      "id": "NA-006",
+      "name": "Nationality with \"citizen\" / \"national\"",
+      "template": "[A-Z][a-z]+\\s+(citizen|national|passport holder|resident)",
+      "examples": [
+        "American citizen",
+        "British national",
+        "German passport holder",
+        "Indian resident",
+        "Australian citizen"
+      ]
+    },
+    {
+      "id": "NA-007",
+      "name": "All lowercase",
+      "template": "[a-z]+",
+      "examples": [
+        "american",
+        "british",
+        "german",
+        "japanese",
+        "indian"
+      ]
+    },
+    {
+      "id": "NA-008",
+      "name": "All uppercase",
+      "template": "[A-Z]+",
+      "examples": [
+        "AMERICAN",
+        "BRITISH",
+        "GERMAN",
+        "JAPANESE",
+        "INDIAN"
+      ]
+    },
+    {
+      "id": "NA-009",
+      "name": "Nationality in JSON",
+      "template": "\"[Nationality]\"",
+      "examples": [
+        "\"American\"",
+        "\"British\"",
+        "\"German\"",
+        "\"Japanese\"",
+        "\"Indian\""
+      ]
+    },
+    {
+      "id": "NA-010",
+      "name": "Nationality in XML",
+      "template": ">[Nationality]<",
+      "examples": [
+        "`<nationality>American</nationality>`",
+        "`<citizenship>British</citizenship>`",
+        "`<national_origin>German</national_origin>`",
+        "`<nationality>Japanese</nationality>`",
+        "`<nationality>Indian</nationality>`"
+      ]
+    },
+    {
+      "id": "NA-011",
+      "name": "ISO-style nationality code",
+      "template": "[A-Z]{2} (mapping to demonym)",
+      "examples": [
+        "US",
+        "GB",
+        "DE",
+        "JP",
+        "IN"
+      ]
+    },
+    {
+      "id": "NA-013",
+      "name": "Nationality ending in \"-ish\"",
+      "template": "[A-Z][a-z]+ish",
+      "examples": [
+        "British",
+        "Irish",
+        "Spanish",
+        "Turkish",
+        "Swedish"
+      ]
+    },
+    {
+      "id": "NA-014",
+      "name": "Nationality ending in \"-an\" / \"-ian\"",
+      "template": "[A-Z][a-z]+(i?an)",
+      "examples": [
+        "American",
+        "Canadian",
+        "Australian",
+        "Indian",
+        "Mexican"
+      ]
+    },
+    {
+      "id": "NA-015",
+      "name": "Nationality ending in \"-ese\"",
+      "template": "[A-Z][a-z]+ese",
+      "examples": [
+        "Japanese",
+        "Chinese",
+        "Portuguese",
+        "Vietnamese",
+        "Burmese"
+      ]
+    },
+    {
+      "id": "NA-016",
+      "name": "Nationality ending in \"-i\"",
+      "template": "[A-Z][a-z]+i",
+      "examples": [
+        "Israeli",
+        "Pakistani",
+        "Iraqi",
+        "Kuwaiti",
+        "Emirati"
+      ]
+    },
+    {
+      "id": "NA-017",
+      "name": "Nationality ending in \"-ic\" / \"-ch\"",
+      "template": "[A-Z][a-z]+(ic|ch)",
+      "examples": [
+        "Arabic",
+        "Icelandic",
+        "Czech",
+        "French",
+        "Dutch"
+      ]
+    },
+    {
+      "id": "NA-019",
+      "name": "URL-encoded nationality",
+      "template": "[A-Za-z]+(%20|\\+)[A-Za-z]+",
+      "examples": [
+        "Japanese+American",
+        "Indian+Canadian",
+        "French+German",
+        "Korean+American",
+        "Nigerian+British"
+      ]
+    },
+    {
+      "id": "NAM-001",
+      "name": "French nationality adjectives",
+      "template": "[a-zà-öø-ÿ]+",
+      "examples": [
+        "français",
+        "française",
+        "allemand",
+        "américain",
+        "britannique"
+      ],
+      "language_filter": [
+        "fr",
+        "fr-CA"
+      ]
+    },
+    {
+      "id": "NAM-002",
+      "name": "German nationality adjectives",
+      "template": "[a-zäöüß]+",
+      "examples": [
+        "deutsch",
+        "französisch",
+        "amerikanisch",
+        "britisch",
+        "japanisch"
+      ],
+      "language_filter": [
+        "de"
+      ]
+    },
+    {
+      "id": "NAM-003",
+      "name": "Spanish nationality adjectives",
+      "template": "[a-zá-ú]+",
+      "examples": [
+        "español",
+        "francesa",
+        "alemán",
+        "estadounidense",
+        "brasileño"
+      ],
+      "language_filter": [
+        "es"
+      ]
+    },
+    {
+      "id": "NAM-004",
+      "name": "Italian nationality adjectives",
+      "template": "[a-zà-öø-ÿ]+",
+      "examples": [
+        "italiano",
+        "francese",
+        "tedesco",
+        "americano",
+        "giapponese"
+      ],
+      "language_filter": [
+        "it"
+      ]
+    },
+    {
+      "id": "NAM-005",
+      "name": "Portuguese nationality adjectives",
+      "template": "[a-zà-öø-ÿ]+",
+      "examples": [
+        "brasileiro",
+        "francês",
+        "alemão",
+        "americano",
+        "japonês"
+      ],
+      "language_filter": [
+        "pt-BR"
+      ]
+    },
+    {
+      "id": "NAM-006",
+      "name": "Japanese nationality (Katakana + 人)",
+      "template": "[\\u30A0-\\u30FF]+人",
+      "examples": [
+        "アメリカ人",
+        "フランス人",
+        "ドイツ人",
+        "イギリス人",
+        "ブラジル人"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "NAM-007",
+      "name": "Korean nationality (Hangul + 인/사람)",
+      "template": "[\\uAC00-\\uD7AF]+인",
+      "examples": [
+        "미국인",
+        "프랑스인",
+        "독일인",
+        "일본인",
+        "영국인"
+      ],
+      "language_filter": [
+        "ko"
+      ]
+    },
+    {
+      "id": "NAM-008",
+      "name": "Polish nationality adjectives",
+      "template": "[a-ząćęłńóśźż]+",
+      "examples": [
+        "polski",
+        "francuski",
+        "niemiecki",
+        "amerykański",
+        "japoński"
+      ],
+      "language_filter": [
+        "pl"
+      ]
+    },
+    {
+      "id": "NAM-009",
+      "name": "Dutch nationality adjectives",
+      "template": "[A-Za-z]+",
+      "examples": [
+        "Nederlands",
+        "Frans",
+        "Duits",
+        "Amerikaans",
+        "Japans"
+      ],
+      "language_filter": [
+        "nl"
+      ]
+    },
+    {
+      "id": "NAM-010",
+      "name": "Hebrew nationality (Hebrew script)",
+      "template": "[\\u0590-\\u05FF]+",
+      "examples": [
+        "ישראלי",
+        "אמריקאי",
+        "צרפתי",
+        "גרמני",
+        "בריטי"
+      ],
+      "language_filter": [
+        "he"
+      ]
+    }
+  ],
+  "RELIGION": [
+    {
+      "id": "RE-001",
+      "name": "Major religion name",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Christianity",
+        "Islam",
+        "Hinduism",
+        "Buddhism",
+        "Judaism"
+      ]
+    },
+    {
+      "id": "RE-002",
+      "name": "Additional religion names",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Sikhism",
+        "Jainism",
+        "Shintoism",
+        "Taoism",
+        "Zoroastrianism"
+      ]
+    },
+    {
+      "id": "RE-003",
+      "name": "Denomination / sect (Christian)",
+      "template": "[A-Z][a-z]+(\\s[A-Za-z]+)?",
+      "examples": [
+        "Catholic",
+        "Protestant",
+        "Pentecostal",
+        "Baptist",
+        "Methodist"
+      ]
+    },
+    {
+      "id": "RE-004",
+      "name": "Denomination / sect (Christian extended)",
+      "template": "[A-Z][a-z]+(\\s[A-Za-z]+)*",
+      "examples": [
+        "Eastern Orthodox",
+        "Roman Catholic",
+        "Seventh-day Adventist",
+        "Latter-day Saints",
+        "Jehovah's Witnesses"
+      ]
+    },
+    {
+      "id": "RE-005",
+      "name": "Denomination / sect (Islam)",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Sunni",
+        "Shia",
+        "Sufi",
+        "Ahmadiyya",
+        "Ibadi"
+      ]
+    },
+    {
+      "id": "RE-006",
+      "name": "Denomination / sect (Judaism)",
+      "template": "[A-Z][a-z]+\\s+Judaism",
+      "examples": [
+        "Orthodox Judaism",
+        "Reform Judaism",
+        "Conservative Judaism",
+        "Hasidic Judaism",
+        "Reconstructionist Judaism"
+      ]
+    },
+    {
+      "id": "RE-007",
+      "name": "Denomination / sect (Buddhism)",
+      "template": "[A-Z][a-z]+\\s+Buddhism",
+      "examples": [
+        "Theravada Buddhism",
+        "Mahayana Buddhism",
+        "Zen Buddhism",
+        "Tibetan Buddhism",
+        "Vajrayana Buddhism"
+      ]
+    },
+    {
+      "id": "RE-008",
+      "name": "Adherent noun form",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Christian",
+        "Muslim",
+        "Hindu",
+        "Buddhist",
+        "Jewish"
+      ]
+    },
+    {
+      "id": "RE-009",
+      "name": "Additional adherent forms",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Sikh",
+        "Jain",
+        "Atheist",
+        "Agnostic",
+        "Taoist"
+      ]
+    },
+    {
+      "id": "RE-010",
+      "name": "Non-religious / secular labels",
+      "template": "(None|N/A|Secular|Non-religious|No religion|Atheist|Agnostic|Prefer not to say|Spiritual but not religious|No preference)",
+      "examples": [
+        "None",
+        "Secular",
+        "Non-religious",
+        "Prefer not to say",
+        "Spiritual but not religious"
+      ]
+    },
+    {
+      "id": "RE-011",
+      "name": "Religion in JSON",
+      "template": "\"[Religion]\"",
+      "examples": [
+        "\"Christianity\"",
+        "\"Islam\"",
+        "\"Hindu\"",
+        "\"Catholic\"",
+        "\"None\""
+      ]
+    },
+    {
+      "id": "RE-012",
+      "name": "Religion in XML",
+      "template": ">[Religion]<",
+      "examples": [
+        "`<religion>Christianity</religion>`",
+        "`<faith>Islam</faith>`",
+        "`<denomination>Catholic</denomination>`",
+        "`<religion>None</religion>`",
+        "`<belief>Buddhist</belief>`"
+      ]
+    },
+    {
+      "id": "RE-013",
+      "name": "All lowercase",
+      "template": "[a-z]+",
+      "examples": [
+        "christianity",
+        "islam",
+        "hinduism",
+        "buddhism",
+        "judaism"
+      ]
+    },
+    {
+      "id": "RE-014",
+      "name": "All uppercase",
+      "template": "[A-Z]+",
+      "examples": [
+        "CHRISTIANITY",
+        "ISLAM",
+        "HINDUISM",
+        "BUDDHISM",
+        "JUDAISM"
+      ]
+    },
+    {
+      "id": "RE-015",
+      "name": "Religion with adjective form",
+      "template": "Adjective form used as value",
+      "examples": [
+        "Christian",
+        "Islamic",
+        "Hindu",
+        "Buddhist",
+        "Jewish"
+      ]
+    },
+    {
+      "id": "RE-017",
+      "name": "Hyphenated compound religion",
+      "template": "[A-Za-z]+-[A-Za-z]+",
+      "examples": [
+        "Judeo-Christian",
+        "Greco-Buddhist",
+        "Hindu-Buddhist",
+        "Judeo-Islamic",
+        "Indo-Islamic"
+      ]
+    },
+    {
+      "id": "RE-020",
+      "name": "Underscore-separated (system field)",
+      "template": "[a-z]+_[a-z]+",
+      "examples": [
+        "roman_catholic",
+        "orthodox_judaism",
+        "reform_judaism",
+        "tibetan_buddhism",
+        "none"
+      ]
+    }
+  ],
+  "POLITICAL_PARTY": [
+    {
+      "id": "PP-001",
+      "name": "Full party name (with \"Party\")",
+      "template": "[A-Z][a-z]+(\\s[A-Za-z']+)*\\s+Party",
+      "examples": [
+        "Democratic Party",
+        "Republican Party",
+        "Labour Party",
+        "Conservative Party",
+        "Green Party"
+      ]
+    },
+    {
+      "id": "PP-002",
+      "name": "Full party name (without \"Party\")",
+      "template": "[A-Z][a-z]+(\\s[A-Za-z']+)*",
+      "examples": [
+        "Bharatiya Janata Party",
+        "Indian National Congress",
+        "Social Democratic Party",
+        "Liberal Democrats",
+        "People's Party"
+      ]
+    },
+    {
+      "id": "PP-003",
+      "name": "Party abbreviation / acronym (US)",
+      "template": "[A-Z]{2,4}",
+      "examples": [
+        "DEM",
+        "GOP",
+        "REP",
+        "GRN",
+        "LIB"
+      ]
+    },
+    {
+      "id": "PP-004",
+      "name": "Party abbreviation (international)",
+      "template": "[A-Z]{2,5}",
+      "examples": [
+        "BJP",
+        "INC",
+        "CDU",
+        "SPD",
+        "ANC"
+      ]
+    },
+    {
+      "id": "PP-005",
+      "name": "Additional international abbreviations",
+      "template": "[A-Z]{2,5}",
+      "examples": [
+        "LDP",
+        "SNP",
+        "AAP",
+        "UKIP",
+        "AFD"
+      ]
+    },
+    {
+      "id": "PP-006",
+      "name": "Single-word party reference",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Democrat",
+        "Republican",
+        "Labour",
+        "Conservative",
+        "Independent"
+      ]
+    },
+    {
+      "id": "PP-007",
+      "name": "Informal adjective form",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Democratic",
+        "Republican",
+        "Libertarian",
+        "Progressive",
+        "Green"
+      ]
+    },
+    {
+      "id": "PP-008",
+      "name": "Party parenthetical (US political reporting)",
+      "template": "\\([A-Z](-[A-Z]{2})?\\)",
+      "examples": [
+        "(D-CA)",
+        "(R-TX)",
+        "(D-NY)",
+        "(R-FL)",
+        "(I-VT)"
+      ]
+    },
+    {
+      "id": "PP-009",
+      "name": "Party parenthetical (simple)",
+      "template": "\\([A-Z]\\)",
+      "examples": [
+        "(D)",
+        "(R)",
+        "(I)",
+        "(L)",
+        "(G)"
+      ]
+    },
+    {
+      "id": "PP-010",
+      "name": "Party parenthetical (international)",
+      "template": "\\([A-Za-z]+\\)",
+      "examples": [
+        "(Lab)",
+        "(Con)",
+        "(LD)",
+        "(SNP)",
+        "(Green)"
+      ]
+    },
+    {
+      "id": "PP-011",
+      "name": "\"None\" / Independent / Non-partisan",
+      "template": "(Independent|Non-partisan|Nonpartisan|No party affiliation|NPA|Unaffiliated|None|No Party Preference|NPP|Declined to State)",
+      "examples": [
+        "Independent",
+        "Non-partisan",
+        "No party affiliation",
+        "Unaffiliated",
+        "None"
+      ]
+    },
+    {
+      "id": "PP-012",
+      "name": "Ideological label (used as party proxy)",
+      "template": "(left|right|center|centre|far-left|far-right|center-left|center-right|centre-left|centre-right|progressive|moderate|libertarian|populist|socialist|communist|nationalist)",
+      "examples": [
+        "far-right",
+        "center-left",
+        "progressive",
+        "moderate",
+        "libertarian"
+      ]
+    },
+    {
+      "id": "PP-013",
+      "name": "All lowercase",
+      "template": "[a-z]+(\\s[a-z]+)*",
+      "examples": [
+        "democratic party",
+        "republican party",
+        "labour",
+        "conservative",
+        "green party"
+      ]
+    },
+    {
+      "id": "PP-014",
+      "name": "All uppercase",
+      "template": "[A-Z]+(\\s[A-Z]+)*",
+      "examples": [
+        "DEMOCRATIC PARTY",
+        "REPUBLICAN PARTY",
+        "LABOUR",
+        "CONSERVATIVE",
+        "GREEN PARTY"
+      ]
+    },
+    {
+      "id": "PP-015",
+      "name": "Party in JSON",
+      "template": "\"[Party name or code]\"",
+      "examples": [
+        "\"Democratic\"",
+        "\"Republican\"",
+        "\"Labour\"",
+        "\"Independent\"",
+        "\"BJP\""
+      ]
+    },
+    {
+      "id": "PP-016",
+      "name": "Party in XML",
+      "template": ">[Party]<",
+      "examples": [
+        "`<party>Democratic</party>`",
+        "`<political_party>Republican</political_party>`",
+        "`<party_affiliation>Labour</party_affiliation>`",
+        "`<registration>Independent</registration>`",
+        "`<party_code>DEM</party_code>`"
+      ]
+    },
+    {
+      "id": "PP-017",
+      "name": "Underscore-separated (system field)",
+      "template": "[a-z]+_[a-z]+",
+      "examples": [
+        "democratic_party",
+        "republican_party",
+        "labour_party",
+        "green_party",
+        "no_party_affiliation"
+      ]
+    },
+    {
+      "id": "PP-018",
+      "name": "URL-encoded party",
+      "template": "[A-Za-z]+(%20|\\+)[A-Za-z]+",
+      "examples": [
+        "Democratic+Party",
+        "Republican+Party",
+        "Labour+Party",
+        "Green+Party",
+        "No+Party+Affiliation"
+      ]
+    },
+    {
+      "id": "PP-020",
+      "name": "Coalition / combined party reference",
+      "template": "[Party]\\s*[-/&+]\\s*[Party]",
+      "examples": [
+        "CDU/CSU",
+        "Labour-Green",
+        "Liberal-National",
+        "SPD-Green",
+        "Congress-NCP"
+      ]
+    }
+  ],
+  "DOB": [
+    {
+      "id": "DOB-001",
+      "name": "ISO format",
+      "template": "\\d{4}-\\d{2}-\\d{2}",
+      "examples": [
+        "1989-03-15",
+        "1990-12-25",
+        "2001-01-01",
+        "1975-06-30",
+        "1965-11-05"
+      ]
+    },
+    {
+      "id": "DOB-002",
+      "name": "US format (MM/DD/YYYY)",
+      "template": "\\d{1,2}/\\d{1,2}/\\d{4}",
+      "examples": [
+        "03/15/1989",
+        "12/25/1990",
+        "01/01/2001",
+        "06/30/1975",
+        "11/05/1965"
+      ]
+    },
+    {
+      "id": "DOB-003",
+      "name": "US format short year (MM/DD/YY)",
+      "template": "\\d{1,2}/\\d{1,2}/\\d{2}",
+      "examples": [
+        "03/15/89",
+        "12/25/90",
+        "01/01/01",
+        "06/30/75",
+        "11/05/65"
+      ]
+    },
+    {
+      "id": "DOB-004",
+      "name": "European format (DD/MM/YYYY)",
+      "template": "\\d{1,2}/\\d{1,2}/\\d{4}",
+      "examples": [
+        "15/03/1989",
+        "25/12/1990",
+        "01/01/2001",
+        "30/06/1975",
+        "05/11/1965"
+      ]
+    },
+    {
+      "id": "DOB-005",
+      "name": "European dot format (DD.MM.YYYY)",
+      "template": "\\d{1,2}\\.\\d{1,2}\\.\\d{4}",
+      "examples": [
+        "15.03.1989",
+        "25.12.1990",
+        "01.01.2001",
+        "30.06.1975",
+        "05.11.1965"
+      ]
+    },
+    {
+      "id": "DOB-006",
+      "name": "European dash format (DD-MM-YYYY)",
+      "template": "\\d{1,2}-\\d{1,2}-\\d{4}",
+      "examples": [
+        "15-03-1989",
+        "25-12-1990",
+        "01-01-2001",
+        "30-06-1975",
+        "05-11-1965"
+      ]
+    },
+    {
+      "id": "DOB-007",
+      "name": "Written month — Month Day, Year",
+      "template": "(January|...|December)\\s+\\d{1,2},?\\s*\\d{4}",
+      "examples": [
+        "March 15, 1989",
+        "December 25, 1990",
+        "January 1, 2001",
+        "June 30, 1975",
+        "November 5, 1965"
+      ]
+    },
+    {
+      "id": "DOB-008",
+      "name": "Written month — Day Month Year",
+      "template": "\\d{1,2}(st|nd|rd|th)?\\s+(January|...|December),?\\s*\\d{4}",
+      "examples": [
+        "15 March 1989",
+        "25 December 1990",
+        "1st January 2001",
+        "30th June 1975",
+        "5 November 1965"
+      ]
+    },
+    {
+      "id": "DOB-009",
+      "name": "Abbreviated month — Mon DD, YYYY",
+      "template": "(Jan|...|Dec)\\.?\\s+\\d{1,2},?\\s*\\d{4}",
+      "examples": [
+        "Mar 15, 1989",
+        "Dec 25, 1990",
+        "Jan 1, 2001",
+        "Jun 30, 1975",
+        "Nov. 5, 1965"
+      ]
+    },
+    {
+      "id": "DOB-010",
+      "name": "Abbreviated month — DD-Mon-YYYY",
+      "template": "\\d{1,2}[-\\s](Jan|...|Dec)[-\\s]\\d{4}",
+      "examples": [
+        "15-Mar-1989",
+        "25-Dec-1990",
+        "01-Jan-2001",
+        "30 Jun 1975",
+        "05-Nov-1965"
+      ]
+    },
+    {
+      "id": "DOB-011",
+      "name": "Compact (no delimiters)",
+      "template": "\\d{8}",
+      "examples": [
+        "19890315",
+        "19901225",
+        "20010101",
+        "19750630",
+        "19651105"
+      ]
+    },
+    {
+      "id": "DOB-012",
+      "name": "ISO with timestamp",
+      "template": "\\d{4}-\\d{2}-\\d{2}T00:00:00(\\.000)?Z?",
+      "examples": [
+        "1989-03-15T00:00:00Z",
+        "1990-12-25T00:00:00.000Z",
+        "2001-01-01T00:00:00Z",
+        "1975-06-30T00:00:00Z",
+        "1965-11-05T00:00:00Z"
+      ]
+    },
+    {
+      "id": "DOB-013",
+      "name": "Month and day only (birthday without year)",
+      "template": "(January|...|December)\\s+\\d{1,2}(st|nd|rd|th)? or \\d{1,2}/\\d{1,2}",
+      "examples": [
+        "March 15",
+        "December 25",
+        "03/15",
+        "12/25",
+        "July 4th"
+      ]
+    },
+    {
+      "id": "DOB-014",
+      "name": "Year only",
+      "template": "\\d{4}",
+      "examples": [
+        "1989",
+        "1990",
+        "2001",
+        "1975",
+        "1965"
+      ]
+    },
+    {
+      "id": "DOB-015",
+      "name": "Month + year only",
+      "template": "(January|...|December|Jan|...|Dec)\\s+\\d{4} or \\d{2}/\\d{4}",
+      "examples": [
+        "March 1989",
+        "Mar 1989",
+        "12/1990",
+        "June 1975",
+        "03/1989"
+      ]
+    },
+    {
+      "id": "DOB-016",
+      "name": "DOB in JSON",
+      "template": "\"<date>\"",
+      "examples": [
+        "\"1989-03-15\"",
+        "\"03/15/1989\"",
+        "\"March 15, 1989\"",
+        "\"1989-03-15T00:00:00Z\"",
+        "\"15-Mar-1989\""
+      ]
+    },
+    {
+      "id": "DOB-017",
+      "name": "DOB in XML",
+      "template": "><date><",
+      "examples": [
+        "`<dob>1989-03-15</dob>`",
+        "`<date_of_birth>03/15/1989</date_of_birth>`",
+        "`<birth_date>1989-03-15</birth_date>`",
+        "`<birthday>March 15, 1989</birthday>`",
+        "`<born>1989-03-15T00:00:00Z</born>`"
+      ]
+    },
+    {
+      "id": "DOB-019",
+      "name": "All lowercase written DOB",
+      "template": "[a-z]+ \\d+, \\d{4}",
+      "examples": [
+        "march 15, 1989",
+        "december 25, 1990",
+        "january 1, 2001",
+        "june 30, 1975",
+        "november 5, 1965"
+      ]
+    },
+    {
+      "id": "DOB-020",
+      "name": "All uppercase written DOB",
+      "template": "[A-Z]+ \\d+, \\d{4}",
+      "examples": [
+        "MARCH 15, 1989",
+        "DECEMBER 25, 1990",
+        "JANUARY 1, 2001",
+        "JUNE 30, 1975",
+        "NOVEMBER 5, 1965"
+      ]
+    },
+    {
+      "id": "DOB-021",
+      "name": "DOB with apostrophe year",
+      "template": "(Jan|...|Dec)\\s+\\d{1,2},?\\s*'\\d{2}",
+      "examples": [
+        "Mar 15, '89",
+        "Dec 25, '90",
+        "Jan 1, '01",
+        "Jun 30, '75",
+        "Nov 5, '65"
+      ]
+    },
+    {
+      "id": "DOB-022",
+      "name": "URL-encoded DOB",
+      "template": "\\d{2}%2F\\d{2}%2F\\d{4} or \\d+/\\d+/\\d+",
+      "examples": [
+        "03%2F15%2F1989",
+        "12%2F25%2F1990",
+        "01%2F01%2F2001",
+        "03/15/1989",
+        "1989-03-15"
+      ]
+    }
+  ],
+  "JOB_POSITION": [
+    {
+      "id": "JP-001",
+      "name": "Standard two-word title",
+      "template": "[A-Z][a-z]+\\s+[A-Z][a-z]+",
+      "examples": [
+        "Software Engineer",
+        "Product Manager",
+        "Data Scientist",
+        "Business Analyst",
+        "System Administrator"
+      ]
+    },
+    {
+      "id": "JP-002",
+      "name": "Seniority prefix + title",
+      "template": "(Senior|Junior|Lead|Principal|Staff|Associate|Assistant|Entry-Level)\\s+[Title]",
+      "examples": [
+        "Senior Software Engineer",
+        "Junior Developer",
+        "Lead Architect",
+        "Principal Engineer",
+        "Staff Designer"
+      ]
+    },
+    {
+      "id": "JP-003",
+      "name": "C-level full title",
+      "template": "Chief\\s+[A-Z][a-z]+(\\s[A-Z][a-z]+)?\\s+Officer",
+      "examples": [
+        "Chief Executive Officer",
+        "Chief Technology Officer",
+        "Chief Financial Officer",
+        "Chief Operating Officer",
+        "Chief Information Officer"
+      ]
+    },
+    {
+      "id": "JP-004",
+      "name": "C-suite abbreviation",
+      "template": "C[A-Z]{1,4}O",
+      "examples": [
+        "CEO",
+        "CTO",
+        "CFO",
+        "COO",
+        "CISO"
+      ]
+    },
+    {
+      "id": "JP-005",
+      "name": "VP title",
+      "template": "(Executive |Senior |Group )?(Vice President|VP)(,?\\s*(of\\s+)?[A-Za-z\\s]+)?",
+      "examples": [
+        "Vice President of Engineering",
+        "VP Engineering",
+        "VP, Sales",
+        "Senior Vice President, Product",
+        "EVP, Global Operations"
+      ]
+    },
+    {
+      "id": "JP-006",
+      "name": "SVP / EVP abbreviation",
+      "template": "(SVP|EVP)(,?\\s*[A-Za-z\\s]+)?",
+      "examples": [
+        "SVP of Marketing",
+        "EVP, Global Operations",
+        "SVP Engineering",
+        "EVP Sales",
+        "SVP, Product"
+      ]
+    },
+    {
+      "id": "JP-007",
+      "name": "Director title",
+      "template": "(Senior |Executive |Managing |Associate |Regional |Global )?\\s*Director(,?\\s*(of\\s+)?[A-Za-z\\s]+)?",
+      "examples": [
+        "Director of Product",
+        "Sr. Director, Engineering",
+        "Managing Director",
+        "Executive Director",
+        "Regional Director, Sales"
+      ]
+    },
+    {
+      "id": "JP-008",
+      "name": "Manager title",
+      "template": "[A-Za-z]+\\s+Manager",
+      "examples": [
+        "Engineering Manager",
+        "Product Manager",
+        "Project Manager",
+        "Program Manager",
+        "Account Manager"
+      ]
+    },
+    {
+      "id": "JP-009",
+      "name": "Manager with prefix",
+      "template": "(Senior|Regional|General|Assistant|Deputy|Global)\\s+Manager",
+      "examples": [
+        "Senior Manager",
+        "Regional Manager",
+        "General Manager",
+        "Assistant Manager",
+        "Global Manager"
+      ]
+    },
+    {
+      "id": "JP-010",
+      "name": "Analyst title",
+      "template": "(Senior |Junior |Lead )?\\s*[A-Za-z]+\\s+Analyst",
+      "examples": [
+        "Business Analyst",
+        "Data Analyst",
+        "Financial Analyst",
+        "Security Analyst",
+        "Risk Analyst"
+      ]
+    },
+    {
+      "id": "JP-011",
+      "name": "Specialist / Coordinator title",
+      "template": "(Senior |Junior )?\\s*[A-Za-z]+\\s+(Specialist|Coordinator|Consultant|Advisor)",
+      "examples": [
+        "HR Specialist",
+        "Marketing Coordinator",
+        "IT Consultant",
+        "Compliance Specialist",
+        "Project Coordinator"
+      ]
+    },
+    {
+      "id": "JP-012",
+      "name": "Engineer / Developer title",
+      "template": "(Senior |Junior |Staff |Principal |Lead )?\\s*[A-Za-z]+\\s+(Engineer|Developer)",
+      "examples": [
+        "Software Engineer",
+        "Frontend Developer",
+        "Backend Engineer",
+        "DevOps Engineer",
+        "Full Stack Developer"
+      ]
+    },
+    {
+      "id": "JP-013",
+      "name": "Architect title",
+      "template": "(Senior |Principal |Lead |Chief )?\\s*[A-Za-z]+\\s+Architect",
+      "examples": [
+        "Solutions Architect",
+        "Platform Architect",
+        "Enterprise Architect",
+        "Cloud Architect",
+        "Security Architect"
+      ]
+    },
+    {
+      "id": "JP-014",
+      "name": "Administrator / Admin title",
+      "template": "(Senior |Junior )?\\s*[A-Za-z]+\\s+(Administrator|Admin)",
+      "examples": [
+        "System Administrator",
+        "Database Administrator",
+        "Network Administrator",
+        "ServiceNow Administrator",
+        "Sys Admin"
+      ]
+    },
+    {
+      "id": "JP-017",
+      "name": "Title with level/band",
+      "template": "[Title]\\s*(L\\d|Level\\s*\\d|Band\\s*\\d|Grade\\s*\\d|IC\\d|M\\d|P\\d|T\\d)",
+      "examples": [
+        "Software Engineer L5",
+        "Product Manager, Level 6",
+        "Staff Engineer (IC5)",
+        "Engineering Manager (M1)",
+        "L4 SDE"
+      ]
+    },
+    {
+      "id": "JP-018",
+      "name": "Title with department",
+      "template": "[Title],?\\s*[-–/|]\\s*[Department]",
+      "examples": [
+        "Software Engineer, Platform Team",
+        "Product Manager, Growth",
+        "Senior Engineer, Infrastructure",
+        "Director of Engineering - Cloud",
+        "VP, Sales – North America"
+      ]
+    },
+    {
+      "id": "JP-020",
+      "name": "ITIL process role",
+      "template": "[Process]\\s+(Manager|Owner|Analyst|Coordinator)",
+      "examples": [
+        "Change Manager",
+        "Incident Manager",
+        "Problem Manager",
+        "Release Manager",
+        "Service Desk Manager"
+      ]
+    },
+    {
+      "id": "JP-021",
+      "name": "All lowercase title",
+      "template": "[a-z\\s]+",
+      "examples": [
+        "software engineer",
+        "product manager",
+        "data scientist",
+        "devops engineer",
+        "business analyst"
+      ]
+    },
+    {
+      "id": "JP-022",
+      "name": "All uppercase title",
+      "template": "[A-Z\\s]+",
+      "examples": [
+        "SOFTWARE ENGINEER",
+        "PRODUCT MANAGER",
+        "DATA SCIENTIST",
+        "DEVOPS ENGINEER",
+        "BUSINESS ANALYST"
+      ]
+    },
+    {
+      "id": "JP-023",
+      "name": "Underscore-separated (system field)",
+      "template": "[a-z]+_[a-z]+(_[a-z]+)*",
+      "examples": [
+        "software_engineer",
+        "senior_product_manager",
+        "data_scientist",
+        "devops_engineer",
+        "project_manager"
+      ]
+    },
+    {
+      "id": "JP-024",
+      "name": "Dash-separated",
+      "template": "[a-z]+-[a-z]+(-[a-z]+)*",
+      "examples": [
+        "software-engineer",
+        "senior-software-engineer",
+        "product-manager",
+        "data-scientist",
+        "devops-engineer"
+      ]
+    },
+    {
+      "id": "JP-025",
+      "name": "Title in JSON",
+      "template": "\"[Title]\"",
+      "examples": [
+        "\"Software Engineer\"",
+        "\"Senior Product Manager\"",
+        "\"CEO\"",
+        "\"VP, Engineering\"",
+        "\"Data Scientist\""
+      ]
+    },
+    {
+      "id": "JP-026",
+      "name": "Title in XML",
+      "template": ">[Title]<",
+      "examples": [
+        "`<title>Software Engineer</title>`",
+        "`<job_title>Senior Product Manager</job_title>`",
+        "`<position>Data Scientist</position>`",
+        "`<role>DevOps Engineer</role>`",
+        "`<designation>Principal Architect</designation>`"
+      ]
+    },
+    {
+      "id": "JP-027",
+      "name": "CamelCase title",
+      "template": "[A-Z][a-z]+[A-Z][a-z]+",
+      "examples": [
+        "SoftwareEngineer",
+        "ProductManager",
+        "DataScientist",
+        "DevOpsEngineer",
+        "BusinessAnalyst"
+      ]
+    },
+    {
+      "id": "JP-028",
+      "name": "Title with \"of\" / \"for\" / \"in\"",
+      "template": "[Role] (of|for|in) [Domain]",
+      "examples": [
+        "Head of Engineering",
+        "Director of Sales",
+        "Manager of IT",
+        "VP of Marketing",
+        "Head of People"
+      ]
+    },
+    {
+      "id": "JP-029",
+      "name": "Intern / Trainee / Apprentice",
+      "template": "[A-Za-z]+\\s+(Intern|Trainee|Apprentice|Fellow|Extern)",
+      "examples": [
+        "Software Engineering Intern",
+        "Product Management Trainee",
+        "Data Science Intern",
+        "IT Apprentice",
+        "Research Fellow"
+      ]
+    },
+    {
+      "id": "JP-030",
+      "name": "Contractor / Consultant / Freelancer",
+      "template": "(Independent |Senior )?(Contractor|Consultant|Freelancer|Temp|Contingent Worker)",
+      "examples": [
+        "Independent Contractor",
+        "Senior Consultant",
+        "Freelancer",
+        "Temp",
+        "Contingent Worker"
+      ]
+    },
+    {
+      "id": "JP-032",
+      "name": "URL-encoded title",
+      "template": "[A-Za-z]+(%20|\\+)[A-Za-z]+",
+      "examples": [
+        "Software+Engineer",
+        "Senior%20Product%20Manager",
+        "Data+Scientist",
+        "DevOps+Engineer",
+        "Business%20Analyst"
+      ]
+    },
+    {
+      "id": "JPM-001",
+      "name": "French job titles",
+      "template": "(Directeur|Directrice|Ingénieur|Responsable|Chef|Analyste|Consultant|Développeur|Architecte|Technicien)\\s+(de |du |des |d')?[a-zà-ö\\s]+",
+      "examples": [
+        "Directeur Général",
+        "Ingénieur Logiciel",
+        "Responsable des Ressources Humaines",
+        "Chef de Projet",
+        "Analyste de Données"
+      ],
+      "language_filter": [
+        "fr",
+        "fr-CA"
+      ]
+    },
+    {
+      "id": "JPM-002",
+      "name": "German job titles",
+      "template": "(Geschäftsführer|Ingenieur|Leiter|Berater|Entwickler|Architekt|Analyst|Techniker|Direktor|Sachbearbeiter)(\\s+[A-Za-zäöü]+)*",
+      "examples": [
+        "Geschäftsführer",
+        "Software-Ingenieur",
+        "Projektleiter",
+        "Datenbank-Entwickler",
+        "IT-Berater"
+      ],
+      "language_filter": [
+        "de"
+      ]
+    },
+    {
+      "id": "JPM-003",
+      "name": "Japanese job titles (Kanji)",
+      "template": "[\\u4E00-\\u9FFF]+(長|員|士|師|者|官|役)",
+      "examples": [
+        "社長",
+        "部長",
+        "課長",
+        "エンジニア",
+        "マネージャー"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "JPM-004",
+      "name": "Dutch job titles",
+      "template": "(Directeur|Manager|Ingenieur|Adviseur|Ontwikkelaar|Analist|Medewerker|Hoofd|Consultant)\\s+[a-z\\s]*",
+      "examples": [
+        "Directeur",
+        "Software Ontwikkelaar",
+        "Projectmanager",
+        "Financieel Analist",
+        "HR Medewerker"
+      ],
+      "language_filter": [
+        "nl"
+      ]
+    },
+    {
+      "id": "JPM-005",
+      "name": "Spanish job titles",
+      "template": "(Director|Gerente|Ingeniero|Analista|Consultor|Desarrollador|Arquitecto|Coordinador|Jefe|Técnico)\\s+(de\\s+)?[a-zá-ú\\s]+",
+      "examples": [
+        "Director General",
+        "Ingeniero de Software",
+        "Gerente de Proyecto",
+        "Analista de Datos",
+        "Jefe de Ventas"
+      ],
+      "language_filter": [
+        "es"
+      ]
+    },
+    {
+      "id": "JPM-006",
+      "name": "Italian job titles",
+      "template": "(Direttore|Ingegnere|Responsabile|Analista|Consulente|Sviluppatore|Architetto|Coordinatore|Tecnico|Capo)\\s+(di\\s+)?[a-zà-ö\\s]+",
+      "examples": [
+        "Direttore Generale",
+        "Ingegnere del Software",
+        "Responsabile IT",
+        "Analista Aziendale",
+        "Capo Progetto"
+      ],
+      "language_filter": [
+        "it"
+      ]
+    },
+    {
+      "id": "JPM-007",
+      "name": "Portuguese job titles",
+      "template": "(Diretor|Gerente|Engenheiro|Analista|Consultor|Desenvolvedor|Arquiteto|Coordenador|Técnico|Chefe)\\s+(de\\s+)?[a-zà-ö\\s]+",
+      "examples": [
+        "Diretor Executivo",
+        "Engenheiro de Software",
+        "Gerente de Projetos",
+        "Analista de Sistemas",
+        "Coordenador de TI"
+      ],
+      "language_filter": [
+        "pt-BR"
+      ]
+    },
+    {
+      "id": "JPM-008",
+      "name": "Korean job titles (Hangul)",
+      "template": "[\\uAC00-\\uD7AF]+(장|원|사|관|감|임|리)",
+      "examples": [
+        "대표이사",
+        "부장",
+        "과장",
+        "엔지니어",
+        "개발자"
+      ],
+      "language_filter": [
+        "ko"
+      ]
+    },
+    {
+      "id": "JPM-009",
+      "name": "Polish job titles",
+      "template": "(Dyrektor|Kierownik|Inżynier|Analityk|Konsultant|Programista|Specjalista|Koordynator|Technik)\\s+[a-ząćęłńóśźż\\s]*",
+      "examples": [
+        "Dyrektor Generalny",
+        "Inżynier Oprogramowania",
+        "Kierownik Projektu",
+        "Analityk Danych",
+        "Specjalista HR"
+      ],
+      "language_filter": [
+        "pl"
+      ]
+    },
+    {
+      "id": "JPM-010",
+      "name": "Hungarian job titles",
+      "template": "(Igazgató|Vezető|Mérnök|Elemző|Tanácsadó|Fejlesztő|Koordinátor|Technikus)\\s*[a-záéíóöőúüű\\s]*",
+      "examples": [
+        "Vezérigazgató",
+        "Szoftvermérnök",
+        "Projektmenedzser",
+        "Üzleti elemző",
+        "IT vezető"
+      ],
+      "language_filter": [
+        "hu"
+      ]
+    }
+  ],
+  "ORGANIZATION": [
+    {
+      "id": "OR-001",
+      "name": "Corporate name + Inc.",
+      "template": "[A-Z][A-Za-z&. ]+,?\\s*Inc\\.?",
+      "examples": [
+        "Apple Inc.",
+        "Amazon.com, Inc.",
+        "Meta Platforms, Inc.",
+        "ServiceNow, Inc.",
+        "NVIDIA, Inc."
+      ]
+    },
+    {
+      "id": "OR-002",
+      "name": "Corporate name + Corporation/Corp.",
+      "template": "[A-Z][A-Za-z&. ]+\\s+(Corporation|Corp\\.?)",
+      "examples": [
+        "Microsoft Corporation",
+        "Toyota Motor Corp.",
+        "Oracle Corporation",
+        "Intel Corporation",
+        "Lockheed Martin Corp."
+      ]
+    },
+    {
+      "id": "OR-003",
+      "name": "Corporate name + LLC",
+      "template": "[A-Z][A-Za-z&. ]+\\s+LLC",
+      "examples": [
+        "Google LLC",
+        "SpaceX LLC",
+        "Deloitte Consulting LLC",
+        "OpenAI LLC",
+        "Palantir Technologies LLC"
+      ]
+    },
+    {
+      "id": "OR-004",
+      "name": "Corporate name + Ltd./Limited",
+      "template": "[A-Z][A-Za-z&. ]+\\s+(Ltd\\.?|Limited)",
+      "examples": [
+        "Samsung Electronics Co., Ltd.",
+        "Tata Consultancy Services Ltd.",
+        "BP PLC",
+        "Infosys Limited",
+        "Wipro Limited"
+      ]
+    },
+    {
+      "id": "OR-005",
+      "name": "Corporate name + GmbH/AG/S.A./PLC",
+      "template": "[Org]\\s+(GmbH|AG|S\\.A\\.|PLC|N\\.V\\.|B\\.V\\.|S\\.p\\.A\\.|S\\.r\\.l\\.|KG|AB|A/S|Oy|AS)",
+      "examples": [
+        "Siemens AG",
+        "SAP SE",
+        "Volkswagen AG",
+        "Royal Dutch Shell PLC",
+        "Airbus S.A."
+      ]
+    },
+    {
+      "id": "OR-006",
+      "name": "Corporate name + Pty Ltd (Australia/SA)",
+      "template": "[Org]\\s+Pty\\.?\\s*Ltd\\.?",
+      "examples": [
+        "Atlassian Pty Ltd",
+        "Canva Pty Ltd",
+        "BHP Pty Ltd",
+        "CSL Limited",
+        "Telstra Pty Ltd"
+      ]
+    },
+    {
+      "id": "OR-007",
+      "name": "Organization without legal suffix",
+      "template": "[A-Z][A-Za-z]+(\\s[A-Za-z]+)*",
+      "examples": [
+        "ServiceNow",
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Salesforce"
+      ]
+    },
+    {
+      "id": "OR-008",
+      "name": "Single-word brand/org",
+      "template": "[A-Z][a-z]+ or [A-Z]+",
+      "examples": [
+        "Apple",
+        "Meta",
+        "Tesla",
+        "Oracle",
+        "IBM"
+      ]
+    },
+    {
+      "id": "OR-009",
+      "name": "Acronym organization",
+      "template": "[A-Z]{2,6}",
+      "examples": [
+        "NASA",
+        "FBI",
+        "CIA",
+        "WHO",
+        "UNESCO"
+      ]
+    },
+    {
+      "id": "OR-010",
+      "name": "Additional acronyms",
+      "template": "[A-Z]{2,6}",
+      "examples": [
+        "NATO",
+        "UNICEF",
+        "IMF",
+        "ASEAN",
+        "OPEC"
+      ]
+    },
+    {
+      "id": "OR-011",
+      "name": "\"The\" prefix organization",
+      "template": "The [A-Z][a-z]+(\\s[A-Za-z]+)*",
+      "examples": [
+        "The World Bank",
+        "The New York Times",
+        "The United Nations",
+        "The Red Cross",
+        "The Federal Reserve"
+      ]
+    },
+    {
+      "id": "OR-012",
+      "name": "University",
+      "template": "(University of [Name]|[Name] University)",
+      "examples": [
+        "University of California",
+        "Stanford University",
+        "Harvard University",
+        "Oxford University",
+        "MIT"
+      ]
+    },
+    {
+      "id": "OR-013",
+      "name": "Institute / College",
+      "template": "[Name] (Institute|College|Academy|School) (of [Name])?",
+      "examples": [
+        "Massachusetts Institute of Technology",
+        "Georgia Institute of Technology",
+        "Indian Institute of Technology",
+        "Berklee College of Music",
+        "Royal Academy of Arts"
+      ]
+    },
+    {
+      "id": "OR-014",
+      "name": "Government agency (US)",
+      "template": "(Department|Bureau|Office|Agency|Commission|Administration|Service|Authority) of [Name]",
+      "examples": [
+        "Department of Defense",
+        "Federal Bureau of Investigation",
+        "Internal Revenue Service",
+        "Securities and Exchange Commission",
+        "Environmental Protection Agency"
+      ]
+    },
+    {
+      "id": "OR-015",
+      "name": "Government agency (international)",
+      "template": "Ministry of [Name] or national agency",
+      "examples": [
+        "Ministry of Health",
+        "Ministry of Finance",
+        "Home Office",
+        "Bundesamt für Migration",
+        "Agence nationale de sécurité"
+      ]
+    },
+    {
+      "id": "OR-017",
+      "name": "Organization with DBA / former name",
+      "template": "[Org] (d/b/a|dba|formerly|aka|f/k/a|now) [Org]",
+      "examples": [
+        "Alphabet Inc. dba Google",
+        "Meta Platforms d/b/a Facebook",
+        "Twitter (now X Corp.)",
+        "ABC Inc. f/k/a DEF Corp",
+        "BigCo aka Big Company"
+      ]
+    },
+    {
+      "id": "OR-018",
+      "name": "Organization + division/department",
+      "template": "[Org]\\s*[-–/|,]\\s*[Division]",
+      "examples": [
+        "ServiceNow - Engineering",
+        "Microsoft, Azure Division",
+        "Google / Cloud Platform",
+        "Amazon | AWS",
+        "Meta – Reality Labs"
+      ]
+    },
+    {
+      "id": "OR-019",
+      "name": "Stock ticker",
+      "template": "[A-Z]{1,5}",
+      "examples": [
+        "NOW",
+        "MSFT",
+        "GOOGL",
+        "AMZN",
+        "AAPL"
+      ]
+    },
+    {
+      "id": "OR-020",
+      "name": "Ticker with exchange prefix",
+      "template": "[Exchange]:\\s*[A-Z]{1,5}",
+      "examples": [
+        "NASDAQ: NOW",
+        "NYSE: JPM",
+        "NASDAQ: MSFT",
+        "NYSE: IBM",
+        "NASDAQ: AMZN"
+      ]
+    },
+    {
+      "id": "OR-021",
+      "name": "Organization from email domain",
+      "template": "[a-z]+\\.(com|org|edu|gov|net|co\\.[a-z]{2})",
+      "examples": [
+        "servicenow.com",
+        "microsoft.com",
+        "google.com",
+        "amazon.com",
+        "stanford.edu"
+      ]
+    },
+    {
+      "id": "OR-022",
+      "name": "Organization + location qualifier",
+      "template": "[Org],?\\s*[City/Region]",
+      "examples": [
+        "ServiceNow, San Diego",
+        "Microsoft Redmond",
+        "Google Mountain View",
+        "Amazon Seattle",
+        "Apple Cupertino"
+      ]
+    },
+    {
+      "id": "OR-023",
+      "name": "Organization in JSON",
+      "template": "\"[Org]\"",
+      "examples": [
+        "\"ServiceNow\"",
+        "\"Microsoft Corporation\"",
+        "\"Google LLC\"",
+        "\"Amazon Web Services\"",
+        "\"Bank of America\""
+      ]
+    },
+    {
+      "id": "OR-024",
+      "name": "Organization in XML",
+      "template": ">[Org]<",
+      "examples": [
+        "`<company>ServiceNow</company>`",
+        "`<organization>Microsoft</organization>`",
+        "`<employer>Google LLC</employer>`",
+        "`<vendor>AWS</vendor>`",
+        "`<customer>Bank of America</customer>`"
+      ]
+    },
+    {
+      "id": "OR-025",
+      "name": "All lowercase",
+      "template": "[a-z\\s]+",
+      "examples": [
+        "servicenow",
+        "microsoft",
+        "google",
+        "amazon",
+        "salesforce"
+      ]
+    },
+    {
+      "id": "OR-026",
+      "name": "All uppercase",
+      "template": "[A-Z\\s]+",
+      "examples": [
+        "SERVICENOW",
+        "MICROSOFT",
+        "GOOGLE",
+        "AMAZON",
+        "SALESFORCE"
+      ]
+    },
+    {
+      "id": "OR-027",
+      "name": "CamelCase / concatenated",
+      "template": "[A-Z][a-z]+[A-Z][a-z]+ or [a-z]+[A-Z][a-z]+",
+      "examples": [
+        "ServiceNow",
+        "YouTube",
+        "LinkedIn",
+        "WordPress",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "OR-028",
+      "name": "Underscore-separated",
+      "template": "[a-z]+_[a-z]+(_[a-z]+)*",
+      "examples": [
+        "service_now",
+        "amazon_web_services",
+        "bank_of_america",
+        "jpmorgan_chase",
+        "general_motors"
+      ]
+    },
+    {
+      "id": "OR-029",
+      "name": "Dash-separated",
+      "template": "[a-z]+-[a-z]+(-[a-z]+)*",
+      "examples": [
+        "service-now",
+        "amazon-web-services",
+        "bank-of-america",
+        "hewlett-packard",
+        "rolls-royce"
+      ]
+    },
+    {
+      "id": "OR-032",
+      "name": "URL-encoded org",
+      "template": "[A-Za-z]+(%20|\\+)[A-Za-z]+",
+      "examples": [
+        "Bank+of+America",
+        "Amazon%20Web%20Services",
+        "JPMorgan+Chase",
+        "General+Motors",
+        "Johnson+%26+Johnson"
+      ]
+    },
+    {
+      "id": "OR-033",
+      "name": "Organization with ampersand",
+      "template": "[Org]\\s*[&+]\\s*[Org]",
+      "examples": [
+        "Johnson & Johnson",
+        "Procter & Gamble",
+        "Ernst & Young",
+        "AT&T",
+        "Tiffany & Co."
+      ]
+    },
+    {
+      "id": "OR-034",
+      "name": "Organization with dot in name",
+      "template": "[A-Za-z]+\\.[A-Za-z]+",
+      "examples": [
+        "Amazon.com",
+        "Hotels.com",
+        "Weather.com",
+        "Ask.com",
+        "Booking.com"
+      ]
+    },
+    {
+      "id": "ORM-001",
+      "name": "French legal suffixes",
+      "template": "[Org]\\s+(SA|SAS|SARL|S\\.A\\.|S\\.A\\.S\\.|S\\.A\\.R\\.L\\.|Société Anonyme|Établissement)",
+      "examples": [
+        "Société Générale SA",
+        "TotalEnergies SE",
+        "BNP Paribas SA",
+        "Dassault Aviation SAS",
+        "Bouygues SARL"
+      ],
+      "language_filter": [
+        "fr",
+        "fr-CA"
+      ]
+    },
+    {
+      "id": "ORM-002",
+      "name": "German legal suffixes",
+      "template": "[Org]\\s+(GmbH|AG|KG|OHG|e\\.V\\.|GmbH & Co\\. KG|SE)",
+      "examples": [
+        "Siemens AG",
+        "Volkswagen AG",
+        "Bosch GmbH",
+        "Allianz SE",
+        "BMW AG"
+      ],
+      "language_filter": [
+        "de"
+      ]
+    },
+    {
+      "id": "ORM-003",
+      "name": "Japanese organization (Kanji)",
+      "template": "(株式会社|有限会社)[\\u4E00-\\u9FFF]+ or [\\u4E00-\\u9FFF]+(株式会社|有限会社|合同会社)",
+      "examples": [
+        "株式会社トヨタ",
+        "ソニーグループ株式会社",
+        "任天堂株式会社",
+        "合同会社DMM",
+        "有限会社山田製作所"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "ORM-004",
+      "name": "Dutch legal suffixes",
+      "template": "[Org]\\s+(B\\.V\\.|N\\.V\\.|VOF|C\\.V\\.|Stichting|Coöperatie)",
+      "examples": [
+        "Philips N.V.",
+        "Royal Dutch Shell N.V.",
+        "ASML Holding N.V.",
+        "ING Groep N.V.",
+        "Stichting Pensioenfonds ABP"
+      ],
+      "language_filter": [
+        "nl"
+      ]
+    },
+    {
+      "id": "ORM-005",
+      "name": "Brazilian Portuguese legal suffixes",
+      "template": "[Org]\\s+(Ltda\\.?|S\\.A\\.|S/A|EIRELI|ME|EPP)",
+      "examples": [
+        "Petrobras S.A.",
+        "Itaú Unibanco S.A.",
+        "Natura Cosméticos S/A",
+        "Magazine Luiza S.A.",
+        "Embraer S.A."
+      ],
+      "language_filter": [
+        "pt-BR"
+      ]
+    },
+    {
+      "id": "ORM-006",
+      "name": "Spanish legal suffixes",
+      "template": "[Org]\\s+(S\\.A\\.|S\\.L\\.|S\\.L\\.U\\.|S\\.C\\.|Sociedad Anónima|Sociedad Limitada)",
+      "examples": [
+        "Banco Santander S.A.",
+        "Telefónica S.A.",
+        "Inditex S.A.",
+        "Iberdrola S.L.",
+        "BBVA S.A."
+      ],
+      "language_filter": [
+        "es"
+      ]
+    },
+    {
+      "id": "ORM-007",
+      "name": "Italian legal suffixes",
+      "template": "[Org]\\s+(S\\.p\\.A\\.|S\\.r\\.l\\.|S\\.a\\.s\\.|S\\.n\\.c\\.)",
+      "examples": [
+        "Eni S.p.A.",
+        "Fiat Chrysler S.p.A.",
+        "Ferrero S.p.A.",
+        "Luxottica S.p.A.",
+        "Generali S.p.A."
+      ],
+      "language_filter": [
+        "it"
+      ]
+    },
+    {
+      "id": "ORM-008",
+      "name": "Swedish legal suffixes",
+      "template": "[Org]\\s+(AB|HB|KB|Ekonomisk förening)",
+      "examples": [
+        "Volvo AB",
+        "Ericsson AB",
+        "IKEA AB",
+        "H&M AB",
+        "Spotify AB"
+      ],
+      "language_filter": [
+        "sv"
+      ]
+    },
+    {
+      "id": "ORM-009",
+      "name": "Finnish legal suffixes",
+      "template": "[Org]\\s+(Oy|Oyj|Osk|Ky)",
+      "examples": [
+        "Nokia Oyj",
+        "Kone Oyj",
+        "Wärtsilä Oyj",
+        "Stora Enso Oyj",
+        "Finnair Oyj"
+      ],
+      "language_filter": [
+        "fi"
+      ]
+    },
+    {
+      "id": "ORM-010",
+      "name": "Korean organization (Hangul + Hanja)",
+      "template": "[\\uAC00-\\uD7AF]+(주식회사|㈜|그룹|은행|대학교)",
+      "examples": [
+        "삼성전자",
+        "현대자동차",
+        "LG전자",
+        "SK하이닉스",
+        "카카오"
+      ],
+      "language_filter": [
+        "ko"
+      ]
+    },
+    {
+      "id": "ORM-011",
+      "name": "Polish legal suffixes",
+      "template": "[Org]\\s+(S\\.A\\.|Sp\\.\\s*z\\s*o\\.o\\.|Sp\\.j\\.|S\\.K\\.A\\.)",
+      "examples": [
+        "PKN Orlen S.A.",
+        "PKO Bank Polski S.A.",
+        "CD Projekt S.A.",
+        "Allegro Sp. z o.o.",
+        "PZU S.A."
+      ],
+      "language_filter": [
+        "pl"
+      ]
+    },
+    {
+      "id": "ORM-012",
+      "name": "Hungarian legal suffixes",
+      "template": "[Org]\\s+(Zrt\\.|Kft\\.|Bt\\.|Nyrt\\.)",
+      "examples": [
+        "MOL Nyrt.",
+        "OTP Bank Nyrt.",
+        "Magyar Telekom Nyrt.",
+        "Richter Gedeon Nyrt.",
+        "Wizz Air Zrt."
+      ],
+      "language_filter": [
+        "hu"
+      ]
+    },
+    {
+      "id": "ORM-013",
+      "name": "Czech legal suffixes",
+      "template": "[Org]\\s+(a\\.s\\.|s\\.r\\.o\\.|v\\.o\\.s\\.|k\\.s\\.)",
+      "examples": [
+        "Škoda Auto a.s.",
+        "ČEZ a.s.",
+        "Avast Software s.r.o.",
+        "Komerční banka a.s.",
+        "Česká spořitelna a.s."
+      ],
+      "language_filter": [
+        "cs"
+      ]
+    },
+    {
+      "id": "ORM-014",
+      "name": "Norwegian legal suffixes",
+      "template": "[Org]\\s+(AS|ASA|ANS|DA)",
+      "examples": [
+        "Equinor ASA",
+        "DNB ASA",
+        "Telenor ASA",
+        "Yara International ASA",
+        "Norsk Hydro ASA"
+      ],
+      "language_filter": [
+        "no"
+      ]
+    },
+    {
+      "id": "ORM-015",
+      "name": "Hebrew organization names",
+      "template": "[\\u0590-\\u05FF]+(\\s[\\u0590-\\u05FF]+)*(בע״מ|בע\"מ)?",
+      "examples": [
+        "בנק לאומי",
+        "טבע תעשיות רוקחות",
+        "חברת חשמל",
+        "אל על",
+        "מלנוקס"
+      ],
+      "language_filter": [
+        "he"
+      ]
+    }
+  ],
+  "SALARY": [
+    {
+      "id": "SA-001",
+      "name": "USD annual salary",
+      "template": "\\$\\s*\\d{1,3}(,\\d{3})*(\\.\\d{2})?",
+      "examples": [
+        "$120,000",
+        "$75,000",
+        "$150,000",
+        "$95,000.00",
+        "$200,000"
+      ]
+    },
+    {
+      "id": "SA-002",
+      "name": "EUR annual salary",
+      "template": "€\\s*\\d{1,3}(,\\d{3})*(\\.\\d{2})?",
+      "examples": [
+        "€95,000",
+        "€110,000",
+        "€75,000",
+        "€130,000",
+        "€85,000"
+      ]
+    },
+    {
+      "id": "SA-003",
+      "name": "GBP annual salary",
+      "template": "£\\s*\\d{1,3}(,\\d{3})*(\\.\\d{2})?",
+      "examples": [
+        "£85,000",
+        "£65,000",
+        "£120,000",
+        "£95,000",
+        "£55,000"
+      ]
+    },
+    {
+      "id": "SA-004",
+      "name": "JPY annual salary",
+      "template": "¥\\s*\\d{1,3}(,\\d{3})*",
+      "examples": [
+        "¥12,000,000",
+        "¥8,000,000",
+        "¥15,000,000",
+        "¥6,500,000",
+        "¥10,000,000"
+      ]
+    },
+    {
+      "id": "SA-005",
+      "name": "INR annual salary",
+      "template": "₹\\s*\\d+(,\\d{2})*(,\\d{3})?",
+      "examples": [
+        "₹15,00,000",
+        "₹25,00,000",
+        "₹12,50,000",
+        "₹8,00,000",
+        "₹1,20,00,000"
+      ]
+    },
+    {
+      "id": "SA-006",
+      "name": "K shorthand (USD)",
+      "template": "\\$\\s*\\d+(\\.\\d+)?\\s*[Kk]",
+      "examples": [
+        "$120K",
+        "$120k",
+        "$95K",
+        "$150K",
+        "$75k"
+      ]
+    },
+    {
+      "id": "SA-007",
+      "name": "K shorthand (other currencies)",
+      "template": "[€£¥₹]\\s*\\d+(\\.\\d+)?\\s*[Kk]",
+      "examples": [
+        "€95K",
+        "£85k",
+        "¥12M",
+        "₹15L",
+        "€110K"
+      ]
+    },
+    {
+      "id": "SA-008",
+      "name": "M shorthand (millions)",
+      "template": "[$€£¥₹]\\s*\\d+(\\.\\d+)?\\s*[Mm]",
+      "examples": [
+        "$1.2M",
+        "€1.5M",
+        "£1M",
+        "¥12M",
+        "$2.5M"
+      ]
+    },
+    {
+      "id": "SA-009",
+      "name": "Salary range (same currency)",
+      "template": "[$€£¥₹]\\d+[Kk]?\\s*[-–to]+\\s*[$€£¥₹]?\\d+[Kk]?",
+      "examples": [
+        "$100K-$150K",
+        "$100,000 - $150,000",
+        "€80K–€120K",
+        "£60K-£90K",
+        "$90,000 to $130,000"
+      ]
+    },
+    {
+      "id": "SA-010",
+      "name": "Salary range with \"between\"",
+      "template": "between\\s*[$€£¥₹]\\d+[Kk]?\\s*and\\s*[$€£¥₹]?\\d+[Kk]?",
+      "examples": [
+        "between $100K and $150K",
+        "between €80K and €120K",
+        "between £60K and £90K",
+        "between $90,000 and $130,000",
+        "between ₹12L and ₹18L"
+      ]
+    },
+    {
+      "id": "SA-011",
+      "name": "Hourly rate",
+      "template": "[$€£¥₹]\\s*\\d+(\\.\\d{2})?\\s*(/hr|/hour|per hour|hourly)",
+      "examples": [
+        "$55/hr",
+        "$55/hour",
+        "$55 per hour",
+        "€45/hr",
+        "£35 per hour"
+      ]
+    },
+    {
+      "id": "SA-012",
+      "name": "Weekly rate",
+      "template": "[$€£¥₹]\\s*\\d+[,.\\d]*\\s*(/wk|/week|per week|weekly)",
+      "examples": [
+        "$2,200/week",
+        "$2,200 per week",
+        "€1,800/wk",
+        "£1,500 weekly",
+        "$2,000/week"
+      ]
+    },
+    {
+      "id": "SA-013",
+      "name": "Monthly rate",
+      "template": "[$€£¥₹]\\s*\\d+[,.\\d]*\\s*(/mo|/month|per month|monthly)",
+      "examples": [
+        "$10,000/month",
+        "$10,000 per month",
+        "€8,000/mo",
+        "£7,500 monthly",
+        "₹1,25,000/month"
+      ]
+    },
+    {
+      "id": "SA-014",
+      "name": "Annual qualifier",
+      "template": "[$€£¥₹]\\d+[,.\\d]*[Kk]?\\s*(per year|per annum|annually|/yr|/year|p\\.a\\.)",
+      "examples": [
+        "$120,000 per year",
+        "$120K/yr",
+        "€95,000 per annum",
+        "£85,000 p.a.",
+        "$120,000 annually"
+      ]
+    },
+    {
+      "id": "SA-015",
+      "name": "ISO currency code + amount",
+      "template": "[A-Z]{3}\\s+\\d+[,.\\d]*[Kk]?",
+      "examples": [
+        "USD 120,000",
+        "EUR 95,000",
+        "GBP 85,000",
+        "JPY 12,000,000",
+        "INR 1,500,000"
+      ]
+    },
+    {
+      "id": "SA-016",
+      "name": "Amount + ISO currency code",
+      "template": "\\d+[,.\\d]*[Kk]?\\s+[A-Z]{3}",
+      "examples": [
+        "120,000 USD",
+        "95,000 EUR",
+        "85,000 GBP",
+        "120K USD",
+        "95K EUR"
+      ]
+    },
+    {
+      "id": "SA-017",
+      "name": "Indian lakhs/crores",
+      "template": "₹?\\s*\\d+(\\.\\d+)?\\s*(LPA|lpa|lakhs?|crores?|L|Cr|lac)",
+      "examples": [
+        "₹15 LPA",
+        "15 lakhs per annum",
+        "₹1.5 Cr",
+        "25 LPA",
+        "12.5L"
+      ]
+    },
+    {
+      "id": "SA-018",
+      "name": "Compensation component",
+      "template": "(base|bonus|equity|stock|RSU|sign-on|signing bonus|relocation|OTE|total comp|total compensation|TC)[:=\\s]+[$€£¥₹]\\s*\\d+[,.\\d]*[Kk]?",
+      "examples": [
+        "base: $120K",
+        "bonus: $20K",
+        "RSU: $50K/year",
+        "OTE: $200K",
+        "total comp: $180K"
+      ]
+    },
+    {
+      "id": "SA-019",
+      "name": "Bare numeric salary",
+      "template": "\\d{5,8}(\\.\\d{2})?",
+      "examples": [
+        "120000",
+        "95000",
+        "150000",
+        "75000.00",
+        "200000"
+      ]
+    },
+    {
+      "id": "SA-020",
+      "name": "Salary in JSON",
+      "template": "\\d+ or \"[$€£¥₹]?\\d+[,.\\d]*[Kk]?\"",
+      "examples": [
+        "{\"salary\": 120000}",
+        "{\"salary\": \"$120,000\"}",
+        "{\"base_salary\": 120000}",
+        "{\"hourly_rate\": 55}",
+        "{\"salary_range\": {\"min\": 100000, \"max\": 150000}}"
+      ]
+    },
+    {
+      "id": "SA-021",
+      "name": "Salary in XML",
+      "template": ">\\d+< or >$\\d+,\\d+<",
+      "examples": [
+        "`<salary>120000</salary>`",
+        "`<salary currency=\"USD\">120000</salary>`",
+        "`<base_salary>120000</base_salary>`",
+        "`<hourly_rate>55.00</hourly_rate>`",
+        "`<total_comp>180000</total_comp>`"
+      ]
+    },
+    {
+      "id": "SA-022",
+      "name": "\"Six figures\" / vague expression",
+      "template": "(six|seven|five)[- ]figure(s| salary| income)? or low|mid|high [range]",
+      "examples": [
+        "six figures",
+        "six-figure salary",
+        "low six figures",
+        "high five figures",
+        "seven figures"
+      ]
+    },
+    {
+      "id": "SA-023",
+      "name": "European decimal notation",
+      "template": "[$€£]\\s*\\d{1,3}(\\.\\d{3})*(,\\d{2})? (dot = thousands, comma = decimal)",
+      "examples": [
+        "€120.000",
+        "€95.000,00",
+        "£85.000",
+        "€110.000,00",
+        "$120.000"
+      ]
+    },
+    {
+      "id": "SA-024",
+      "name": "All uppercase salary string",
+      "template": "[$€£¥₹]\\d+[,.\\d]*\\s*[A-Z/]+",
+      "examples": [
+        "$120,000 PER YEAR",
+        "$55 PER HOUR",
+        "$120K ANNUALLY",
+        "€95,000 P.A.",
+        "£85K/YR"
+      ]
+    },
+    {
+      "id": "SA-025",
+      "name": "Salary with plus sign",
+      "template": "[$€£¥₹]\\d+[Kk]?\\+",
+      "examples": [
+        "$100K+",
+        "$150K+",
+        "€80K+",
+        "£60K+",
+        "$120,000+"
+      ]
+    },
+    {
+      "id": "SA-026",
+      "name": "URL-encoded salary",
+      "template": "%24\\d+ or \\$\\d+",
+      "examples": [
+        "%24120000",
+        "%24120%2C000",
+        "$120%2C000",
+        "%2495000",
+        "%24150K"
+      ]
+    },
+    {
+      "id": "SAM-001",
+      "name": "Euro salary (FR/DE/NL/IT/ES)",
+      "template": "\\d{1,3}(\\.\\d{3})*(,\\d{2})?\\s*€ or €\\s*\\d{1,3}(\\.\\d{3})*(,\\d{2})?",
+      "examples": [
+        "95.000 €",
+        "€95.000",
+        "120.000,00 €",
+        "€110.000",
+        "85.000 €"
+      ],
+      "language_filter": [
+        "fr",
+        "fr-CA",
+        "de",
+        "nl",
+        "it",
+        "es"
+      ]
+    },
+    {
+      "id": "SAM-002",
+      "name": "Japanese Yen salary",
+      "template": "¥?\\d{1,4}(,\\d{3})*\\s*(円|万円)?",
+      "examples": [
+        "¥12,000,000",
+        "1200万円",
+        "¥8,000,000",
+        "年収800万円",
+        "¥15,000,000"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "SAM-003",
+      "name": "Brazilian Real salary",
+      "template": "R\\$\\s*\\d{1,3}(\\.\\d{3})*(,\\d{2})?",
+      "examples": [
+        "R$ 15.000,00",
+        "R$ 25.000",
+        "R$ 8.500,00",
+        "R$ 120.000,00",
+        "R$ 350.000"
+      ],
+      "language_filter": [
+        "pt-BR"
+      ]
+    },
+    {
+      "id": "SAM-004",
+      "name": "Swedish Krona salary",
+      "template": "\\d{1,3}(\\s?\\d{3})*\\s*(kr|SEK|kronor)",
+      "examples": [
+        "45 000 kr",
+        "55000 SEK",
+        "720 000 kronor",
+        "38 500 kr",
+        "SEK 480 000"
+      ],
+      "language_filter": [
+        "sv"
+      ]
+    },
+    {
+      "id": "SAM-005",
+      "name": "Norwegian Krone salary",
+      "template": "\\d{1,3}(\\s?\\d{3})*\\s*(kr|NOK|kroner)",
+      "examples": [
+        "550 000 kr",
+        "NOK 650 000",
+        "480 000 kroner",
+        "720 000 NOK",
+        "380 000 kr"
+      ],
+      "language_filter": [
+        "no"
+      ]
+    },
+    {
+      "id": "SAM-006",
+      "name": "Czech Koruna salary",
+      "template": "\\d{1,3}(\\s?\\d{3})*\\s*(Kč|CZK)",
+      "examples": [
+        "65 000 Kč",
+        "CZK 85 000",
+        "120 000 Kč",
+        "45 000 Kč",
+        "CZK 1 200 000"
+      ],
+      "language_filter": [
+        "cs"
+      ]
+    },
+    {
+      "id": "SAM-007",
+      "name": "Hungarian Forint salary",
+      "template": "\\d{1,3}(\\s?\\d{3})*\\s*(Ft|HUF|forint)",
+      "examples": [
+        "750 000 Ft",
+        "HUF 1 200 000",
+        "550 000 Ft",
+        "950 000 HUF",
+        "400 000 forint"
+      ],
+      "language_filter": [
+        "hu"
+      ]
+    },
+    {
+      "id": "SAM-008",
+      "name": "Israeli Shekel salary",
+      "template": "₪?\\s*\\d{1,3}(,\\d{3})*(\\.\\d{2})?\\s*(₪|ש\"ח|NIS|ILS)?",
+      "examples": [
+        "₪25,000",
+        "35,000 ש\"ח",
+        "NIS 18,000",
+        "₪42,000",
+        "ILS 30,000"
+      ],
+      "language_filter": [
+        "he"
+      ]
+    },
+    {
+      "id": "SAM-009",
+      "name": "Korean Won salary",
+      "template": "\\d{1,4}(,\\d{3})*\\s*(원|만원|₩|KRW)",
+      "examples": [
+        "₩60,000,000",
+        "6000만원",
+        "KRW 72,000,000",
+        "₩45,000,000",
+        "연봉 5500만원"
+      ],
+      "language_filter": [
+        "ko"
+      ]
+    },
+    {
+      "id": "SAM-010",
+      "name": "Polish Zloty salary",
+      "template": "\\d{1,3}(\\s?\\d{3})*\\s*(zł|PLN|złotych)",
+      "examples": [
+        "15 000 zł",
+        "PLN 25 000",
+        "8 500 zł",
+        "120 000 PLN",
+        "18 000 złotych"
+      ],
+      "language_filter": [
+        "pl"
+      ]
+    },
+    {
+      "id": "SAM-011",
+      "name": "Finnish salary (Euro with space thousands)",
+      "template": "\\d{1,3}(\\s\\d{3})*\\s*€",
+      "examples": [
+        "48 000 €",
+        "65 000 €",
+        "95 000 €",
+        "120 000 €",
+        "38 000 €"
+      ],
+      "language_filter": [
+        "fi"
+      ]
+    }
+  ],
+  "SEX_ORIENTATION": [
+    {
+      "id": "SO-001",
+      "name": "Standard orientation term (heterosexual)",
+      "template": "[Hh]eterosexual",
+      "examples": [
+        "Heterosexual",
+        "heterosexual",
+        "HETEROSEXUAL",
+        "Hetero",
+        "hetero"
+      ]
+    },
+    {
+      "id": "SO-002",
+      "name": "Standard orientation term (homosexual)",
+      "template": "[Hh]omosexual",
+      "examples": [
+        "Homosexual",
+        "homosexual",
+        "HOMOSEXUAL",
+        "Homo",
+        "homo"
+      ]
+    },
+    {
+      "id": "SO-003",
+      "name": "Gay",
+      "template": "[Gg]ay",
+      "examples": [
+        "Gay",
+        "gay",
+        "GAY",
+        "gay male",
+        "gay man"
+      ]
+    },
+    {
+      "id": "SO-004",
+      "name": "Lesbian",
+      "template": "[Ll]esbian",
+      "examples": [
+        "Lesbian",
+        "lesbian",
+        "LESBIAN",
+        "Lesbian woman",
+        "lesbian female"
+      ]
+    },
+    {
+      "id": "SO-005",
+      "name": "Bisexual",
+      "template": "[Bb]isexual",
+      "examples": [
+        "Bisexual",
+        "bisexual",
+        "BISEXUAL",
+        "Bi",
+        "bi"
+      ]
+    },
+    {
+      "id": "SO-006",
+      "name": "Pansexual",
+      "template": "[Pp]ansexual",
+      "examples": [
+        "Pansexual",
+        "pansexual",
+        "PANSEXUAL",
+        "Pan",
+        "pan"
+      ]
+    },
+    {
+      "id": "SO-007",
+      "name": "Asexual",
+      "template": "[Aa]sexual",
+      "examples": [
+        "Asexual",
+        "asexual",
+        "ASEXUAL",
+        "Ace",
+        "ace"
+      ]
+    },
+    {
+      "id": "SO-008",
+      "name": "Queer",
+      "template": "[Qq]ueer",
+      "examples": [
+        "Queer",
+        "queer",
+        "QUEER",
+        "Genderqueer",
+        "genderqueer"
+      ]
+    },
+    {
+      "id": "SO-009",
+      "name": "Straight",
+      "template": "[Ss]traight",
+      "examples": [
+        "Straight",
+        "straight",
+        "STRAIGHT",
+        "str8",
+        "Str8"
+      ]
+    },
+    {
+      "id": "SO-010",
+      "name": "Questioning",
+      "template": "[Qq]uestioning",
+      "examples": [
+        "Questioning",
+        "questioning",
+        "QUESTIONING",
+        "Questioning/Unsure",
+        "questioning/unsure"
+      ]
+    },
+    {
+      "id": "SO-011",
+      "name": "Demisexual",
+      "template": "[Dd]emisexual",
+      "examples": [
+        "Demisexual",
+        "demisexual",
+        "DEMISEXUAL",
+        "Demi",
+        "demi"
+      ]
+    },
+    {
+      "id": "SO-012",
+      "name": "Aromantic",
+      "template": "[Aa]romantic",
+      "examples": [
+        "Aromantic",
+        "aromantic",
+        "AROMANTIC",
+        "Aro",
+        "aro"
+      ]
+    },
+    {
+      "id": "SO-013",
+      "name": "Two-Spirit",
+      "template": "[Tt]wo[- ][Ss]pirit",
+      "examples": [
+        "Two-Spirit",
+        "two-spirit",
+        "Two Spirit",
+        "two spirit",
+        "TWO-SPIRIT"
+      ]
+    },
+    {
+      "id": "SO-014",
+      "name": "LGBTQ+ umbrella acronyms",
+      "template": "LGBT[QIA+]*",
+      "examples": [
+        "LGBT",
+        "LGBTQ",
+        "LGBTQ+",
+        "LGBTQIA",
+        "LGBTQIA+"
+      ]
+    },
+    {
+      "id": "SO-015",
+      "name": "Same-sex descriptor",
+      "template": "[Ss]ame[- ]sex",
+      "examples": [
+        "Same-sex",
+        "same-sex",
+        "Same sex",
+        "same sex",
+        "SAME-SEX"
+      ]
+    },
+    {
+      "id": "SO-017",
+      "name": "Prefer not to say / Decline",
+      "template": "(Prefer not to say|Prefer not to disclose|Declined|Not disclosed|N/A|Undisclosed|Choose not to disclose|Rather not say)",
+      "examples": [
+        "Prefer not to say",
+        "Prefer not to disclose",
+        "Declined",
+        "N/A",
+        "Undisclosed"
+      ]
+    },
+    {
+      "id": "SO-018",
+      "name": "Orientation in JSON",
+      "template": "\"[orientation]\"",
+      "examples": [
+        "\"Heterosexual\"",
+        "\"Bisexual\"",
+        "\"Gay\"",
+        "\"Lesbian\"",
+        "\"Prefer not to say\""
+      ]
+    },
+    {
+      "id": "SO-019",
+      "name": "Orientation in XML",
+      "template": ">[orientation]<",
+      "examples": [
+        "`<sexual_orientation>Heterosexual</sexual_orientation>`",
+        "`<orientation>Bisexual</orientation>`",
+        "`<sexual_identity>Gay</sexual_identity>`",
+        "`<orientation>Lesbian</orientation>`",
+        "`<sexual_orientation>Prefer not to say</sexual_orientation>`"
+      ]
+    },
+    {
+      "id": "SO-021",
+      "name": "Underscore-separated (system field)",
+      "template": "[a-z]+(_[a-z]+)?",
+      "examples": [
+        "heterosexual",
+        "bisexual",
+        "gay",
+        "same_sex",
+        "prefer_not_to_say"
+      ]
+    },
+    {
+      "id": "SO-022",
+      "name": "Orientation code",
+      "template": "[A-Z]{2,4} (system code)",
+      "examples": [
+        "HET",
+        "HOM",
+        "BIS",
+        "PAN",
+        "ASX"
+      ]
+    },
+    {
+      "id": "SO-024",
+      "name": "URL-encoded orientation",
+      "template": "[A-Za-z]+(%20|\\+)[A-Za-z]+",
+      "examples": [
+        "Prefer+not+to+say",
+        "Same%20sex",
+        "Two%20Spirit",
+        "Prefer%20not%20to%20disclose",
+        "Not+disclosed"
+      ]
+    }
+  ],
+  "STATE": [
+    {
+      "id": "ST-001",
+      "name": "Full US state name",
+      "template": "[A-Z][a-z]+(\\s[A-Z][a-z]+)?",
+      "examples": [
+        "California",
+        "New York",
+        "Texas",
+        "Massachusetts",
+        "North Carolina"
+      ]
+    },
+    {
+      "id": "ST-002",
+      "name": "Full US state (compound)",
+      "template": "[A-Z][a-z]+\\s[A-Z][a-z]+",
+      "examples": [
+        "New Jersey",
+        "South Dakota",
+        "West Virginia",
+        "North Dakota",
+        "Rhode Island"
+      ]
+    },
+    {
+      "id": "ST-003",
+      "name": "US state 2-letter abbreviation (USPS)",
+      "template": "[A-Z]{2}",
+      "examples": [
+        "CA",
+        "NY",
+        "TX",
+        "FL",
+        "MA"
+      ]
+    },
+    {
+      "id": "ST-004",
+      "name": "Old-style US state abbreviation (with period)",
+      "template": "[A-Z][a-z]+\\.",
+      "examples": [
+        "Calif.",
+        "Mass.",
+        "Penn.",
+        "Conn.",
+        "Minn."
+      ]
+    },
+    {
+      "id": "ST-006",
+      "name": "Canadian province full name",
+      "template": "[A-Z][a-z]+(\\s[A-Z][a-z]+)?",
+      "examples": [
+        "Ontario",
+        "Quebec",
+        "British Columbia",
+        "Alberta",
+        "Manitoba"
+      ]
+    },
+    {
+      "id": "ST-007",
+      "name": "Canadian province abbreviation",
+      "template": "[A-Z]{2}",
+      "examples": [
+        "ON",
+        "QC",
+        "BC",
+        "AB",
+        "MB"
+      ]
+    },
+    {
+      "id": "ST-008",
+      "name": "Indian state full name",
+      "template": "[A-Z][a-z]+(\\s[A-Z][a-z]+)?",
+      "examples": [
+        "Maharashtra",
+        "Tamil Nadu",
+        "Karnataka",
+        "Telangana",
+        "Uttar Pradesh"
+      ]
+    },
+    {
+      "id": "ST-009",
+      "name": "Indian state abbreviation",
+      "template": "[A-Z]{2}",
+      "examples": [
+        "MH",
+        "TN",
+        "KA",
+        "TS",
+        "UP"
+      ]
+    },
+    {
+      "id": "ST-010",
+      "name": "Australian state full name",
+      "template": "[A-Z][a-z]+(\\s[A-Z][a-z]+)*",
+      "examples": [
+        "New South Wales",
+        "Queensland",
+        "Victoria",
+        "Western Australia",
+        "South Australia"
+      ]
+    },
+    {
+      "id": "ST-011",
+      "name": "Australian state abbreviation",
+      "template": "[A-Z]{2,3}",
+      "examples": [
+        "NSW",
+        "QLD",
+        "VIC",
+        "WA",
+        "SA"
+      ]
+    },
+    {
+      "id": "ST-012",
+      "name": "German state (Bundesland)",
+      "template": "[A-Z][a-z]+(-[A-Z][a-z]+)?",
+      "examples": [
+        "Bavaria",
+        "Baden-Württemberg",
+        "North Rhine-Westphalia",
+        "Saxony",
+        "Hesse"
+      ]
+    },
+    {
+      "id": "ST-013",
+      "name": "UK constituent country / region",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "England",
+        "Scotland",
+        "Wales",
+        "Northern Ireland",
+        "Cornwall"
+      ]
+    },
+    {
+      "id": "ST-014",
+      "name": "State with country context",
+      "template": "[State], [Country]",
+      "examples": [
+        "California, US",
+        "Maharashtra, India",
+        "Ontario, Canada",
+        "Queensland, Australia",
+        "Bavaria, Germany"
+      ]
+    },
+    {
+      "id": "ST-015",
+      "name": "State in JSON",
+      "template": "\"[State or code]\"",
+      "examples": [
+        "\"California\"",
+        "\"CA\"",
+        "\"Maharashtra\"",
+        "\"MH\"",
+        "\"Ontario\""
+      ]
+    },
+    {
+      "id": "ST-016",
+      "name": "State in XML",
+      "template": ">[State]< or state=\"[code]\"",
+      "examples": [
+        "`<state>California</state>`",
+        "`<state code=\"CA\"/>`",
+        "`<state_code>NY</state_code>`",
+        "`<province>Ontario</province>`",
+        "`<region>Bavaria</region>`"
+      ]
+    },
+    {
+      "id": "ST-017",
+      "name": "All lowercase",
+      "template": "[a-z]+(\\s[a-z]+)?",
+      "examples": [
+        "california",
+        "new york",
+        "texas",
+        "maharashtra",
+        "ontario"
+      ]
+    },
+    {
+      "id": "ST-018",
+      "name": "All uppercase",
+      "template": "[A-Z]+(\\s[A-Z]+)?",
+      "examples": [
+        "CALIFORNIA",
+        "NEW YORK",
+        "TEXAS",
+        "MAHARASHTRA",
+        "ONTARIO"
+      ]
+    },
+    {
+      "id": "ST-019",
+      "name": "Missing spaces (compound state)",
+      "template": "[A-Z][a-z]+[A-Z][a-z]+",
+      "examples": [
+        "NewYork",
+        "NorthCarolina",
+        "SouthDakota",
+        "WestVirginia",
+        "NewJersey"
+      ]
+    },
+    {
+      "id": "ST-021",
+      "name": "URL-encoded state",
+      "template": "[A-Za-z]+(%20|\\+)[A-Za-z]+",
+      "examples": [
+        "New+York",
+        "North%20Carolina",
+        "South+Dakota",
+        "West%20Virginia",
+        "New+Jersey"
+      ]
+    },
+    {
+      "id": "ST-022",
+      "name": "Japanese prefecture",
+      "template": "[A-Z][a-z]+(-[a-z]+)?",
+      "examples": [
+        "Tokyo",
+        "Osaka",
+        "Hokkaido",
+        "Kyoto",
+        "Kanagawa"
+      ]
+    },
+    {
+      "id": "ST-023",
+      "name": "Chinese province",
+      "template": "[A-Z][a-z]+",
+      "examples": [
+        "Guangdong",
+        "Sichuan",
+        "Zhejiang",
+        "Jiangsu",
+        "Shandong"
+      ]
+    },
+    {
+      "id": "ST-024",
+      "name": "Brazilian state",
+      "template": "[A-Z][a-z]+(\\s[A-Za-z]+)* or [A-Z]{2}",
+      "examples": [
+        "São Paulo",
+        "Rio de Janeiro",
+        "Minas Gerais",
+        "SP",
+        "RJ"
+      ]
+    },
+    {
+      "id": "ST-025",
+      "name": "Mexican state",
+      "template": "[A-Z][a-z]+(\\s[A-Za-z]+)?",
+      "examples": [
+        "Jalisco",
+        "Nuevo León",
+        "Chihuahua",
+        "Quintana Roo",
+        "Baja California"
+      ]
+    }
+  ],
+  "ADDRESS": [
+    {
+      "id": "AD-001",
+      "name": "Full US address (single line)",
+      "template": "\\d+ [Street], [City], [ST] \\d{5}(-\\d{4})?",
+      "examples": [
+        "123 Main Street, Austin, TX 78701",
+        "456 Broadway Ave, New York, NY 10001",
+        "789 Market St, San Francisco, CA 94105",
+        "1600 Amphitheatre Pkwy, Mountain View, CA 94043",
+        "350 Fifth Avenue, New York, NY 10118"
+      ]
+    },
+    {
+      "id": "AD-002",
+      "name": "US address with apartment/suite",
+      "template": "\\d+ [Street], (Apt|Suite|Ste|Unit|#) [X], [City], [ST] \\d{5}",
+      "examples": [
+        "123 Main St, Apt 4B, Austin, TX 78701",
+        "456 Broadway, Suite 500, New York, NY 10001",
+        "789 Market St, Unit 201, San Francisco, CA 94105",
+        "100 King St, Ste 1400, Toronto, ON M5V 1J2",
+        "2025 Oak Ave, #3C, Dallas, TX 75201"
+      ]
+    },
+    {
+      "id": "AD-003",
+      "name": "US address with ZIP+4",
+      "template": "\\d+ [Street], [City], [ST] \\d{5}-\\d{4}",
+      "examples": [
+        "123 Main St, Austin, TX 78701-1234",
+        "456 Broadway, New York, NY 10001-5678",
+        "789 Market St, San Francisco, CA 94105-9012",
+        "1600 Amphitheatre Pkwy, Mountain View, CA 94043-1351",
+        "350 Fifth Ave, New York, NY 10118-0110"
+      ]
+    },
+    {
+      "id": "AD-004",
+      "name": "US P.O. Box",
+      "template": "P\\.?O\\.?\\s*Box\\s*\\d+,?\\s*[City],?\\s*[ST]\\s*\\d{5}",
+      "examples": [
+        "P.O. Box 12345, Austin, TX 78701",
+        "PO Box 5678, New York, NY 10001",
+        "P.O. Box 90123, San Francisco, CA 94105",
+        "POB 4567, Miami, FL 33101",
+        "P O Box 8901, Boston, MA 02101"
+      ]
+    },
+    {
+      "id": "AD-005",
+      "name": "Street address only (no city/state/zip)",
+      "template": "\\d+ [A-Z][a-z]+(\\s[A-Za-z]+)* (St|Ave|Blvd|Dr|Rd|Ln|Way|Ct|Pl|Pkwy|Cir|Ter|Trl|Loop)\\.?",
+      "examples": [
+        "123 Main Street",
+        "456 Broadway Avenue",
+        "789 Market St",
+        "1600 Amphitheatre Parkway",
+        "350 Fifth Avenue"
+      ]
+    },
+    {
+      "id": "AD-006",
+      "name": "Street address with directional",
+      "template": "\\d+ (N|S|E|W|NE|NW|SE|SW|North|South|East|West) [Street]",
+      "examples": [
+        "100 N Main St",
+        "200 S Broadway Ave",
+        "300 E Market St",
+        "400 W Oak Blvd",
+        "500 NE 1st Avenue"
+      ]
+    },
+    {
+      "id": "AD-007",
+      "name": "UK address",
+      "template": "\\d+ [Street], [City] [Postcode]",
+      "examples": [
+        "10 Downing Street, London SW1A 2AA",
+        "221B Baker Street, London NW1 6XE",
+        "42 Wallaby Way, Manchester M1 1AA",
+        "15 High Street, Edinburgh EH1 1RE",
+        "8 Princes Street, Bristol BS1 4HJ"
+      ]
+    },
+    {
+      "id": "AD-008",
+      "name": "German address",
+      "template": "[Straße] \\d+, \\d{5} [Stadt]",
+      "examples": [
+        "Friedrichstraße 100, 10117 Berlin",
+        "Maximilianstraße 35, 80539 München",
+        "Kurfürstendamm 200, 10719 Berlin",
+        "Bahnhofstraße 1, 60329 Frankfurt",
+        "Königstraße 5, 70173 Stuttgart"
+      ]
+    },
+    {
+      "id": "AD-009",
+      "name": "Japanese address",
+      "template": "[Block]-[Lot] [District], [Ward]-ku, [City] [PostalCode]",
+      "examples": [
+        "1-1 Marunouchi, Chiyoda-ku, Tokyo 100-0005",
+        "2-3-4 Shibuya, Shibuya-ku, Tokyo 150-0002",
+        "1-7-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo 160-0023",
+        "4-1-6 Minami-Aoyama, Minato-ku, Tokyo 107-0062",
+        "1-6-1 Roppongi, Minato-ku, Tokyo 106-6108"
+      ]
+    },
+    {
+      "id": "AD-010",
+      "name": "French address",
+      "template": "\\d+ [Rue/Avenue/Boulevard] [Name], \\d{5} [Ville]",
+      "examples": [
+        "15 Rue de Rivoli, 75001 Paris",
+        "101 Avenue des Champs-Élysées, 75008 Paris",
+        "8 Boulevard Haussmann, 75009 Paris",
+        "25 Rue du Faubourg Saint-Honoré, 75008 Paris",
+        "1 Place de la Concorde, 75008 Paris"
+      ]
+    },
+    {
+      "id": "AD-011",
+      "name": "Indian address",
+      "template": "\\d+[/,]?\\s*[Locality], [Area], [City], [State] \\d{6}",
+      "examples": [
+        "42, MG Road, Bangalore, Karnataka 560001",
+        "15/2 Park Street, Kolkata, West Bengal 700016",
+        "101 Anna Salai, Chennai, Tamil Nadu 600002",
+        "Plot 5, HITEC City, Hyderabad, Telangana 500081",
+        "A-12 Connaught Place, New Delhi, Delhi 110001"
+      ]
+    },
+    {
+      "id": "AD-012",
+      "name": "Canadian address",
+      "template": "\\d+ [Street], [City], [Province] [PostalCode]",
+      "examples": [
+        "100 King Street West, Toronto, ON M5V 1J2",
+        "1050 Rue de la Gauchetière, Montréal, QC H3B 2N2",
+        "200 Burrard Street, Vancouver, BC V6C 3L6",
+        "400 Portage Avenue, Winnipeg, MB R3C 0C4",
+        "500 Laurier Ave W, Ottawa, ON K1R 7X1"
+      ]
+    },
+    {
+      "id": "AD-013",
+      "name": "Australian address",
+      "template": "\\d+ [Street], [City] [State] \\d{4}",
+      "examples": [
+        "42 Wallaby Way, Sydney NSW 2000",
+        "100 Collins Street, Melbourne VIC 3000",
+        "200 Adelaide Terrace, Perth WA 6000",
+        "1 Queen Street, Brisbane QLD 4000",
+        "50 Flinders Street, Adelaide SA 5000"
+      ]
+    },
+    {
+      "id": "AD-014",
+      "name": "Brazilian address",
+      "template": "[Rua/Avenida] [Name], \\d+, [Bairro], [Cidade], [Estado] \\d{5}-\\d{3}",
+      "examples": [
+        "Rua Augusta 100, São Paulo, SP 01304-001",
+        "Avenida Paulista 1578, São Paulo, SP 01310-200",
+        "Rua Visconde de Pirajá 547, Rio de Janeiro, RJ 22410-003",
+        "Avenida Rio Branco 1, Rio de Janeiro, RJ 20090-003",
+        "Rua XV de Novembro 100, Curitiba, PR 80020-310"
+      ]
+    },
+    {
+      "id": "AD-016",
+      "name": "Address with attention line",
+      "template": "(ATTN|Attention|Attn\\.|C/O|c/o) [Name], [Address]",
+      "examples": [
+        "ATTN: John Smith, 123 Main St, Austin, TX 78701",
+        "C/O Maria Garcia, 789 Market St, SF, CA 94105",
+        "Attn: Legal Department, 2225 Lawson Ln, Santa Clara, CA 95054",
+        "c/o Acme Corp, 100 King St, Toronto, ON M5V 1J2",
+        "Attention: HR, 456 Broadway, NY, NY 10001"
+      ]
+    },
+    {
+      "id": "AD-017",
+      "name": "Address in JSON (flat string)",
+      "template": "\"[full address string]\"",
+      "examples": [
+        "\"123 Main St, Austin, TX 78701\"",
+        "\"456 Broadway Ave, New York, NY 10001\"",
+        "\"789 Market St, San Francisco, CA 94105\"",
+        "\"10 Downing Street, London SW1A 2AA\"",
+        "\"1-1 Marunouchi, Chiyoda-ku, Tokyo 100-0005\""
+      ]
+    },
+    {
+      "id": "AD-018",
+      "name": "Address in JSON (structured object)",
+      "template": "{\"street\": \"...\", \"city\": \"...\", \"state\": \"...\", \"zip\": \"...\", \"country\": \"...\"}",
+      "examples": [
+        "{\"street\": \"123 Main St\", \"city\": \"Austin\", \"state\": \"TX\", \"zip\": \"78701\"}",
+        "{\"address_line_1\": \"456 Broadway\", \"address_line_2\": \"Suite 500\", \"city\": \"New York\", \"state\": \"NY\"}",
+        "{\"street\": \"789 Market St\", \"city\": \"San Francisco\", \"state\": \"CA\", \"postal_code\": \"94105\"}",
+        "{\"street_number\": \"100\", \"route\": \"King Street\", \"locality\": \"Toronto\", \"postal_code\": \"M5V 1J2\"}",
+        "{\"line1\": \"10 Downing St\", \"city\": \"London\", \"postcode\": \"SW1A 2AA\", \"country\": \"UK\"}"
+      ]
+    },
+    {
+      "id": "AD-019",
+      "name": "Address in XML (flat)",
+      "template": ">[full address]<",
+      "examples": [
+        "`<address>123 Main St, Austin, TX 78701</address>`",
+        "`<shipping_address>456 Broadway, New York, NY 10001</shipping_address>`",
+        "`<billing_address>789 Market St, SF, CA 94105</billing_address>`",
+        "`<home_address>100 King St, Toronto, ON M5V 1J2</home_address>`",
+        "`<mailing_address>P.O. Box 12345, Dallas, TX 75201</mailing_address>`"
+      ]
+    },
+    {
+      "id": "AD-020",
+      "name": "Address in XML (structured)",
+      "template": "<address><street>...</street><city>...</city>...</address>",
+      "examples": [
+        "`<address><street>123 Main St</street><city>Austin</city><state>TX</state><zip>78701</zip></address>`",
+        "`<address><line1>456 Broadway</line1><line2>Suite 500</line2><city>New York</city></address>`",
+        "`<location><street>789 Market St</street><city>San Francisco</city><state>CA</state></location>`",
+        "`<address type=\"billing\"><street>100 King St</street><city>Toronto</city></address>`",
+        "`<address country=\"UK\"><street>10 Downing St</street><city>London</city><postcode>SW1A 2AA</postcode></address>`"
+      ]
+    },
+    {
+      "id": "AD-021",
+      "name": "Address with no punctuation",
+      "template": "\\d+ [words] [City] [ST] \\d{5}",
+      "examples": [
+        "123 Main St Austin TX 78701",
+        "456 Broadway New York NY 10001",
+        "789 Market St San Francisco CA 94105",
+        "1600 Amphitheatre Pkwy Mountain View CA 94043",
+        "350 Fifth Ave New York NY 10118"
+      ]
+    },
+    {
+      "id": "AD-022",
+      "name": "All uppercase address",
+      "template": "\\d+ [A-Z\\s]+ [A-Z]+ [A-Z]{2} \\d{5}",
+      "examples": [
+        "123 MAIN STREET, AUSTIN, TX 78701",
+        "456 BROADWAY AVE, NEW YORK, NY 10001",
+        "789 MARKET ST, SAN FRANCISCO, CA 94105",
+        "1600 AMPHITHEATRE PKWY, MOUNTAIN VIEW, CA 94043",
+        "350 FIFTH AVENUE, NEW YORK, NY 10118"
+      ]
+    },
+    {
+      "id": "AD-023",
+      "name": "All lowercase address",
+      "template": "\\d+ [a-z\\s]+ [a-z]+ [a-z]{2} \\d{5}",
+      "examples": [
+        "123 main street, austin, tx 78701",
+        "456 broadway ave, new york, ny 10001",
+        "789 market st, san francisco, ca 94105",
+        "1600 amphitheatre pkwy, mountain view, ca 94043",
+        "350 fifth avenue, new york, ny 10118"
+      ]
+    },
+    {
+      "id": "AD-024",
+      "name": "Abbreviated street type",
+      "template": "\\d+ [Name] (St|Ave|Blvd|Dr|Rd|Ln|Way|Ct|Pl|Pkwy|Cir|Ter|Trl|Hwy)",
+      "examples": [
+        "123 Main St",
+        "456 Broadway Ave",
+        "789 Market Blvd",
+        "100 Oak Dr",
+        "200 Pine Rd"
+      ]
+    },
+    {
+      "id": "AD-025",
+      "name": "Full street type",
+      "template": "\\d+ [Name] (Street|Avenue|Boulevard|Drive|Road|Lane|Way|Court|Place|Parkway|Circle|Terrace|Trail|Highway)",
+      "examples": [
+        "123 Main Street",
+        "456 Broadway Avenue",
+        "789 Market Boulevard",
+        "100 Oak Drive",
+        "200 Pine Road"
+      ]
+    },
+    {
+      "id": "AD-026",
+      "name": "Address with building/floor/suite detail",
+      "template": "\\d+ [Street], (Bldg|Building|Floor|Fl|Suite|Ste|Rm|Room) [X], [City], [ST] \\d{5}",
+      "examples": [
+        "123 Main St, Bldg A, Floor 3, Austin, TX 78701",
+        "456 Broadway, Suite 500, Floor 12, New York, NY 10001",
+        "789 Market St, Building 7, Rm 201, San Francisco, CA 94105",
+        "100 King St, Ste 1400, Toronto, ON M5V 1J2",
+        "2225 Lawson Ln, Bldg 5, Santa Clara, CA 95054"
+      ]
+    },
+    {
+      "id": "AD-027",
+      "name": "Rural / RR / HC address",
+      "template": "(RR|Rural Route|HC|Highway Contract) \\d+,?\\s*(Box \\d+,?)?\\s*[City],?\\s*[ST]\\s*\\d{5}",
+      "examples": [
+        "RR 1 Box 234, Smithville, TX 78957",
+        "Rural Route 2, Lincoln, NE 68501",
+        "HC 63 Box 100, Alpine, TX 79830",
+        "RR 3 Box 50, Ithaca, NY 14850",
+        "Rural Route 5, Springfield, MO 65801"
+      ]
+    },
+    {
+      "id": "AD-028",
+      "name": "Military address (APO/FPO/DPO)",
+      "template": "(APO|FPO|DPO)\\s+[A-Z]{2}\\s+\\d{5}",
+      "examples": [
+        "APO AE 09001",
+        "FPO AP 96301",
+        "APO AA 34001",
+        "DPO AE 09498",
+        "FPO AE 09502"
+      ]
+    },
+    {
+      "id": "AD-030",
+      "name": "URL-encoded address",
+      "template": "\\d+(%20|\\+)[A-Za-z]+(%20|\\+)[A-Za-z]+...",
+      "examples": [
+        "123+Main+St+Austin+TX+78701",
+        "456%20Broadway%20Ave%20New%20York",
+        "789+Market+St+San+Francisco+CA",
+        "100%20King%20St%20Suite%20500",
+        "1600+Amphitheatre+Pkwy"
+      ]
+    },
+    {
+      "id": "AD-031",
+      "name": "Pipe/tab-separated address",
+      "template": "\\d+ [Street] | [City] | [ST] | \\d{5}",
+      "examples": [
+        "123 Main St | Austin | TX | 78701",
+        "456 Broadway Ave | New York | NY | 10001",
+        "789 Market St | San Francisco | CA | 94105",
+        "100 King St | Toronto | ON | M5V 1J2",
+        "1600 Amphitheatre Pkwy | Mountain View | CA | 94043"
+      ]
+    },
+    {
+      "id": "AD-032",
+      "name": "Comma-separated address components (CSV)",
+      "template": "\"\\d+ [Street]\",\"[City]\",\"[ST]\",\"[ZIP]\"",
+      "examples": [
+        "\"123 Main St\",\"Austin\",\"TX\",\"78701\"",
+        "\"456 Broadway Ave\",\"New York\",\"NY\",\"10001\"",
+        "\"789 Market St\",\"San Francisco\",\"CA\",\"94105\"",
+        "\"100 King St\",\"Toronto\",\"ON\",\"M5V 1J2\"",
+        "\"1600 Amphitheatre Pkwy\",\"Mountain View\",\"CA\",\"94043\""
+      ]
+    },
+    {
+      "id": "AD-033",
+      "name": "Address with country on last line",
+      "template": "[Street], [City], [ST] [ZIP], [Country]",
+      "examples": [
+        "123 Main St, Austin, TX 78701, United States",
+        "10 Downing St, London SW1A 2AA, United Kingdom",
+        "Friedrichstr. 100, 10117 Berlin, Germany",
+        "1-1 Marunouchi, Tokyo 100-0005, Japan",
+        "MG Road, Bangalore 560001, India"
+      ]
+    },
+    {
+      "id": "AD-034",
+      "name": "Geocoded / formatted_address",
+      "template": "Google Maps style formatted_address",
+      "examples": [
+        "123 Main St, Austin, TX 78701, USA",
+        "456 Broadway, New York, NY 10001, USA",
+        "10 Downing St, London SW1A 2AA, UK",
+        "Friedrichstraße 100, 10117 Berlin, Germany",
+        "1-1 Marunouchi, Chiyoda City, Tokyo 100-0005, Japan"
+      ]
+    },
+    {
+      "id": "AD-035",
+      "name": "Address with latitude/longitude appended",
+      "template": "[Address] ([lat], [lon])",
+      "examples": [
+        "123 Main St, Austin, TX (30.2672, -97.7431)",
+        "456 Broadway, NY (40.7128, -74.0060)",
+        "10 Downing St, London (51.5034, -0.1276)",
+        "1-1 Marunouchi, Tokyo (35.6812, 139.7671)",
+        "MG Road, Bangalore (12.9716, 77.5946)"
+      ]
+    },
+    {
+      "id": "AD-036",
+      "name": "Single-line concatenated (no delimiters)",
+      "template": "\\d+[A-Za-z]+[A-Za-z]+[A-Z]{2}\\d{5}",
+      "examples": [
+        "123MainStAustinTX78701",
+        "456BroadwayNewYorkNY10001",
+        "789MarketStSanFranciscoCA94105",
+        "100KingStTorontoONM5V1J2",
+        "1600AmphitheatrePkwyMountainViewCA94043"
+      ]
+    },
+    {
+      "id": "AD-037",
+      "name": "Misspelled address components",
+      "template": "Common address typos",
+      "examples": [
+        "123 Main Steet, Austin, TX",
+        "456 Brodway Ave, New York, NY",
+        "789 Maket St, San Fransisco, CA",
+        "100 King Stret, Toranto, ON",
+        "1600 Amphitheatre Pkwy, Mountian View, CA"
+      ]
+    },
+    {
+      "id": "AD-038",
+      "name": "Hash/number-sign street number",
+      "template": "#\\d+ [Street] or [Street] #\\d+",
+      "examples": [
+        "#123 Main St",
+        "#456 Broadway Ave",
+        "Apt #4B, 789 Market St",
+        "Suite #500, 100 King St",
+        "Unit #15, 200 Oak Ln"
+      ]
+    },
+    {
+      "id": "AD-039",
+      "name": "Fractional street number",
+      "template": "\\d+[½⁄/]\\d* [Street]",
+      "examples": [
+        "123½ Main St",
+        "456 1/2 Broadway Ave",
+        "789½ Market St",
+        "100 1/2 King St",
+        "200½ Oak Ln"
+      ]
+    },
+    {
+      "id": "AD-040",
+      "name": "Intersection address",
+      "template": "[Street] (and|&|at|/|@) [Street]",
+      "examples": [
+        "Main St and Broadway",
+        "5th Ave & 42nd St",
+        "Oak Rd at Elm St",
+        "Market St / Van Ness Ave",
+        "Congress Ave @ 6th St"
+      ]
+    },
+    {
+      "id": "ADM-001",
+      "name": "French address",
+      "template": "\\d+,?\\s+(rue|avenue|boulevard|place|allée|chemin|impasse|passage)\\s+[A-Za-zà-ö\\s-]+,?\\s*\\d{5}\\s+[A-Za-zà-ö\\s-]+",
+      "examples": [
+        "15 Rue de Rivoli, 75001 Paris",
+        "101 Avenue des Champs-Élysées, 75008 Paris",
+        "8 Boulevard Haussmann, 75009 Paris",
+        "25 Place de la Concorde, 75008 Paris",
+        "3 Allée des Lilas, 69001 Lyon"
+      ],
+      "language_filter": [
+        "fr"
+      ]
+    },
+    {
+      "id": "ADM-002",
+      "name": "Canadian French address",
+      "template": "\\d+,?\\s+(rue|avenue|boulevard|chemin|montée)\\s+[A-Za-zà-ö\\s-]+,?\\s*[A-Za-z\\s]+,?\\s*QC\\s+[A-Z]\\d[A-Z]\\s*\\d[A-Z]\\d",
+      "examples": [
+        "1050 Rue de la Gauchetière, Montréal, QC H3B 2N2",
+        "200 Boulevard René-Lévesque, Québec, QC G1R 2B5",
+        "350 Chemin Sainte-Foy, Québec, QC G1S 2J4",
+        "500 Rue Sherbrooke, Montréal, QC H3A 3G6",
+        "125 Boulevard Laurier, Québec, QC G1V 2L2"
+      ],
+      "language_filter": [
+        "fr-CA"
+      ]
+    },
+    {
+      "id": "ADM-003",
+      "name": "German address",
+      "template": "[A-Za-zäöüß]+straße\\s+\\d+[a-z]?,?\\s*\\d{5}\\s+[A-Za-zäöü]+",
+      "examples": [
+        "Friedrichstraße 100, 10117 Berlin",
+        "Maximilianstraße 35, 80539 München",
+        "Kurfürstendamm 200, 10719 Berlin",
+        "Bahnhofstraße 1, 60329 Frankfurt",
+        "Königstraße 5, 70173 Stuttgart"
+      ],
+      "language_filter": [
+        "de"
+      ]
+    },
+    {
+      "id": "ADM-004",
+      "name": "Japanese address (Kanji)",
+      "template": "[\\u4E00-\\u9FFF]+[都道府県][\\u4E00-\\u9FFF]+[市区町村][\\u4E00-\\u9FFF\\d-]+",
+      "examples": [
+        "東京都千代田区丸の内1-1",
+        "大阪府大阪市北区梅田3-1-3",
+        "東京都渋谷区神宮前5-52-2",
+        "神奈川県横浜市西区みなとみらい1-1",
+        "京都府京都市下京区烏丸通四条下ル"
+      ],
+      "language_filter": [
+        "ja"
+      ]
+    },
+    {
+      "id": "ADM-005",
+      "name": "Dutch address",
+      "template": "[A-Za-z\\s]+\\d+[a-z]?,?\\s*\\d{4}\\s*[A-Z]{2}\\s+[A-Za-z\\s]+",
+      "examples": [
+        "Keizersgracht 100, 1015 AA Amsterdam",
+        "Coolsingel 40, 3011 AD Rotterdam",
+        "Oudegracht 200, 3511 NR Utrecht",
+        "Stationsplein 1, 2595 AA Den Haag",
+        "Markt 1, 5211 JA 's-Hertogenbosch"
+      ],
+      "language_filter": [
+        "nl"
+      ]
+    },
+    {
+      "id": "ADM-006",
+      "name": "Brazilian Portuguese address",
+      "template": "(Rua|Avenida|Alameda|Praça|Travessa)\\s+[A-Za-zà-ö\\s]+,?\\s*\\d+,?\\s*[A-Za-zà-ö\\s]+,?\\s*[A-Z]{2}\\s+\\d{5}-\\d{3}",
+      "examples": [
+        "Rua Augusta 100, São Paulo, SP 01304-001",
+        "Avenida Paulista 1578, São Paulo, SP 01310-200",
+        "Alameda Santos 700, São Paulo, SP 01418-100",
+        "Praça da Sé 1, São Paulo, SP 01001-000",
+        "Rua XV de Novembro 100, Curitiba, PR 80020-310"
+      ],
+      "language_filter": [
+        "pt-BR"
+      ]
+    },
+    {
+      "id": "ADM-007",
+      "name": "Spanish address",
+      "template": "(Calle|Avenida|Paseo|Plaza|Carrera|Carrer)\\s+[A-Za-zá-ú\\s]+,?\\s*\\d+,?\\s*\\d{5}\\s+[A-Za-zá-ú\\s]+",
+      "examples": [
+        "Calle Gran Vía 28, 28013 Madrid",
+        "Avenida Diagonal 600, 08021 Barcelona",
+        "Paseo de la Castellana 100, 28046 Madrid",
+        "Plaza Mayor 1, 28012 Madrid",
+        "Carrer de Balmes 150, 08008 Barcelona"
+      ],
+      "language_filter": [
+        "es"
+      ]
+    },
+    {
+      "id": "ADM-008",
+      "name": "Italian address",
+      "template": "(Via|Viale|Piazza|Corso|Largo|Piazzale)\\s+[A-Za-zà-ö\\s]+,?\\s*\\d+,?\\s*\\d{5}\\s+[A-Za-z\\s]+(\\s[A-Z]{2})?",
+      "examples": [
+        "Via Roma 1, 00184 Roma RM",
+        "Piazza del Duomo 1, 20122 Milano MI",
+        "Corso Vittorio Emanuele 100, 80121 Napoli NA",
+        "Viale della Libertà 50, 90139 Palermo PA",
+        "Via dei Condotti 10, 00187 Roma RM"
+      ],
+      "language_filter": [
+        "it"
+      ]
+    },
+    {
+      "id": "ADM-009",
+      "name": "Korean address (Hangul — new road name system)",
+      "template": "[\\uAC00-\\uD7AF]+[시도]\\s+[\\uAC00-\\uD7AF]+[시군구]\\s+[\\uAC00-\\uD7AF]+[로길]\\s+\\d+",
+      "examples": [
+        "서울특별시 강남구 테헤란로 152",
+        "부산광역시 해운대구 센텀중앙로 79",
+        "경기도 성남시 분당구 판교역로 235",
+        "서울특별시 중구 세종대로 110",
+        "인천광역시 연수구 송도과학로 32"
+      ],
+      "language_filter": [
+        "ko"
+      ]
+    },
+    {
+      "id": "ADM-010",
+      "name": "Hebrew address",
+      "template": "[\\u0590-\\u05FF]+\\s+\\d+,?\\s*[\\u0590-\\u05FF]+(\\s[\\u0590-\\u05FF]+)?,?\\s*\\d{7}",
+      "examples": [
+        "רחוב הרצל 1, תל אביב 6120101",
+        "רחוב יפו 97, ירושלים 9434001",
+        "שדרות רוטשילד 50, תל אביב 6688316",
+        "רחוב אבן גבירול 71, תל אביב 6416201",
+        "רחוב בן יהודה 150, תל אביב 6349115"
+      ],
+      "language_filter": [
+        "he"
+      ]
+    },
+    {
+      "id": "ADM-011",
+      "name": "Polish address",
+      "template": "(ul\\.|al\\.|pl\\.)\\s+[A-Za-ząćęłńóśźż\\s]+\\d+[a-z]?(/\\d+)?,?\\s*\\d{2}-\\d{3}\\s+[A-Za-ząćęłńóśźż]+",
+      "examples": [
+        "ul. Marszałkowska 100, 00-026 Warszawa",
+        "al. Jerozolimskie 65, 00-697 Warszawa",
+        "ul. Floriańska 1, 31-019 Kraków",
+        "pl. Defilad 1, 00-901 Warszawa",
+        "ul. Piotrkowska 200, 90-369 Łódź"
+      ],
+      "language_filter": [
+        "pl"
+      ]
+    },
+    {
+      "id": "ADM-012",
+      "name": "Hungarian address",
+      "template": "\\d{4}\\s+[A-Za-záéíóöőúüű]+,?\\s+[A-Za-záéíóöőúüű\\s]+\\s+(utca|út|tér|körút)\\s+\\d+[/a-z]*\\.?",
+      "examples": [
+        "1051 Budapest, Nádor utca 9.",
+        "1054 Budapest, Szabadság tér 8-9.",
+        "1061 Budapest, Andrássy út 60.",
+        "4032 Debrecen, Egyetem tér 1.",
+        "6720 Szeged, Dugonics tér 13."
+      ],
+      "language_filter": [
+        "hu"
+      ]
+    },
+    {
+      "id": "ADM-013",
+      "name": "Swedish address",
+      "template": "[A-Za-zåäö]+gatan\\s+\\d+[A-Z]?,?\\s*\\d{3}\\s*\\d{2}\\s+[A-Za-zåäö]+",
+      "examples": [
+        "Kungsgatan 44, 111 35 Stockholm",
+        "Drottninggatan 10, 411 14 Göteborg",
+        "Storgatan 1, 211 42 Malmö",
+        "Vasagatan 15, 111 20 Stockholm",
+        "Sveavägen 100, 113 50 Stockholm"
+      ],
+      "language_filter": [
+        "sv"
+      ]
+    },
+    {
+      "id": "ADM-014",
+      "name": "Finnish address",
+      "template": "[A-Za-zäö]+katu\\s+\\d+[A-Z]?,?\\s*\\d{5}\\s+[A-Za-zäö]+",
+      "examples": [
+        "Mannerheimintie 1, 00100 Helsinki",
+        "Hämeenkatu 20, 33200 Tampere",
+        "Aleksanterinkatu 52, 00100 Helsinki",
+        "Kauppakatu 10, 40100 Jyväskylä",
+        "Aurakatu 8, 20100 Turku"
+      ],
+      "language_filter": [
+        "fi"
+      ]
+    },
+    {
+      "id": "ADM-015",
+      "name": "Czech address",
+      "template": "[A-Za-zčďňřšťžáéíóúůýě\\s]+\\d+(/\\d+)?,?\\s*\\d{3}\\s*\\d{2}\\s+[A-Za-zčřšž\\s]+",
+      "examples": [
+        "Václavské náměstí 1, 110 00 Praha",
+        "Masarykova 100, 602 00 Brno",
+        "Náměstí Republiky 5, 301 00 Plzeň",
+        "Hlavní třída 50, 708 00 Ostrava",
+        "Karlova 1, 110 00 Praha"
+      ],
+      "language_filter": [
+        "cs"
+      ]
+    },
+    {
+      "id": "ADM-016",
+      "name": "Norwegian address",
+      "template": "[A-Za-zæøå]+gata\\s+\\d+[A-Z]?,?\\s*\\d{4}\\s+[A-Za-zæøå]+",
+      "examples": [
+        "Karl Johans gate 1, 0154 Oslo",
+        "Torgallmenningen 3, 5014 Bergen",
+        "Munkegata 1, 7013 Trondheim",
+        "Kirkegata 20, 4006 Stavanger",
+        "Storgata 10, 9008 Tromsø"
+      ],
+      "language_filter": [
+        "no"
+      ]
+    }
+  ]
+}

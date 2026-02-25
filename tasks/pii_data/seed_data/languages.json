@@ -1,0 +1,19 @@
+{
+  "en": {"name": "English", "weight": 30, "script": "Latin", "regions": ["US", "GB", "AU", "CA", "IN"]},
+  "fr": {"name": "French", "weight": 8, "script": "Latin", "regions": ["FR"]},
+  "fr-CA": {"name": "Canadian French", "weight": 5, "script": "Latin", "regions": ["CA"]},
+  "de": {"name": "German", "weight": 8, "script": "Latin", "regions": ["DE", "AT", "CH"]},
+  "ja": {"name": "Japanese", "weight": 8, "script": "CJK", "regions": ["JP"]},
+  "nl": {"name": "Dutch", "weight": 5, "script": "Latin", "regions": ["NL", "BE"]},
+  "pt-BR": {"name": "Brazilian Portuguese", "weight": 5, "script": "Latin", "regions": ["BR"]},
+  "es": {"name": "Spanish", "weight": 6, "script": "Latin", "regions": ["ES", "MX", "AR", "CO"]},
+  "it": {"name": "Italian", "weight": 4, "script": "Latin", "regions": ["IT"]},
+  "sv": {"name": "Swedish", "weight": 3, "script": "Latin", "regions": ["SE"]},
+  "fi": {"name": "Finnish", "weight": 3, "script": "Latin", "regions": ["FI"]},
+  "cs": {"name": "Czech", "weight": 3, "script": "Latin", "regions": ["CZ"]},
+  "he": {"name": "Hebrew", "weight": 3, "script": "Hebrew", "regions": ["IL"]},
+  "hu": {"name": "Hungarian", "weight": 2, "script": "Latin", "regions": ["HU"]},
+  "ko": {"name": "Korean", "weight": 3, "script": "Hangul", "regions": ["KR"]},
+  "no": {"name": "Norwegian", "weight": 2, "script": "Latin", "regions": ["NO"]},
+  "pl": {"name": "Polish", "weight": 2, "script": "Latin", "regions": ["PL"]}
+}

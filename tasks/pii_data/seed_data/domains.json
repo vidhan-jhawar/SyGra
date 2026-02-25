@@ -1,0 +1,182 @@
+{
+  "healthcare": {
+    "name": "Healthcare & Life Sciences",
+    "description": "Hospitals, pharmaceutical companies, medical device manufacturers, health insurance providers, clinical research organizations. Systems include EHR integration, patient portals, clinical trial management, HIPAA compliance tracking, medical device service management.",
+    "typical_entities": ["PERSON", "DOB", "AGE", "ADDRESS", "ORGANIZATION", "DATE_TIME", "SEX_ORIENTATION"],
+    "typical_formats": ["form", "email", "clinical_note", "json_payload", "report"]
+  },
+  "financial_services": {
+    "name": "Financial Services & Banking",
+    "description": "Commercial and retail banks, investment banks, credit unions, asset management firms, fintech companies, payment processors. Systems include CRM, loan origination, KYC/AML compliance, trading platforms, fraud detection, regulatory reporting.",
+    "typical_entities": ["PERSON", "DOB", "ADDRESS", "ORGANIZATION", "SALARY", "DATE_TIME", "NATIONALITY"],
+    "typical_formats": ["form", "contract", "json_payload", "email", "log", "report"]
+  },
+  "insurance": {
+    "name": "Insurance",
+    "description": "Life, health, property, casualty, auto, and specialty insurance carriers, brokers, and reinsurers. Systems include policy administration, claims management, underwriting, actuarial, agent portals, customer self-service.",
+    "typical_entities": ["PERSON", "DOB", "AGE", "ADDRESS", "ORGANIZATION", "DATE_TIME", "SALARY"],
+    "typical_formats": ["form", "email", "case_record", "json_payload", "contract", "report"]
+  },
+  "it_services": {
+    "name": "IT Services & Technology",
+    "description": "IT service management, managed service providers, SaaS companies, cloud providers, cybersecurity firms, IT consulting. Systems include ITSM, CMDB, incident/problem/change management, asset management, service catalog, knowledge management.",
+    "typical_entities": ["PERSON", "DATE_TIME", "ORGANIZATION", "LOCATION", "JOB_POSITION"],
+    "typical_formats": ["incident_work_note", "log", "email", "json_payload", "chat", "markdown_table"]
+  },
+  "telecommunications": {
+    "name": "Telecommunications",
+    "description": "Telecom carriers, ISPs, cable companies, mobile network operators, fiber providers. Systems include CRM, network management, billing, trouble ticketing, field service, order management, NOC operations.",
+    "typical_entities": ["PERSON", "ADDRESS", "DATE_TIME", "ORGANIZATION", "LOCATION", "CITY"],
+    "typical_formats": ["chat", "email", "log", "json_payload", "form", "incident_work_note"]
+  },
+  "government_federal": {
+    "name": "Federal Government",
+    "description": "National/federal government agencies, departments, ministries. Systems include citizen services, case management, compliance tracking, grants management, defense logistics, inter-agency coordination, FedRAMP-certified platforms.",
+    "typical_entities": ["PERSON", "DOB", "ADDRESS", "NATIONALITY", "ORGANIZATION", "COUNTRY", "DATE_TIME"],
+    "typical_formats": ["form", "case_record", "email", "report", "json_payload"]
+  },
+  "government_state_local": {
+    "name": "State & Local Government",
+    "description": "State, county, municipal, and city government agencies. Systems include permitting, licensing, public safety dispatch, social services case management, public works, 311 citizen request management.",
+    "typical_entities": ["PERSON", "DOB", "ADDRESS", "AGE", "CITY", "STATE", "DATE_TIME"],
+    "typical_formats": ["form", "case_record", "email", "report", "chat"]
+  },
+  "law_enforcement": {
+    "name": "Law Enforcement & Criminal Justice",
+    "description": "Police departments, sheriff offices, federal law enforcement, courts, corrections, probation. Systems include case management, evidence tracking, records management, warrant tracking, jail management.",
+    "typical_entities": ["PERSON", "DATE_TIME", "CRIME", "ADDRESS", "AGE", "NATIONALITY", "LOCATION", "DOB"],
+    "typical_formats": ["case_record", "report", "form", "email", "log"]
+  },
+  "education_higher": {
+    "name": "Higher Education",
+    "description": "Universities, colleges, community colleges, research institutions. Systems include student information, HR, research administration, facilities management, IT help desk, enrollment services.",
+    "typical_entities": ["PERSON", "DOB", "ADDRESS", "ORGANIZATION", "AGE", "DATE_TIME", "JOB_POSITION"],
+    "typical_formats": ["form", "email", "report", "json_payload", "chat"]
+  },
+  "education_k12": {
+    "name": "K-12 Education",
+    "description": "School districts, primary and secondary schools, charter schools, education departments. Systems include student records, parent communication, facilities, HR, school safety, special education case management.",
+    "typical_entities": ["PERSON", "DOB", "AGE", "ADDRESS", "ORGANIZATION", "DATE_TIME"],
+    "typical_formats": ["form", "email", "report", "case_record"]
+  },
+  "manufacturing_discrete": {
+    "name": "Discrete Manufacturing",
+    "description": "Automotive, aerospace, electronics, machinery, consumer goods manufacturers. Systems include ERP integration, quality management, production scheduling, supply chain, field service, warranty management.",
+    "typical_entities": ["PERSON", "DATE_TIME", "ORGANIZATION", "LOCATION", "ADDRESS", "JOB_POSITION"],
+    "typical_formats": ["form", "log", "email", "json_payload", "report", "incident_work_note"]
+  },
+  "manufacturing_process": {
+    "name": "Process Manufacturing",
+    "description": "Chemical, pharmaceutical, food and beverage, oil refining, paper and pulp manufacturers. Systems include batch management, regulatory compliance, safety management, environmental tracking, lab information management.",
+    "typical_entities": ["PERSON", "DATE_TIME", "ORGANIZATION", "LOCATION", "ADDRESS"],
+    "typical_formats": ["log", "form", "report", "email", "json_payload"]
+  },
+  "retail": {
+    "name": "Retail & E-Commerce",
+    "description": "Retail chains, e-commerce platforms, department stores, grocery, specialty retail, omnichannel retailers. Systems include CRM, order management, customer service, POS integration, inventory, returns management.",
+    "typical_entities": ["PERSON", "ADDRESS", "DATE_TIME", "ORGANIZATION", "CITY", "STATE"],
+    "typical_formats": ["chat", "email", "form", "json_payload", "crm_note", "csv_row"]
+  },
+  "consumer_products": {
+    "name": "Consumer Packaged Goods",
+    "description": "CPG brands, FMCG companies, food brands, personal care, household products. Systems include consumer complaints, product registration, supply chain, distributor management, trade promotion.",
+    "typical_entities": ["PERSON", "ADDRESS", "DATE_TIME", "ORGANIZATION", "CITY", "COUNTRY"],
+    "typical_formats": ["email", "form", "crm_note", "json_payload", "chat"]
+  },
+  "energy_oil_gas": {
+    "name": "Energy — Oil & Gas",
+    "description": "Upstream exploration, midstream pipeline, downstream refining, oilfield services. Systems include asset management, field service, HSE compliance, well management, pipeline monitoring, turnaround management.",
+    "typical_entities": ["PERSON", "DATE_TIME", "ORGANIZATION", "LOCATION", "ADDRESS", "COUNTRY"],
+    "typical_formats": ["log", "form", "report", "email", "json_payload", "incident_work_note"]
+  },
+  "energy_utilities": {
+    "name": "Energy — Utilities & Power",
+    "description": "Electric utilities, gas utilities, water utilities, renewable energy, power generation. Systems include outage management, meter-to-cash, field service, grid operations, regulatory compliance, customer service.",
+    "typical_entities": ["PERSON", "ADDRESS", "DATE_TIME", "LOCATION", "ORGANIZATION", "CITY"],
+    "typical_formats": ["log", "form", "email", "chat", "json_payload", "incident_work_note"]
+  },
+  "transportation_logistics": {
+    "name": "Transportation & Logistics",
+    "description": "Airlines, railroads, shipping, trucking, freight forwarders, 3PL providers, ports. Systems include fleet management, dispatch, cargo tracking, crew scheduling, maintenance, customer service.",
+    "typical_entities": ["PERSON", "DATE_TIME", "LOCATION", "ADDRESS", "CITY", "COUNTRY", "ORGANIZATION"],
+    "typical_formats": ["log", "form", "email", "json_payload", "incident_work_note", "csv_row"]
+  },
+  "hospitality_travel": {
+    "name": "Hospitality & Travel",
+    "description": "Hotels, resorts, casinos, cruise lines, travel agencies, OTAs, restaurant chains. Systems include reservation management, guest services, loyalty programs, property management, facilities maintenance.",
+    "typical_entities": ["PERSON", "DATE_TIME", "ADDRESS", "CITY", "COUNTRY", "ORGANIZATION", "NATIONALITY"],
+    "typical_formats": ["chat", "email", "form", "json_payload", "crm_note"]
+  },
+  "media_entertainment": {
+    "name": "Media & Entertainment",
+    "description": "Broadcasting, streaming services, publishing, gaming, film studios, music labels, advertising agencies. Systems include content management, rights management, subscriber management, ad operations, production scheduling.",
+    "typical_entities": ["PERSON", "DATE_TIME", "ORGANIZATION", "CITY", "COUNTRY", "JOB_POSITION"],
+    "typical_formats": ["email", "chat", "form", "json_payload", "contract", "crm_note"]
+  },
+  "professional_services": {
+    "name": "Professional Services & Consulting",
+    "description": "Management consulting, IT consulting, accounting firms, law firms, staffing agencies, engineering consulting. Systems include project management, time tracking, resource management, client engagement, knowledge management.",
+    "typical_entities": ["PERSON", "ORGANIZATION", "DATE_TIME", "JOB_POSITION", "SALARY", "ADDRESS"],
+    "typical_formats": ["email", "contract", "form", "report", "json_payload", "chat"]
+  },
+  "legal": {
+    "name": "Legal Services",
+    "description": "Law firms, corporate legal departments, legal tech, courts administration. Systems include matter management, contract lifecycle management, e-discovery, compliance tracking, client intake, billing.",
+    "typical_entities": ["PERSON", "ORGANIZATION", "DATE_TIME", "ADDRESS", "JOB_POSITION", "CRIME"],
+    "typical_formats": ["contract", "email", "form", "report", "case_record"]
+  },
+  "real_estate": {
+    "name": "Real Estate & Property Management",
+    "description": "Commercial and residential real estate, REITs, property management, construction. Systems include lease management, tenant services, facilities management, maintenance, space planning, capital projects.",
+    "typical_entities": ["PERSON", "ADDRESS", "ORGANIZATION", "DATE_TIME", "CITY", "STATE", "SALARY", "LOCATION"],
+    "typical_formats": ["form", "contract", "email", "report", "json_payload"]
+  },
+  "nonprofit": {
+    "name": "Nonprofit & NGO",
+    "description": "Charitable organizations, foundations, international NGOs, humanitarian agencies, social enterprises. Systems include donor management, grant tracking, program management, volunteer coordination, case management.",
+    "typical_entities": ["PERSON", "ORGANIZATION", "DATE_TIME", "ADDRESS", "COUNTRY", "NATIONALITY", "RELIGION"],
+    "typical_formats": ["form", "email", "report", "case_record", "json_payload"]
+  },
+  "pharma_biotech": {
+    "name": "Pharmaceuticals & Biotechnology",
+    "description": "Drug manufacturers, biotech companies, CROs, medical research. Systems include clinical trial management, regulatory submissions, pharmacovigilance, drug safety, quality management, lab operations.",
+    "typical_entities": ["PERSON", "DOB", "AGE", "DATE_TIME", "ORGANIZATION", "ADDRESS", "COUNTRY"],
+    "typical_formats": ["form", "clinical_note", "report", "json_payload", "email", "xml_payload"]
+  },
+  "automotive": {
+    "name": "Automotive",
+    "description": "Car manufacturers, auto dealers, parts suppliers, fleet management, connected vehicles. Systems include dealer management, warranty claims, recall management, connected vehicle services, customer experience.",
+    "typical_entities": ["PERSON", "ADDRESS", "DATE_TIME", "ORGANIZATION", "CITY", "STATE"],
+    "typical_formats": ["form", "email", "json_payload", "crm_note", "chat", "csv_row"]
+  },
+  "defense_aerospace": {
+    "name": "Defense & Aerospace",
+    "description": "Defense contractors, military branches, space agencies, aviation manufacturers. Systems include mission-critical ITSM, asset management, supply chain, security clearance tracking, maintenance/repair/overhaul.",
+    "typical_entities": ["PERSON", "DATE_TIME", "ORGANIZATION", "LOCATION", "COUNTRY", "JOB_POSITION", "NATIONALITY"],
+    "typical_formats": ["form", "log", "report", "email", "json_payload", "incident_work_note"]
+  },
+  "mining_metals": {
+    "name": "Mining & Metals",
+    "description": "Mining companies, metal processors, mineral exploration, quarrying. Systems include asset management, HSE compliance, field service, environmental monitoring, production tracking.",
+    "typical_entities": ["PERSON", "DATE_TIME", "LOCATION", "ORGANIZATION", "COUNTRY", "ADDRESS"],
+    "typical_formats": ["log", "form", "report", "email", "incident_work_note"]
+  },
+  "agriculture": {
+    "name": "Agriculture & Agribusiness",
+    "description": "Farming operations, agribusiness corporations, agricultural cooperatives, food supply chain. Systems include field management, supply chain, compliance, equipment maintenance, weather tracking.",
+    "typical_entities": ["PERSON", "DATE_TIME", "LOCATION", "ORGANIZATION", "ADDRESS", "CITY"],
+    "typical_formats": ["form", "log", "email", "report", "json_payload"]
+  },
+  "construction": {
+    "name": "Construction & Engineering",
+    "description": "General contractors, specialty contractors, architecture firms, civil engineering, infrastructure. Systems include project management, safety compliance, subcontractor management, equipment tracking, permitting.",
+    "typical_entities": ["PERSON", "DATE_TIME", "ORGANIZATION", "LOCATION", "ADDRESS", "JOB_POSITION"],
+    "typical_formats": ["form", "email", "report", "log", "incident_work_note"]
+  },
+  "sports_recreation": {
+    "name": "Sports & Recreation",
+    "description": "Professional sports leagues, teams, stadium/venue operators, fitness chains, sports media. Systems include fan engagement, ticketing, facility management, athlete management, event operations.",
+    "typical_entities": ["PERSON", "DATE_TIME", "ORGANIZATION", "LOCATION", "CITY", "AGE", "NATIONALITY"],
+    "typical_formats": ["email", "form", "chat", "json_payload", "crm_note"]
+  }
+}

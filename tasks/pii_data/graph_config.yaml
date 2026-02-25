@@ -1,0 +1,142 @@
+# NER Synthetic Data Generation Pipeline
+# Pipeline: S1+S2+S3 (config/sampling) → S4+S5 (LLM generation) → S6 (QG1) → S6b (LLM validation) → S7 (noise) → S8 (spans) → S9 (assembly)
+# S4+S5 are combined into a single LLM call for efficiency.
+# S6b uses LLM-as-judge for semantic quality validation after heuristic QG1 passes.
+
+graph_config:
+  nodes:
+    # S1 + S2 + S3: Load seed data (cached), sample generation config, determine entity specs
+    sample_generation_config:
+      node_type: lambda
+      lambda: tasks.pii_data.task_executor.SampleGenerationConfig
+      output_keys:
+        - domain
+        - domain_name
+        - domain_description
+        - text_format
+        - text_format_description
+        - language
+        - language_name
+        - region
+        - script
+        - generation_mode
+        - multi_turn
+        - num_turns
+        - entity_spec
+        - near_miss_terms
+        - generation_prompt
+        - qg1_retry_count
+        - profile
+        - typical_length
+
+    # S4 + S5: Generate entity values and marked text in one LLM call
+    generate_marked_text:
+      node_type: llm
+      pre_process: tasks.pii_data.task_executor.GenerateTextPreProcessor
+      post_process: tasks.pii_data.task_executor.GenerateTextPostProcessor
+      output_keys:
+        - marked_text
+      prompt:
+        - user: |
+            {generation_prompt}
+      model:
+        name: claude_large
+        parameters:
+          temperature: 0.8
+          max_tokens: 4000
+
+    # S6: Quality Gate 1 — validate markers, completeness, language, length
+    quality_gate_1:
+      node_type: lambda
+      lambda: tasks.pii_data.task_executor.QualityGate1
+      output_keys:
+        - qg1_status
+        - validated_marked_text
+
+    # S6b: LLM Semantic Validation — LLM-as-judge for quality after QG1
+    llm_validation:
+      node_type: llm
+      pre_process: tasks.pii_data.task_executor.LLMValidationPreProcessor
+      post_process: tasks.pii_data.task_executor.LLMValidationPostProcessor
+      output_keys:
+        - validation_prompt
+        - llm_validation_status
+        - validation_feedback
+      prompt:
+        - system: |
+            You are a strict quality auditor for NER training data. Respond with ONLY valid JSON.
+        - user: |
+            {validation_prompt}
+      model:
+        name: gemini_2.5_proxy
+        parameters:
+          temperature: 0
+          maxOutputTokens: 500
+
+    # S7: Noise Injection — apply script-aware noise transforms to entity values
+    inject_noise:
+      node_type: lambda
+      lambda: tasks.pii_data.task_executor.InjectNoise
+      output_keys:
+        - noisy_marked_text
+        - noise_log
+
+    # S8: Span Extraction — strip markers, compute character offsets
+    extract_spans:
+      node_type: lambda
+      lambda: tasks.pii_data.task_executor.ExtractSpans
+      output_keys:
+        - clean_text
+        - spans
+        - span_extraction_status
+
+    # S9: Quality Gate 2 + Final Assembly
+    final_assembly:
+      node_type: lambda
+      lambda: tasks.pii_data.task_executor.FinalAssembly
+      output_keys:
+        - sample_id
+        - final_text
+        - final_entities
+        - final_metadata
+
+  edges:
+    - from: START
+      to: sample_generation_config
+    - from: sample_generation_config
+      to: generate_marked_text
+    - from: generate_marked_text
+      to: quality_gate_1
+    - from: quality_gate_1
+      condition: tasks.pii_data.task_executor.QualityGate1Router
+      path_map:
+        passed: llm_validation
+        retry: generate_marked_text
+        discard: END
+    - from: llm_validation
+      condition: tasks.pii_data.task_executor.LLMValidationRouter
+      path_map:
+        passed: inject_noise
+        retry: generate_marked_text
+        discard: END
+    - from: inject_noise
+      to: extract_spans
+    - from: extract_spans
+      condition: tasks.pii_data.task_executor.SpanExtractionRouter
+      path_map:
+        passed: final_assembly
+        discard: END
+    - from: final_assembly
+      to: END
+
+output_config:
+  generator: tasks.pii_data.task_executor.NEROutputGenerator
+  output_map:
+    id:
+      from: "sample_id"
+    text:
+      from: "final_text"
+    entities:
+      from: "final_entities"
+    metadata:
+      from: "final_metadata"

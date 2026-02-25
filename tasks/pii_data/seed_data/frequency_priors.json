@@ -1,0 +1,21 @@
+{
+  "global_frequency_weight": {
+    "PERSON": 0.92,
+    "DATE_TIME": 0.85,
+    "ORGANIZATION": 0.58,
+    "LOCATION": 0.40,
+    "ADDRESS": 0.35,
+    "CITY": 0.33,
+    "STATE": 0.30,
+    "COUNTRY": 0.28,
+    "JOB_POSITION": 0.25,
+    "DOB": 0.12,
+    "AGE": 0.08,
+    "SALARY": 0.06,
+    "NATIONALITY": 0.04,
+    "CRIME": 0.03,
+    "RELIGION": 0.02,
+    "SEX_ORIENTATION": 0.01,
+    "POLITICAL_PARTY": 0.005
+  }
+}

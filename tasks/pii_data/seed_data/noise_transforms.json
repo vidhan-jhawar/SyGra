@@ -1,0 +1,32 @@
+{
+  "all_scripts": {
+    "random_case": {"weight": 0.30, "fn": "randomize character casing"},
+    "extra_spaces": {"weight": 0.15, "fn": "insert space between random characters"},
+    "missing_spaces": {"weight": 0.10, "fn": "remove spaces between words"},
+    "extra_punctuation": {"weight": 0.10, "fn": "wrap in quotes/parens/dots"},
+    "char_duplication": {"weight": 0.05, "fn": "duplicate one random character"},
+    "char_deletion": {"weight": 0.05, "fn": "delete one random character"},
+    "char_transposition": {"weight": 0.10, "fn": "swap two adjacent characters"},
+    "adjacent_key_error": {"weight": 0.10, "fn": "replace char with keyboard-adjacent char"},
+    "url_encoding": {"weight": 0.05, "fn": "URL-encode spaces and special chars"}
+  },
+  "latin_extended": {
+    "strip_diacritics": {"weight": 0.20, "fn": "remove diacritics: ü→u, é→e, ø→o"},
+    "wrong_diacritics": {"weight": 0.10, "fn": "add/change diacritics incorrectly"},
+    "homoglyph_cyrillic": {"weight": 0.05, "fn": "replace a/e/o/i with Cyrillic lookalikes"}
+  },
+  "cjk": {
+    "fullwidth_substitution": {"weight": 0.15, "fn": "replace ASCII with fullwidth Unicode"},
+    "script_mixing": {"weight": 0.10, "fn": "mix Kanji/Katakana/Hiragana incorrectly"},
+    "zero_width_injection": {"weight": 0.10, "fn": "insert U+200B/U+200C between chars"}
+  },
+  "hebrew": {
+    "rtl_marker_injection": {"weight": 0.15, "fn": "insert stray RTL/LTR override marks"},
+    "missing_niqqud": {"weight": 0.10, "fn": "remove vowel points if present"},
+    "final_form_error": {"weight": 0.10, "fn": "use wrong final/medial letter form"}
+  },
+  "hangul": {
+    "jamo_decomposition": {"weight": 0.10, "fn": "decompose syllable blocks into jamo"},
+    "zero_width_injection": {"weight": 0.10, "fn": "insert U+200B between syllable blocks"}
+  }
+}

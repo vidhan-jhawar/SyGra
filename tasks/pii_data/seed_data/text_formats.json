@@ -1,0 +1,16 @@
+{
+  "incident_work_note": {"description": "ServiceNow incident work notes, short status updates", "typical_length": [50, 800]},
+  "email": {"description": "Business email with greeting, body, signature", "typical_length": [100, 2000]},
+  "form": {"description": "Structured key-value form fields", "typical_length": [80, 1500]},
+  "chat": {"description": "LLM or live agent chat conversation, multi-turn", "typical_length": [100, 2000]},
+  "log": {"description": "System log entries with timestamps", "typical_length": [50, 1500]},
+  "json_payload": {"description": "JSON API request/response body", "typical_length": [80, 1500]},
+  "xml_payload": {"description": "XML structured data payload", "typical_length": [80, 1500]},
+  "contract": {"description": "Legal contract clause or section", "typical_length": [200, 3000]},
+  "report": {"description": "Business report paragraph or section", "typical_length": [150, 3000]},
+  "case_record": {"description": "Case management record with narrative", "typical_length": [80, 1500]},
+  "clinical_note": {"description": "Medical/clinical note", "typical_length": [80, 1500]},
+  "crm_note": {"description": "CRM activity note or call summary", "typical_length": [50, 1000]},
+  "markdown_table": {"description": "Data in markdown table format", "typical_length": [80, 1500]},
+  "csv_row": {"description": "One or more CSV/TSV data rows with header", "typical_length": [50, 800]}
+}

@@ -1,0 +1,986 @@
+{
+  "healthcare__form": {
+    "required": ["PERSON", "DOB"],
+    "likely": ["AGE", "ADDRESS", "SEX_ORIENTATION"],
+    "rare": ["ORGANIZATION", "JOB_POSITION"],
+    "never": ["SALARY", "CRIME", "POLITICAL_PARTY"]
+  },
+  "healthcare__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "JOB_POSITION"],
+    "rare": ["AGE", "DOB", "ADDRESS"],
+    "never": ["CRIME", "POLITICAL_PARTY", "SALARY"]
+  },
+  "healthcare__clinical_note": {
+    "required": ["PERSON", "DATE_TIME", "AGE"],
+    "likely": ["DOB", "ADDRESS"],
+    "rare": ["ORGANIZATION"],
+    "never": ["SALARY", "CRIME", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "healthcare__json_payload": {
+    "required": ["PERSON", "DOB"],
+    "likely": ["AGE", "ADDRESS", "DATE_TIME"],
+    "rare": ["ORGANIZATION", "SEX_ORIENTATION"],
+    "never": ["CRIME", "POLITICAL_PARTY", "SALARY"]
+  },
+  "healthcare__report": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "AGE", "DOB"],
+    "rare": ["ADDRESS", "JOB_POSITION"],
+    "never": ["CRIME", "POLITICAL_PARTY", "SALARY"]
+  },
+  "financial_services__form": {
+    "required": ["PERSON", "DOB", "ADDRESS"],
+    "likely": ["ORGANIZATION", "SALARY", "NATIONALITY"],
+    "rare": ["JOB_POSITION", "COUNTRY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "financial_services__contract": {
+    "required": ["PERSON", "ORGANIZATION", "DATE_TIME", "ADDRESS"],
+    "likely": ["JOB_POSITION", "SALARY"],
+    "rare": ["STATE", "COUNTRY"],
+    "never": ["CRIME", "RELIGION", "DOB", "AGE"]
+  },
+  "financial_services__json_payload": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "ADDRESS", "SALARY"],
+    "rare": ["DOB", "NATIONALITY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "financial_services__email": {
+    "required": ["PERSON"],
+    "likely": ["ORGANIZATION", "DATE_TIME", "JOB_POSITION"],
+    "rare": ["SALARY", "ADDRESS"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "DOB"]
+  },
+  "financial_services__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON"],
+    "rare": ["ORGANIZATION"],
+    "never": ["SALARY", "CRIME", "RELIGION", "DOB", "AGE", "NATIONALITY"]
+  },
+  "financial_services__report": {
+    "required": ["PERSON", "ORGANIZATION", "DATE_TIME"],
+    "likely": ["SALARY", "JOB_POSITION"],
+    "rare": ["ADDRESS", "COUNTRY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "insurance__form": {
+    "required": ["PERSON", "DOB", "ADDRESS"],
+    "likely": ["AGE", "DATE_TIME", "ORGANIZATION"],
+    "rare": ["SALARY", "NATIONALITY"],
+    "never": ["CRIME", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "insurance__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["ADDRESS", "JOB_POSITION"],
+    "never": ["CRIME", "POLITICAL_PARTY", "RELIGION", "SALARY"]
+  },
+  "insurance__case_record": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ADDRESS", "AGE", "DOB", "ORGANIZATION"],
+    "rare": ["SALARY", "LOCATION"],
+    "never": ["CRIME", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "insurance__json_payload": {
+    "required": ["PERSON", "DOB"],
+    "likely": ["ADDRESS", "DATE_TIME", "AGE"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "insurance__contract": {
+    "required": ["PERSON", "ORGANIZATION", "DATE_TIME"],
+    "likely": ["ADDRESS", "SALARY"],
+    "rare": ["DOB", "STATE"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "insurance__report": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "ADDRESS", "AGE"],
+    "rare": ["SALARY", "DOB"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "it_services__incident_work_note": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "LOCATION"],
+    "rare": ["JOB_POSITION"],
+    "never": ["SALARY", "CRIME", "RELIGION", "DOB", "AGE"]
+  },
+  "it_services__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["SALARY", "CRIME", "RELIGION", "DOB", "AGE", "NATIONALITY"]
+  },
+  "it_services__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "JOB_POSITION"],
+    "rare": ["LOCATION"],
+    "never": ["SALARY", "CRIME", "RELIGION", "DOB"]
+  },
+  "it_services__json_payload": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "LOCATION"],
+    "rare": ["JOB_POSITION"],
+    "never": ["SALARY", "CRIME", "RELIGION", "DOB", "AGE"]
+  },
+  "it_services__chat": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["LOCATION", "JOB_POSITION"],
+    "never": ["SALARY", "CRIME", "RELIGION", "DOB", "AGE"]
+  },
+  "it_services__markdown_table": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "JOB_POSITION"],
+    "rare": ["LOCATION"],
+    "never": ["SALARY", "CRIME", "RELIGION", "DOB"]
+  },
+  "telecommunications__chat": {
+    "required": ["PERSON"],
+    "likely": ["ADDRESS", "DATE_TIME"],
+    "rare": ["ORGANIZATION", "CITY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY", "DOB"]
+  },
+  "telecommunications__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["ADDRESS", "JOB_POSITION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "telecommunications__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["SALARY", "CRIME", "RELIGION", "DOB", "AGE"]
+  },
+  "telecommunications__json_payload": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ADDRESS", "ORGANIZATION"],
+    "rare": ["CITY", "LOCATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "telecommunications__form": {
+    "required": ["PERSON", "ADDRESS"],
+    "likely": ["DATE_TIME", "CITY", "ORGANIZATION"],
+    "rare": ["STATE"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "telecommunications__incident_work_note": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["LOCATION", "ORGANIZATION"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "government_federal__form": {
+    "required": ["PERSON", "DOB", "ADDRESS"],
+    "likely": ["NATIONALITY", "AGE", "COUNTRY"],
+    "rare": ["ORGANIZATION", "RELIGION"],
+    "never": ["SALARY", "CRIME"]
+  },
+  "government_federal__case_record": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ADDRESS", "ORGANIZATION", "NATIONALITY"],
+    "rare": ["AGE", "DOB", "COUNTRY"],
+    "never": ["SALARY", "POLITICAL_PARTY"]
+  },
+  "government_federal__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "JOB_POSITION"],
+    "rare": ["ADDRESS", "COUNTRY"],
+    "never": ["SALARY", "CRIME", "POLITICAL_PARTY"]
+  },
+  "government_federal__report": {
+    "required": ["PERSON", "DATE_TIME", "ORGANIZATION"],
+    "likely": ["COUNTRY", "NATIONALITY"],
+    "rare": ["ADDRESS", "JOB_POSITION"],
+    "never": ["SALARY", "CRIME"]
+  },
+  "government_federal__json_payload": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ADDRESS", "DOB", "NATIONALITY"],
+    "rare": ["ORGANIZATION", "COUNTRY"],
+    "never": ["SALARY", "CRIME"]
+  },
+  "government_state_local__form": {
+    "required": ["PERSON", "DOB", "ADDRESS"],
+    "likely": ["AGE", "CITY", "STATE", "DATE_TIME"],
+    "rare": ["NATIONALITY"],
+    "never": ["SALARY", "POLITICAL_PARTY", "CRIME"]
+  },
+  "government_state_local__case_record": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ADDRESS", "CITY", "STATE"],
+    "rare": ["AGE", "DOB"],
+    "never": ["SALARY", "POLITICAL_PARTY"]
+  },
+  "government_state_local__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["ADDRESS", "JOB_POSITION"],
+    "never": ["SALARY", "CRIME", "POLITICAL_PARTY"]
+  },
+  "government_state_local__report": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "CITY", "STATE"],
+    "rare": ["ADDRESS"],
+    "never": ["SALARY", "CRIME"]
+  },
+  "government_state_local__chat": {
+    "required": ["PERSON"],
+    "likely": ["ADDRESS", "DATE_TIME"],
+    "rare": ["CITY", "STATE"],
+    "never": ["SALARY", "CRIME", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "law_enforcement__case_record": {
+    "required": ["PERSON", "DATE_TIME", "CRIME"],
+    "likely": ["ADDRESS", "LOCATION", "AGE", "NATIONALITY"],
+    "rare": ["ORGANIZATION", "DOB"],
+    "never": ["SALARY", "POLITICAL_PARTY"]
+  },
+  "law_enforcement__report": {
+    "required": ["PERSON", "DATE_TIME", "CRIME"],
+    "likely": ["ADDRESS", "LOCATION", "AGE"],
+    "rare": ["NATIONALITY", "ORGANIZATION"],
+    "never": ["SALARY", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "law_enforcement__form": {
+    "required": ["PERSON", "DOB", "ADDRESS"],
+    "likely": ["AGE", "CRIME", "NATIONALITY", "DATE_TIME"],
+    "rare": ["ORGANIZATION"],
+    "never": ["SALARY", "POLITICAL_PARTY"]
+  },
+  "law_enforcement__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "CRIME"],
+    "rare": ["ORGANIZATION", "ADDRESS"],
+    "never": ["SALARY", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "law_enforcement__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "CRIME"],
+    "rare": ["LOCATION"],
+    "never": ["SALARY", "RELIGION", "POLITICAL_PARTY", "DOB"]
+  },
+  "education_higher__form": {
+    "required": ["PERSON", "DOB"],
+    "likely": ["ADDRESS", "AGE", "ORGANIZATION"],
+    "rare": ["NATIONALITY", "COUNTRY"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "education_higher__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "JOB_POSITION"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "education_higher__report": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "JOB_POSITION"],
+    "rare": ["ADDRESS", "AGE"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "education_higher__json_payload": {
+    "required": ["PERSON", "DOB"],
+    "likely": ["ADDRESS", "DATE_TIME", "ORGANIZATION"],
+    "rare": ["AGE"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "education_higher__chat": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["JOB_POSITION"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "education_k12__form": {
+    "required": ["PERSON", "DOB", "AGE"],
+    "likely": ["ADDRESS", "ORGANIZATION"],
+    "rare": ["DATE_TIME"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY", "SEX_ORIENTATION"]
+  },
+  "education_k12__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY", "SEX_ORIENTATION"]
+  },
+  "education_k12__report": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "AGE"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "education_k12__case_record": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["AGE", "DOB", "ORGANIZATION"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "manufacturing_discrete__form": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "LOCATION", "ADDRESS"],
+    "rare": ["JOB_POSITION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "POLITICAL_PARTY"]
+  },
+  "manufacturing_discrete__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB", "AGE"]
+  },
+  "manufacturing_discrete__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "JOB_POSITION"],
+    "rare": ["LOCATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "POLITICAL_PARTY"]
+  },
+  "manufacturing_discrete__json_payload": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "ORGANIZATION", "LOCATION"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "manufacturing_discrete__report": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "LOCATION"],
+    "rare": ["ADDRESS", "JOB_POSITION"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "manufacturing_discrete__incident_work_note": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["LOCATION", "ORGANIZATION"],
+    "rare": ["JOB_POSITION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "manufacturing_process__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB", "AGE"]
+  },
+  "manufacturing_process__form": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "LOCATION"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY", "POLITICAL_PARTY"]
+  },
+  "manufacturing_process__report": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "LOCATION"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "manufacturing_process__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["LOCATION", "JOB_POSITION"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "manufacturing_process__json_payload": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "retail__chat": {
+    "required": ["PERSON"],
+    "likely": ["ADDRESS", "DATE_TIME", "ORGANIZATION"],
+    "rare": ["CITY", "STATE"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY", "DOB"]
+  },
+  "retail__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "ADDRESS"],
+    "rare": ["JOB_POSITION", "CITY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "retail__form": {
+    "required": ["PERSON", "ADDRESS"],
+    "likely": ["DATE_TIME", "CITY", "STATE"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "retail__json_payload": {
+    "required": ["PERSON"],
+    "likely": ["ADDRESS", "DATE_TIME"],
+    "rare": ["CITY", "STATE", "ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "retail__crm_note": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ADDRESS"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "retail__csv_row": {
+    "required": ["PERSON", "ADDRESS"],
+    "likely": ["DATE_TIME", "CITY", "STATE"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "consumer_products__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["ADDRESS", "CITY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "consumer_products__form": {
+    "required": ["PERSON", "ADDRESS"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "CITY"],
+    "rare": ["COUNTRY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "consumer_products__crm_note": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME"],
+    "rare": ["ORGANIZATION", "ADDRESS"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "consumer_products__json_payload": {
+    "required": ["PERSON"],
+    "likely": ["ADDRESS", "DATE_TIME", "ORGANIZATION"],
+    "rare": ["CITY", "COUNTRY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "consumer_products__chat": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ADDRESS"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "energy_oil_gas__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB", "AGE"]
+  },
+  "energy_oil_gas__form": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "LOCATION", "ADDRESS"],
+    "rare": ["COUNTRY"],
+    "never": ["CRIME", "RELIGION", "SALARY", "POLITICAL_PARTY"]
+  },
+  "energy_oil_gas__report": {
+    "required": ["PERSON", "DATE_TIME", "ORGANIZATION"],
+    "likely": ["LOCATION", "COUNTRY"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "energy_oil_gas__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["LOCATION", "COUNTRY"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "energy_oil_gas__json_payload": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION", "ORGANIZATION"],
+    "rare": ["COUNTRY"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "energy_oil_gas__incident_work_note": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["LOCATION", "ORGANIZATION"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "energy_utilities__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION", "ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "energy_utilities__form": {
+    "required": ["PERSON", "ADDRESS"],
+    "likely": ["DATE_TIME", "CITY", "ORGANIZATION"],
+    "rare": ["LOCATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "POLITICAL_PARTY"]
+  },
+  "energy_utilities__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["ADDRESS", "LOCATION"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "energy_utilities__chat": {
+    "required": ["PERSON"],
+    "likely": ["ADDRESS", "DATE_TIME"],
+    "rare": ["CITY", "ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "energy_utilities__json_payload": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "ADDRESS", "LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "energy_utilities__incident_work_note": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["LOCATION", "ADDRESS"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "transportation_logistics__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION", "CITY"],
+    "rare": ["ORGANIZATION", "COUNTRY"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "transportation_logistics__form": {
+    "required": ["PERSON", "ADDRESS"],
+    "likely": ["DATE_TIME", "CITY", "COUNTRY", "ORGANIZATION"],
+    "rare": ["LOCATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "POLITICAL_PARTY"]
+  },
+  "transportation_logistics__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "CITY"],
+    "rare": ["COUNTRY", "ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "transportation_logistics__json_payload": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION", "CITY", "ADDRESS"],
+    "rare": ["COUNTRY", "ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "transportation_logistics__incident_work_note": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["LOCATION", "CITY"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "transportation_logistics__csv_row": {
+    "required": ["DATE_TIME", "CITY"],
+    "likely": ["PERSON", "ADDRESS", "COUNTRY"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "hospitality_travel__chat": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "CITY", "ADDRESS"],
+    "rare": ["COUNTRY", "ORGANIZATION", "NATIONALITY"],
+    "never": ["CRIME", "RELIGION", "SALARY", "POLITICAL_PARTY"]
+  },
+  "hospitality_travel__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "CITY"],
+    "rare": ["ADDRESS", "COUNTRY"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "hospitality_travel__form": {
+    "required": ["PERSON", "ADDRESS"],
+    "likely": ["DATE_TIME", "CITY", "COUNTRY", "NATIONALITY"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "POLITICAL_PARTY"]
+  },
+  "hospitality_travel__json_payload": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["CITY", "COUNTRY", "ADDRESS"],
+    "rare": ["ORGANIZATION", "NATIONALITY"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "hospitality_travel__crm_note": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "CITY"],
+    "rare": ["ORGANIZATION", "ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "media_entertainment__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "JOB_POSITION"],
+    "rare": ["CITY", "COUNTRY"],
+    "never": ["CRIME", "SALARY", "DOB", "RELIGION"]
+  },
+  "media_entertainment__chat": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["CITY", "JOB_POSITION"],
+    "never": ["CRIME", "SALARY", "DOB", "RELIGION"]
+  },
+  "media_entertainment__form": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "JOB_POSITION"],
+    "rare": ["CITY", "COUNTRY"],
+    "never": ["CRIME", "SALARY", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "media_entertainment__json_payload": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION"],
+    "rare": ["CITY", "COUNTRY"],
+    "never": ["CRIME", "SALARY", "RELIGION"]
+  },
+  "media_entertainment__contract": {
+    "required": ["PERSON", "ORGANIZATION", "DATE_TIME"],
+    "likely": ["ADDRESS", "JOB_POSITION"],
+    "rare": ["SALARY", "CITY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "media_entertainment__crm_note": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["CITY"],
+    "never": ["CRIME", "SALARY", "RELIGION"]
+  },
+  "professional_services__email": {
+    "required": ["PERSON"],
+    "likely": ["ORGANIZATION", "DATE_TIME", "JOB_POSITION"],
+    "rare": ["ADDRESS", "SALARY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "professional_services__contract": {
+    "required": ["PERSON", "ORGANIZATION", "DATE_TIME"],
+    "likely": ["ADDRESS", "JOB_POSITION", "SALARY"],
+    "rare": ["STATE", "COUNTRY"],
+    "never": ["CRIME", "RELIGION"]
+  },
+  "professional_services__form": {
+    "required": ["PERSON", "ORGANIZATION"],
+    "likely": ["DATE_TIME", "JOB_POSITION", "ADDRESS"],
+    "rare": ["SALARY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "professional_services__report": {
+    "required": ["PERSON", "DATE_TIME", "ORGANIZATION"],
+    "likely": ["JOB_POSITION"],
+    "rare": ["ADDRESS", "SALARY"],
+    "never": ["CRIME", "RELIGION"]
+  },
+  "professional_services__json_payload": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "JOB_POSITION"],
+    "rare": ["SALARY", "ADDRESS"],
+    "never": ["CRIME", "RELIGION"]
+  },
+  "professional_services__chat": {
+    "required": ["PERSON"],
+    "likely": ["ORGANIZATION", "DATE_TIME"],
+    "rare": ["JOB_POSITION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "legal__contract": {
+    "required": ["PERSON", "ORGANIZATION", "DATE_TIME"],
+    "likely": ["ADDRESS", "JOB_POSITION"],
+    "rare": ["CRIME", "STATE"],
+    "never": ["RELIGION", "POLITICAL_PARTY", "DOB"]
+  },
+  "legal__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "JOB_POSITION"],
+    "rare": ["CRIME", "ADDRESS"],
+    "never": ["RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "legal__form": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "ADDRESS"],
+    "rare": ["CRIME", "JOB_POSITION"],
+    "never": ["RELIGION", "POLITICAL_PARTY"]
+  },
+  "legal__report": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "CRIME"],
+    "rare": ["ADDRESS", "JOB_POSITION"],
+    "never": ["RELIGION", "POLITICAL_PARTY"]
+  },
+  "legal__case_record": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "CRIME", "ADDRESS"],
+    "rare": ["JOB_POSITION"],
+    "never": ["RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "real_estate__form": {
+    "required": ["PERSON", "ADDRESS"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "CITY", "STATE"],
+    "rare": ["SALARY", "LOCATION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "real_estate__contract": {
+    "required": ["PERSON", "ORGANIZATION", "DATE_TIME", "ADDRESS"],
+    "likely": ["CITY", "STATE", "SALARY"],
+    "rare": ["LOCATION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "real_estate__email": {
+    "required": ["PERSON"],
+    "likely": ["ADDRESS", "DATE_TIME", "ORGANIZATION"],
+    "rare": ["CITY", "SALARY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "real_estate__report": {
+    "required": ["ADDRESS", "DATE_TIME"],
+    "likely": ["PERSON", "ORGANIZATION", "CITY"],
+    "rare": ["STATE", "SALARY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "real_estate__json_payload": {
+    "required": ["ADDRESS"],
+    "likely": ["PERSON", "DATE_TIME", "CITY", "STATE"],
+    "rare": ["ORGANIZATION", "SALARY"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "nonprofit__form": {
+    "required": ["PERSON", "ADDRESS"],
+    "likely": ["ORGANIZATION", "DATE_TIME", "COUNTRY"],
+    "rare": ["NATIONALITY", "RELIGION"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "nonprofit__email": {
+    "required": ["PERSON"],
+    "likely": ["ORGANIZATION", "DATE_TIME"],
+    "rare": ["COUNTRY", "ADDRESS"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "nonprofit__report": {
+    "required": ["ORGANIZATION", "DATE_TIME"],
+    "likely": ["PERSON", "COUNTRY"],
+    "rare": ["ADDRESS", "NATIONALITY"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "nonprofit__case_record": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ADDRESS", "COUNTRY", "NATIONALITY"],
+    "rare": ["ORGANIZATION", "RELIGION"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "nonprofit__json_payload": {
+    "required": ["PERSON"],
+    "likely": ["ORGANIZATION", "DATE_TIME", "COUNTRY"],
+    "rare": ["ADDRESS", "NATIONALITY"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "pharma_biotech__form": {
+    "required": ["PERSON", "DOB", "AGE"],
+    "likely": ["ADDRESS", "DATE_TIME", "ORGANIZATION"],
+    "rare": ["COUNTRY"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "pharma_biotech__clinical_note": {
+    "required": ["PERSON", "DATE_TIME", "AGE"],
+    "likely": ["DOB", "ORGANIZATION"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "pharma_biotech__report": {
+    "required": ["DATE_TIME", "ORGANIZATION"],
+    "likely": ["PERSON", "COUNTRY"],
+    "rare": ["AGE", "ADDRESS"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "pharma_biotech__json_payload": {
+    "required": ["PERSON", "DOB"],
+    "likely": ["AGE", "DATE_TIME", "ORGANIZATION"],
+    "rare": ["ADDRESS", "COUNTRY"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "pharma_biotech__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["JOB_POSITION", "COUNTRY"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "pharma_biotech__xml_payload": {
+    "required": ["PERSON", "DOB", "DATE_TIME"],
+    "likely": ["AGE", "ORGANIZATION"],
+    "rare": ["ADDRESS", "COUNTRY"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "automotive__form": {
+    "required": ["PERSON", "ADDRESS"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "CITY", "STATE"],
+    "rare": ["JOB_POSITION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "automotive__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["ADDRESS", "JOB_POSITION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "automotive__json_payload": {
+    "required": ["PERSON"],
+    "likely": ["ADDRESS", "DATE_TIME", "ORGANIZATION"],
+    "rare": ["CITY", "STATE"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "automotive__crm_note": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME"],
+    "rare": ["ORGANIZATION", "ADDRESS"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "automotive__chat": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ADDRESS"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY", "SALARY"]
+  },
+  "automotive__csv_row": {
+    "required": ["PERSON", "ADDRESS"],
+    "likely": ["DATE_TIME", "CITY", "STATE"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "defense_aerospace__form": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "LOCATION", "JOB_POSITION"],
+    "rare": ["COUNTRY", "NATIONALITY"],
+    "never": ["SALARY", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "defense_aerospace__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["SALARY", "RELIGION", "CRIME", "DOB"]
+  },
+  "defense_aerospace__report": {
+    "required": ["PERSON", "DATE_TIME", "ORGANIZATION"],
+    "likely": ["LOCATION", "COUNTRY", "JOB_POSITION"],
+    "rare": ["NATIONALITY"],
+    "never": ["SALARY", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "defense_aerospace__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "JOB_POSITION"],
+    "rare": ["LOCATION", "COUNTRY"],
+    "never": ["SALARY", "RELIGION", "POLITICAL_PARTY"]
+  },
+  "defense_aerospace__json_payload": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "ORGANIZATION", "LOCATION"],
+    "rare": ["COUNTRY"],
+    "never": ["SALARY", "RELIGION", "CRIME", "DOB"]
+  },
+  "defense_aerospace__incident_work_note": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["LOCATION", "ORGANIZATION"],
+    "rare": ["JOB_POSITION"],
+    "never": ["SALARY", "RELIGION", "CRIME", "DOB"]
+  },
+  "mining_metals__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "mining_metals__form": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["LOCATION", "ORGANIZATION"],
+    "rare": ["ADDRESS", "COUNTRY"],
+    "never": ["CRIME", "RELIGION", "SALARY", "POLITICAL_PARTY"]
+  },
+  "mining_metals__report": {
+    "required": ["DATE_TIME", "ORGANIZATION"],
+    "likely": ["PERSON", "LOCATION", "COUNTRY"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "mining_metals__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["LOCATION", "COUNTRY"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "mining_metals__incident_work_note": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "agriculture__form": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["LOCATION", "ORGANIZATION", "ADDRESS"],
+    "rare": ["CITY"],
+    "never": ["CRIME", "RELIGION", "SALARY", "POLITICAL_PARTY"]
+  },
+  "agriculture__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "agriculture__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["LOCATION", "ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "agriculture__report": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "ORGANIZATION", "LOCATION"],
+    "rare": ["ADDRESS", "CITY"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "agriculture__json_payload": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION", "ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "construction__form": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "LOCATION", "ADDRESS"],
+    "rare": ["JOB_POSITION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "POLITICAL_PARTY"]
+  },
+  "construction__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "JOB_POSITION"],
+    "rare": ["LOCATION", "ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "construction__report": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "LOCATION", "ADDRESS"],
+    "rare": ["JOB_POSITION"],
+    "never": ["CRIME", "RELIGION", "SALARY"]
+  },
+  "construction__log": {
+    "required": ["DATE_TIME"],
+    "likely": ["PERSON", "LOCATION"],
+    "rare": ["ORGANIZATION"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "construction__incident_work_note": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["LOCATION", "ORGANIZATION"],
+    "rare": ["ADDRESS"],
+    "never": ["CRIME", "RELIGION", "SALARY", "DOB"]
+  },
+  "sports_recreation__email": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION", "CITY"],
+    "rare": ["AGE", "NATIONALITY", "LOCATION"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "sports_recreation__form": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "CITY", "AGE"],
+    "rare": ["NATIONALITY", "LOCATION"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "sports_recreation__chat": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["CITY", "AGE"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "sports_recreation__json_payload": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "CITY"],
+    "rare": ["AGE", "NATIONALITY"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY"]
+  },
+  "sports_recreation__crm_note": {
+    "required": ["PERSON"],
+    "likely": ["DATE_TIME", "ORGANIZATION"],
+    "rare": ["CITY"],
+    "never": ["CRIME", "SALARY", "POLITICAL_PARTY", "RELIGION"]
+  },
+  "_fallback": {
+    "required": ["PERSON", "DATE_TIME"],
+    "likely": ["ORGANIZATION", "LOCATION", "ADDRESS"],
+    "rare": ["JOB_POSITION", "CITY", "STATE", "COUNTRY"],
+    "never": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "person_city_overlap": ["Austin", "Charlotte", "Jordan", "Madison", "Florence", "Valencia", "Georgia", "Alexandria", "Orlando", "Adelaide", "Geneva", "Sofia", "Victoria", "Regina", "Helena"],
+  "person_org_overlap": ["Chase", "Ford", "Morgan", "Campbell", "Marshall", "Wells", "Goldman", "Barclays", "Cisco", "Dell"],
+  "month_person_overlap": ["April", "May", "June", "August", "Mark", "Dawn", "Summer", "Autumn"],
+  "org_contains_person": ["Johnson & Johnson", "Goldman Sachs", "Morgan Stanley", "Charles Schwab", "JPMorgan Chase", "Hewlett Packard", "Dell Technologies"],
+  "city_state_overlap": ["New York", "Washington", "Kansas", "Wyoming", "Oklahoma", "Georgia"],
+  "common_word_entity": ["Main Street", "Park Avenue", "General Manager", "National Bank", "Central Station", "Grand Hotel"]
+}

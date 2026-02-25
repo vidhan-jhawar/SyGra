@@ -229,6 +229,7 @@ claude_large:
   model_type: claude_proxy
   client_type: http
   backend: proxy
+  ssl_verify: false
   additional_params:
     thinking:
       type: disabled
@@ -242,6 +243,7 @@ gemini_2.5_proxy:
   model_type: gemini_proxy
   client_type: http
   backend: proxy
+  ssl_verify: false
   parameters:
     maxOutputTokens: 2500
     temperature: 0
